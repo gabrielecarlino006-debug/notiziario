@@ -5,7 +5,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 // Piano gratuito: Google Gemini (chiave da aistudio.google.com, senza carta). In alternativa ANTHROPIC_API_KEY.
 const GEMINI_KEY = process.env.GEMINI_API_KEY;
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY;
-const GEMINI_MODELS = (process.env.GEMINI_MODELS || 'gemini-2.5-flash-lite,gemini-3.1-flash-lite,gemini-2.5-flash').split(',');
+const GEMINI_MODELS = (process.env.GEMINI_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash').split(',');
 const PER_CAT = Number(process.env.ARTICLES_PER_CATEGORY || 5);
 const OUT = new URL('../docs/articles.json', import.meta.url);
 if (!GEMINI_KEY && !ANTHROPIC_KEY) { console.error('Manca GEMINI_API_KEY'); process.exit(1); }
