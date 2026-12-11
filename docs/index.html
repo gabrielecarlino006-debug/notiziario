@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Il Notiziario</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Notiziario">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#1b1a17;--mute:#6d675c;--line:#ddd3bf;--acc:#9b2d20;--chip:#ece3d0}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--card:#1c1f25;--ink:#ece8df;--mute:#9a968c;--line:#2d313a;--acc:#e08a6c;--chip:#262a32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,'Times New Roman',serif;padding-bottom:env(safe-area-inset-bottom)}
+header,main,footer{max-width:760px;margin:0 auto;padding-left:16px;padding-right:16px}
+header{padding-top:calc(env(safe-area-inset-top) + 14px)}
+.top{border-bottom:3px double var(--ink);padding-bottom:10px}
+h1{margin:0;font-size:clamp(26px,6vw,40px);line-height:1;letter-spacing:-.5px}
+.date{color:var(--mute);font:13px system-ui,sans-serif;margin-top:6px}
+.bar{position:sticky;top:0;background:var(--bg);z-index:5;padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+button{font:inherit;cursor:pointer}
+.tab{flex:none;font:600 13px system-ui,sans-serif;background:var(--chip);color:var(--ink);border:0;padding:8px 13px;border-radius:999px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.search{width:100%;margin-top:8px;font:15px system-ui,sans-serif;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.status{font:13px system-ui,sans-serif;color:var(--mute);padding:10px 0}
+.card{display:block;width:100%;text-align:left;background:var(--card);color:inherit;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.card.read h2{color:var(--mute)}
+.meta{font:12px system-ui,sans-serif;color:var(--mute);margin-bottom:6px;display:flex;gap:8px;flex-wrap:wrap}
+.cat{background:var(--chip);padding:2px 8px;border-radius:999px;color:var(--acc);font-weight:700}
+h2{font-size:20px;line-height:1.28;margin:0 0 6px}
+.sum{margin:0;color:var(--mute);font-size:15px}
+#art{display:none;padding-top:calc(env(safe-area-inset-top) + 10px)}
+.back{font:600 14px system-ui,sans-serif;background:var(--chip);border:0;color:var(--ink);padding:8px 14px;border-radius:999px;margin-bottom:12px}
+#art h1{font-size:28px;line-height:1.2;margin:8px 0 10px}
+#art .lead{font-size:18px;color:var(--mute);font-style:italic;margin:0 0 14px}
+#art p.b{margin:0 0 14px}
+.src{border-top:1px solid var(--line);margin-top:22px;padding-top:12px;font:13px/1.5 system-ui,sans-serif;color:var(--mute)}
+.src h3{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.5px}
+.src li{margin:3px 0}
+.src a{color:var(--mute)}
+.note{font:12px/1.5 system-ui,sans-serif;color:var(--mute);margin-top:14px}
+footer{padding-bottom:30px}
+.empty{text-align:center;color:var(--mute);padding:40px 0;font-family:system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div id="home">
+<header>
+  <div class="top"><h1>Il Notiziario</h1><div class="date" id="date"></div></div>
+  <div class="bar">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <input class="search" id="q" type="search" placeholder="Cerca (es. BCE, manovra, OPA)…" aria-label="Cerca">
+  </div>
+</header>
+<main><div class="status" id="status"></div><div id="list"></div></main>
+<footer><div class="note">Articoli scritti automaticamente da un modello di IA a partire da titoli ed estratti pubblicati da fonti gratuite, citate in fondo a ogni articolo. Possono contenere imprecisioni: verifica sempre le informazioni importanti. Non sono consigli di investimento.</div></footer>
+</div>
+
+<div id="art"><main></main></div>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+let data = store.get('data', null);
+let current = 'all', query = '';
+const read = new Set(store.get('read', []));
+let scrollY0 = 0;
+
+const ago = iso => {
+  const h = Math.round((Date.now() - Date.parse(iso)) / 3600000);
+  return h < 1 ? 'ora' : h < 24 ? h + ' h fa' : Math.round(h / 24) + ' g fa';
+};
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+
+function tabs() {
+  const box = $('tabs'); box.textContent = '';
+  const cats = Object.assign({ all: 'Prima pagina' }, data ? data.categorie : {});
+  Object.entries(cats).forEach(([id, label]) => {
+    const b = el('button', 'tab', label); b.type = 'button';
+    b.setAttribute('aria-selected', id === current);
+    b.onclick = () => { current = id; tabs(); render(); window.scrollTo(0, 0); };
+    box.append(b);
+  });
+}
+function render() {
+  const list = $('list'); list.textContent = '';
+  if (!data) { list.append(el('div', 'empty', 'Nessun notiziario disponibile. Riprova più tardi con la connessione attiva.')); return; }
+  const q = query.trim().toLowerCase();
+  let arts = data.articoli.slice();
+  if (current !== 'all') arts = arts.filter(a => a.cat === current);
+  if (q) arts = arts.filter(a => (a.titolo + a.sommario + a.corpo.join(' ')).toLowerCase().includes(q));
+  arts.sort((a, b) => Date.parse(b.data) - Date.parse(a.data));
+  arts.forEach(a => {
+    const c = el('button', 'card' + (read.has(a.id) ? ' read' : '')); c.type = 'button';
+    const m = el('div', 'meta'); m.append(el('span', 'cat', data.categorie[a.cat] || a.cat), el('span', '', ago(a.data)));
+    c.append(m, el('h2', '', a.titolo), el('p', 'sum', a.sommario));
+    c.onclick = () => { location.hash = a.id; };
+    list.append(c);
+  });
+  if (!arts.length) list.append(el('div', 'empty', 'Nessun articolo per questa selezione.'));
+  $('status').textContent = 'Aggiornato ' + new Date(data.generato).toLocaleString('it-IT', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) + ' · ' + arts.length + ' articoli';
+}
+function open(id) {
+  const a = data && data.articoli.find(x => x.id === id);
+  if (!a) { close(); return; }
+  read.add(id); store.set('read', [...read].slice(-500));
+  const box = $('art').querySelector('main'); box.textContent = '';
+  const back = el('button', 'back', '← Indietro'); back.type = 'button'; back.onclick = () => history.back();
+  const m = el('div', 'meta'); m.append(el('span', 'cat', data.categorie[a.cat] || a.cat), el('span', '', ago(a.data)));
+  box.append(back, m, el('h1', '', a.titolo), el('p', 'lead', a.sommario));
+  a.corpo.forEach(p => box.append(el('p', 'b', p)));
+  const s = el('div', 'src'); s.append(el('h3', '', 'Fonti utilizzate'));
+  const ul = el('ul'); ul.style.paddingLeft = '18px';
+  a.fonti.forEach(f => { const li = el('li', '', f.testata + ' — ' + f.titolo); ul.append(li); });
+  s.append(ul, el('div', 'note', 'Articolo scritto da un modello di IA sulla base delle fonti elencate. Non è un consiglio di investimento.'));
+  box.append(s);
+  scrollY0 = window.scrollY;
+  $('home').style.display = 'none'; $('art').style.display = 'block'; window.scrollTo(0, 0);
+}
+function close() {
+  $('art').style.display = 'none'; $('home').style.display = 'block'; render(); window.scrollTo(0, scrollY0);
+}
+function route() { const h = location.hash.slice(1); h ? open(h) : close(); }
+
+async function load() {
+  try {
+    const r = await fetch('articles.json?t=' + Math.floor(Date.now() / 600000), { cache: 'no-cache' });
+    if (!r.ok) throw 0;
+    data = await r.json(); store.set('data', data);
+  } catch {}
+  $('date').textContent = new Date().toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  tabs(); render(); route();
+}
+$('q').addEventListener('input', e => { query = e.target.value; render(); });
+window.addEventListener('hashchange', route);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+tabs(); render(); load();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
