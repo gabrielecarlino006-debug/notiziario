@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-18T06:10:56.330Z",
+ "generato": "2026-12-19T06:02:06.937Z",
  "modello": "gemini-3.5-flash-lite",
  "categorie": {
   "geo": "Geopolitica",
@@ -10,6 +10,891 @@
   "corp": "Aziende: M&A, cause, scandali"
  },
  "articoli": [
+  {
+   "id": "a76ela",
+   "cat": "geo",
+   "titolo": "Giappone: via libera al piano di spesa militare per la sfida cinese",
+   "sommario": "Tokyo approva un incremento del bilancio per la difesa e avvia la riconversione industriale.",
+   "corpo": [
+    "Il governo giapponese ha dato il via libera a un consistente incremento della spesa per la difesa, motivato da un forte senso di crisi legato alla sicurezza nazionale. Nel piano strategico, la Cina viene definita come la principale sfida geopolitica per il Paese asiatico.",
+    "La mossa ha provocato la reazione immediata di Pechino, che ha accusato Tokyo di minacciare la pace e la stabilità regionale. Il programma prevede anche la riconversione di impianti produttivi per scopi militari, focalizzandosi su droni e munizioni."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC World",
+     "titolo": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "Il Giappone riarma all’ucraina: droni, munizioni e fabbriche da riconvertitire",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEdEN2w3bGFfdWtJZE5lZmE0VTJRM3FSLUNCeENPbTFrcExIMkcxa254b1NXSTZBNlhFeVBnRVA2dzdUQmxfaDltN2gzMjNMUzNDYkNFVFIwUUsxNDlRZ3htOGcyU1V1X21KSmRnbjZ6SkFSYXQwLXk1aU9fcXZTZ3Y2aF9oX1FkZ2NTZTdlTzhQalNDYWYzYmRaLVNQMkE?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "apgklg7",
+   "cat": "geo",
+   "titolo": "Ucraina: attacco al ponte di Crimea e ipotesi di colloqui ad Abu Dhabi",
+   "sommario": "Mosca segnala un raid contro il collegamento con la Crimea, mentre Kiev apre a possibili negoziati.",
+   "corpo": [
+    "Il ministero dei Trasporti russo ha dichiarato che le forze ucraine hanno colpito un ponte che collega la Russia alla Crimea. A causa dell'azione, i servizi ferroviari sono stati temporaneamente sospesi, sebbene al momento l'entità effettiva dei danni rimanga incerta.",
+    "Sul fronte diplomatico, il presidente ucraino Volodymyr Zelensky ha fatto sapere che potrebbero tenersi nuovi colloqui con Stati Uniti e Russia ad Abu Dhabi nel periodo successivo a Capodanno."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC World",
+     "titolo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Ucraina, Zelensky: \"Possibili nuovi colloqui con Usa e Russia ad Abu Dhabi dopo Capodanno\"",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRTE1ZFB2eTJkTmFWME1vZEtiZzBraEQ1cjMzVGVhSm9GZzJDZzRsaXM3U2w2NkZ1U0JZeTVsS1JUYmVIbnA3VEtTZ1kxdS1jazRlNGN3RGd3ZV8wZ09TR1NOTzZEM2xSb2JFTEs5V3U4Zlo3STVHaU5KeHZLZjFDckszSzRyR1owUXVNaHNPVWx3SWx0QmVEVnFabWhaU09HX0JmT1dyYWM3dDhlZmJvYXRzYXhjMWcwMGJTcVRhOWQtOFBYVWJodg?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "avurujw",
+   "cat": "geo",
+   "titolo": "USA: condannato a oltre 35 anni Luigi Mangione per l'omicidio del CEO",
+   "sommario": "L'imputato ha ricevuto la pena federale dopo aver ammesso l'uccisione del dirigente Brian Thompson.",
+   "corpo": [
+    "Luigi Mangione è stato condannato a più di 35 anni di carcere in seguito alla confessione per l'omicidio del CEO di UnitedHealthcare, Brian Thompson, avvenuto a New York nel 2024. Il procedimento ha compreso anche l'accusa di stalking.",
+    "Prima della sentenza, i familiari della vittima hanno reso testimonianza in aula con interventi toccanti, mentre l'imputato ha pronunciato dichiarazioni di scuse dettagliate in merito all'accaduto."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "aglvg2j",
+   "cat": "geo",
+   "titolo": "Stati Uniti: condanna per frode telematica legata alle scommesse su Maduro",
+   "sommario": "Un soldato americano è stato giudicato colpevole per scommesse sulla crisi venezuelana.",
+   "corpo": [
+    "Un tribunale ha emesso un verdetto di colpevolezza per frode telematica nei confronti del soldato statunitense Gannon Ken Van Dyke, accusato in relazione a scommesse finanziarie sull'estromissione del presidente venezuelano Nicolas Maduro.",
+    "L'imputato è stato tuttavia assolto da altri quattro capi d'accusa, inclusi quelli relativi al presunto utilizzo illecito di informazioni riservate per orientare le scommesse sulla cattura del leader del Venezuela."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC World",
+     "titolo": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ars5nft",
+   "cat": "geo",
+   "titolo": "ONU: Catherine Pollard proposta come guida ad interim per fine mandato",
+   "sommario": "I diplomatici indicano una leadership provvisoria in attesa di definire la successione al vertice.",
+   "corpo": [
+    "Di fronte allo stallo e al mancato accordo sulla nomina del nuovo segretario generale, i diplomatici hanno avanzato la proposta di affidare la guida delle Nazioni Unite a Catherine Pollard in qualità di capo provvisorio.",
+    "La transizione si rende necessaria in concomitanza con la scadenza ufficiale del mandato dell'attuale segretario generale Antonio Guterres, prevista per la fine dell'anno."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "UN to appoint caretaker leader after failing to pick new secretary-general",
+     "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ajkxjyb",
+   "cat": "eco",
+   "titolo": "Bankitalia conferma il Pil ma avverte sull'inflazione e sull'incertezza",
+   "sommario": "Via d'Italia fissa la crescita allo 0,9% per il 2026 e allo 0,7% per il 2027, ma mette in guardia sui rischi geopolitici e sul carovita.",
+   "corpo": [
+    "Banca d'Italia ha confermato le proprie stime macroeconomiche, indicando una crescita del Prodotto Interno Lordo pari allo 0,9% per l'anno in corso e allo 0,7% per il 2027, sostenuta principalmente dalla tenuta dei consumi e dal contributo positivo dell'export.",
+    "Tuttavia, l'istituto di via Nazionale segnala un quadro caratterizzato da un livello di incertezza elevato, alimentato dalle tensioni geopolitiche internazionali e dai timori legati alla tenuta dell'intelligenza artificiale, oltre a una revisione al rialzo delle attese sull'inflazione.",
+    "A livello europeo e globale, le istituzioni finanziarie continuano a monitorare l'evoluzione dei prezzi e le prossime mosse delle banche centrali, con la Bce orientata a un approccio prudente sui tassi e la Fed che guarda a possibili interventi futuri."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Bankitalia conferma la crescita. L’export sostiene l’economia",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTV9keGMxYUpmMlBYa3dkbWNpTzNlSlFxeVVaRkRiQll1bTNSTUFNblFPNzI4UGtMNHVJenhEcVc4c2p0dk9IbzdySEtlX3U3cHFUaHlSZkt6cmM2dURYZkhIa21xdEdlLWl3MExtejhCSUdDN203aTRKUTlZRG4tSGM5LUlfQmtSNTg3ZXFTWWo2YlVQYmFXbGF30gGYAUFVX3lxTE5ENUtrLXJDa0ZFdm8zclZyeGNzZmFuOXgyclRDa1B1UzlNdTFRVlgycmxEbGV0aF96RlpCN0xnalNBcWs4TTFqSjlVclNfZ1J0a01LbndrSUlHWUJwTXQybGc1aWotbVZ1c1BVU2ExUGVEY0tjYkxtREplek1iOENyV1VIUllKZHNaa2t1SlQ1T2xVUkluanFQ?oc=5"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Bankitalia conferma la crescita, ma cresce l'inflazione, 'incertezza elevata'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html"
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Banca d'Italia conferma Pil per quest'anno e il 2027 al 0,9% e 0,7%",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdW1HYVlFajA0ME9ud3cway1kNUpoUmoyOThqa29wV0dmQUFnUzNFcmVqeDVYLVkxMzB6d1JfQ1N3UU54c29ReUlLaGhSUlQ0OVIwZjZLbHB5VWdmY0o2YW1ONnZZQmYzYWs2aDl2LXhNZkVBc3NYUFlwYTZ2WDhxcFUwUVQyLUNqeWFPN2Fkd1ZiMlFlUmpmcXQ1Rmx3R1d3RndCUHlHSU9jQmdQRUdpLWlTaW84REdaRmt1ZDJKdjd5a0dKZzFiOQ?oc=5"
+    },
+    {
+     "testata": "AGI",
+     "titolo": "Bankitalia conferma le stime sul Pil, rivista al rialzo l'inflazione",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JrYnJob0VKelNLLW04eGpiRy1BcTNEbGpxOGhCWjJweE5zcGJiMDcxbEd0cDJRN0dYcWg1amUtbGRiSmFPamx6dVZQd21acG9TVThJRWdrMmJTMjN4M1ZneGVDZEFVN2dhOVVuNUp1QXFWNzNzamlLNUlKbGJBdDFnR3hsNkNCSnNUVi1CbE5kN01qLWxpVw?oc=5"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Bankitalia conferma stime crescita Pil, +0,9% nel 2026. Sale l’inflazione attesa",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xOWs5WGdVOWNZb0NvMjBwQ0VqdVlkWEs4aGs3bUNrWHBpdkZYV25ibzVyMzVrd1dkQTFiUnNJM1FzZ09jN2dYaEdaeGRLcFFUVEZFeWVnd3pCbTBOeGJnbGxUYUU0cWdjR1pWbzNvNFpxREVpS1l4bzZCeHhKNjQ?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "Bankitalia conferma le stime sul pil: +0,9% nel 2026 e +0,7% nel 2027. Ma l’inflazione sale",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOVUzZ1hnZFh6Nm12ZG5iRG5BVWJfNXQxOWZMdkUxdDNGM0FSbXQ5ZDI2dUc5Q29uZC1FWXVya3I2aTBSTWJwSzN6Z1V1QmNEQkV4V1V4ZTAtUDFNSU53Y3dNNU9HT0JCNTIyNmJCc3RyY2RIekJEcFRIci1ZRVJ3bU5JcHZ4a0RYcXl5VzBwZTNydFZhem05ekJmN0FrRFk3TldOVC1jMGRrWnhzZjdXLWtmZTAxTEtFTWIyTWd4RkpkZXFyX21vRHV1V3lIN2IxeTNjOA?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Bankitalia conferma: crescita del Pil 2026 all’1% (+0,9% corretto per giorni lavorativi)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWRGcnJZeWJITnVlWGdHZUlsNWNiSTRmMzU2MnlacjViNHdXZm5wZ0FtTG9PeXVUSlc0emZqLWVMdVV5dGdqazZmN1RYU0h1aURKektxSmg2TmVJVjF2cEpWSmkzbXhselFuZjE3b1Nycm5ldnRrTUoxSm9RTVJLZDZPS05IRlpnTndEUUZCZWFIazEwQ3Z1RlZ0WFJXSkxCMWs5Uzg3MUYxeHNzTWZBRm5fVEVobGVfcTYxeXdZcmF1cU00Rk9ZNlVn?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "acimg9l",
+   "cat": "eco",
+   "titolo": "Manovra: ok al silenzio-assenso e a Quota 64, sfuma il blitz sul condono",
+   "sommario": "La commissione Bilancio della Camera procede con l'esame della legge di bilancio tra nuove misure, emendamenti approvati e stop alla sanatoria.",
+   "corpo": [
+    "I lavori della commissione Bilancio della Camera sulla manovra registrano l'approvazione del silenzio-assenso e di un emendamento dei relatori che riscrive l'articolo 78 relativo all'idroelettrico, oltre al via libera in via sperimentale a Quota 64 a partire da maggio per il prossimo anno.",
+    "È invece fallito il tentativo di blitz della maggioranza volto ad ampliare i confini della sanatoria fiscale: l'emendamento sul condono è stato ritirato in seguito alle forti proteste delle opposizioni in Parlamento.",
+    "Nel corso delle sedute sono arrivate anche riformulazioni e coperture per i precari della ricerca — grazie a fondi parzialmente coperti da proposte del Pd e di Avs — insieme a interventi minori tra cui il bonus mamme, il potenziamento del 5xmille e la proroga del voucher per le scuole paritarie."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Politica",
+     "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_ed532292-6953-4ce1-b72c-cb0903efec2f.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_75210b8a-d700-4ae5-ae97-b21545fc0e04.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html"
+    },
+    {
+     "testata": "ANSA Politica",
+     "titolo": "Bonus mamme, psicologo a scuola, fondi al 5xmille: gli ultimi ritocchi alla manovra",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/bonus-mamme-psicologo-a-scuola-fondi-al-5xmille-gli-ultimi-ritocchi-alla_f194d45a-7576-4873-b021-575c49b90c94.html"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ak8ur2b",
+   "cat": "eco",
+   "titolo": "Stellantis: seduta volatile in Borsa tra minimi storici e chiusura in rialzo",
+   "sommario": "Il titolo del gruppo automobilistico rimbalza dopo aver toccato i minimi storici, mentre i sindacati invocano l'intervento dell'esecutivo.",
+   "corpo": [
+    "Giornata complessa per Stellantis a Piazza Affari: dopo aver registrato in corso di seduta cali fino al 5% che hanno spinto il titolo al minimo storico, le azioni hanno invertito la rotta chiudendo la sessione in rialzo del 2%.",
+    "Gli analisti finanziari mantengono tuttavia una linea di forte cautela, sollevando dubbi concreti sulla capacità dell'azienda di tornare a una generazione di cassa positiva nel corso del 2027.",
+    "Sul fronte sindacale cresce la preoccupazione per la tenuta industriale e occupazionale del gruppo, con le organizzazioni dei lavoratori che continuano a chiedere un intervento diretto della presidenza del Consiglio guidata da Giorgia Meloni."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Stellantis tocca il minimo storico in Borsa, poi chiude in rialzo del 2%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "acqjqa0",
+   "cat": "eco",
+   "titolo": "Permira e Cdp Equity entrano nel capitale di Rina come nuovi partner",
+   "sommario": "Il Fondo Italiano d'Investimento cede la propria quota di minoranza nella società nell'ambito di una nuova operazione strategica.",
+   "corpo": [
+    "Rinnovamento nell'azionariato di Rina, che accoglie ufficialmente Permira e Cdp Equity come nuovi partner strategici per il proprio percorso di sviluppo futuro.",
+    "Per fare spazio ai nuovi ingressi, il Fondo Italiano d'Investimento provvederà alla cessione della propria partecipazione di minoranza precedentemente detenuta all'interno della società.",
+    "L'operazione si inserisce nel più ampio panorama delle grandi manovre di finanza straordinaria e partnership industriali che coinvolgono le partecipate e i fondi di investimento nel Paese."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Permira e Cdp Equity entrano in Rina come nuovi partner strategici",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/permira-e-cdp-equity-entrano-in-rina-come-nuovi-partner-strategici_769c2f76-f457-4ffb-80a4-c316534ab7fc.html"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "aorvp3b",
+   "cat": "eco",
+   "titolo": "Cuba: il Pil crolla del 12% nel 2026 e chiude la maggioranza degli alberghi",
+   "sommario": "Una grave crisi economica colpisce l'isola caraibica, con un passivo pesante sul prodotto interno lordo e la paralisi del settore turistico.",
+   "corpo": [
+    "Il quadro economico di Cuba affronta una fase di profonda recessione, con previsioni che stimano un crollo del Pil pari al 12% nel corso del 2026.",
+    "La crisi sta avendo ripercussioni drammatiche sul tessuto produttivo e sui servizi, testimoniata dalla chiusura forzata del 73% delle strutture alberghiere presenti sul territorio.",
+    "Al momento le fonti disponibili non forniscono ulteriori dettagli macroeconomici o finanziari sulle misure adottate dal governo locale per fronteggiare il tracollo."
+   ],
+   "fonti": [
+    {
+     "testata": "https://lmservizi.it/",
+     "titolo": "Cuba, per il Pil crollo del 12 per cento. Chiuso il 73% degli alberghi",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOHFCQWJRdUhaZVhFWDdQWHRkcmdsOS1jZGkyNWx5MFMweEQ5OTNoSTJlTDB6RzlQRmQ4Y1ZGTkpxNjcxeE1BY0N2UXdTQks2Vm42c1hIOFNTaldDcXdwdXlxa1Y0dHZmMTNTdlpleXprNjNVSVV0bl9mZ0dpR2hiUVlfX3VZR0JaTXctOHRRbktEQU1ZOUJWMWxn?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Cuba, 'il Pil crollerà del 12% nel 2026'",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdEJsX0pqYmVCeEZxRWNRNS1mMUJPdjctSkRFYnlnREMxWEtSdWE0M0RwRV9NLU9KaGpFSmRkVi15RmxCeVpEdnlJUzExcHRPbmRqalNRZmtwNXNDQmhpcEdVRWEyZjBXVHpVR1ZKMGx3NElVOHdONFhYYjJwam5FWXYzTGZoVTc5SXA2NF9iUkJLWGpnMTB0THVVb1AxU3pPQklDcU1CcEh6VXlyRWN3akRQelNGMjJiOVZfRVFUcXUzcnBSazViSWdEOGU1ZS1fcTlhY0JfS1lhd9IB3wFBVV95cUxPWUtrTlU5R2EyRFVnbElsVy04bWp6QWowcnA4aUxHQlh1RGtLYzZCQ2xhNjNEdUJOWk1PVW40d09vVWZtM1JKQzVWbURnTDQ0TkpqbTd4RjFaZkdCQ2NvcDVUNXEtRVdubnB1UFEzYVVfeVpwaDBaRnRhcnphMTBTOFludE5BeHNSVGRQQWN0RG9lamxXbTVMRXRDeXo1U0JxTEJBNkhLYXd1N3Q5SmJrdkJ4TUlCTE1zWjVrMFdRcE8tWlBKdmhzaUhJNDN4M285ZzY1UGRydlBvN1VZTzBj?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a6v0c8k",
+   "cat": "mkt",
+   "titolo": "Anthropic supera i 2 mila miliardi di capitalizzazione",
+   "sommario": "La crescita azionaria spinge Anthropic oltre la soglia dei duemila miliardi di dollari di valore di mercato.",
+   "corpo": [
+    "Il forte rialzo registrato dalle azioni Anthropic ha portato la valutazione della società a superare quota duemila miliardi di dollari.",
+    "Con questo risultato, l'azienda entra in un gruppo ristretto, poichè solo altre sette aziende statunitensi nella storia hanno raggiunto questo traguardo di capitalizzazione.",
+    "Nel frattempo, la società ha implementato nuove misure per estendere i controlli di sicurezza sulla ricerca legata all'intelligenza artificiale, rallentando al contempo lo sviluppo rapido del settore."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Anthropic expands Claude safeguards on AI research",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Anthropic tightens Claude safeguards to curb rapid AI development",
+     "url": "https://www.investing.com/news/company-news/anthropic-tightens-claude-safeguards-to-curb-rapid-ai-development-5096199"
+    },
+    {
+     "testata": "MarketWatch",
+     "titolo": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+     "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "aifaage",
+   "cat": "mkt",
+   "titolo": "Federal Reserve: l'inflazione da IA potrebbe richiedere tassi alti",
+   "sommario": "Il presidente della Fed di New York Williams avverte che la spinta economica dell'intelligenza artificiale spingerà i prezzi verso l'alto.",
+   "corpo": [
+    "Durante un'intervista televisiva, il presidente della Fed di New York, Williams, ha dichiarato che la crescita dei prezzi guidata dall'intelligenza artificiale richiederà probabilmente un incremento dei tassi di interesse.",
+    "Secondo l'analisi della Federal Reserve, l'impatto dell'intelligenza artificiale sta generando una domanda economica aggiuntiva che si riflette direttamente sulla dinamica inflazionistica.",
+    "Inoltre, all'interno dell'istituto centrale si discute sul futuro della comunicazione monetaria, valutando possibili alternative al tradizionale diagramma a punti per segnalare le future mosse sui tassi."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC Finance",
+     "titolo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    },
+    {
+     "testata": "CNBC Finance",
+     "titolo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "azeldhs",
+   "cat": "mkt",
+   "titolo": "Tensioni al vertice tra Stati Uniti e Corea del Sud",
+   "sommario": "Il presidente statunitense Donald Trump affronta i temi del divario commerciale e dei costi di difesa con Seul.",
+   "corpo": [
+    "Nel corso di un recente vertice, il presidente degli Stati Uniti ha posto l'attenzione sui rapporti bilaterali con la Corea del Sud, sollevando la questione relativa al divario commerciale tra i due Paesi.",
+    "Al centro del confronto sono finiti anche i costi sostenuti per il mantenimento delle truppe militari statunitensi nella regione asiatica."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Trump presses South Korea on trade gap, troop costs at summit",
+     "url": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "aw9lwbl",
+   "cat": "mkt",
+   "titolo": "Congresso USA: interrogato Lutnick e vendite azionarie",
+   "sommario": "Il segretario al Commercio Howard Lutnick risponde al Senato sui controlli dell'export di chip, mentre si registrano operazioni di mercato.",
+   "corpo": [
+    "Il segretario al Commercio Howard Lutnick è comparso di fronte ai parlamentari statunitensi per un'audizione incentrata sulle restrizioni e sui controlli relativi all'esportazione di semiconduttori.",
+    "Le tensioni politiche immediate sembrano essersi attenuate, con le probabilità di un suo addio al dicastero che registrano un calo dopo l'udienza, mentre il presidente Donald Trump ha dichiarato che Lutnick ha difeso efficacemente la propria posizione.",
+    "Sul fronte delle attività istituzionali di mercato, sono state rese note transazioni azionarie effettuate da membri del Congresso, tra cui acquisti legati ad Alphabet e vendite di titoli L3Harris."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Grace Meng reports Alphabet buys and L3Harris stock sale",
+     "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228"
+    },
+    {
+     "testata": "CNBC Finance",
+     "titolo": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "au5or7t",
+   "cat": "mkt",
+   "titolo": "Borsa: Wall Street e i listini europei a metà seduta",
+   "sommario": "Seduta positiva per i mercati azionari, con il Nasdaq in rialzo e gli spread sovrani stabili.",
+   "corpo": [
+    "I mercati finanziari registrano un andamento complessivamente favorevole durante le contrattazioni, con il Nasdaq Composite che segna un incremento dell'1,57% a metà seduta.",
+    "In Europa, la Borsa di Londra ha chiuso la sessione con il Ftse 100 in progresso dello 0,84%.",
+    "Per quanto riguarda il mercato obbligazionario italiano, lo spread di rendimento tra i titoli di Stato decennali Btp e i Bund tedeschi si è attestato a quota 100,81 punti base alla chiusura."
+   ],
+   "fonti": [
+    {
+     "testata": "Milano Finanza",
+     "titolo": "WALL STREET: commento di metà seduta",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0hNay1QdUZlSjF3VHlUbUwzbG1GUmd2M1ZyRm85N3dWbVhZN0lURVZFVG1xWVk1RUF2MHZCVVVNMnpQcmszNGNXbzJMTVhGSjZLLXZPcV9WQnpYYXJLdlkzbVdJZ3owbUV0Rlp0YUNqc3JXTHRMR1c1aEQtTGI1MlktMFVueDg5UGtucXhabFFTM1pmMy16NEtZYw?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "*Nasdaq: Composite in rialzo dell'1,57% a metà seduta",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUhwbTdKNkIzb3oybnF3OGlnVUlKYWlIbjJoRmpzTklCTFB6My1GaWRMcm1hNGtkOGUzUDQzS1JrTTJkeEpsd3oxOG5JRzVlSVhNcm0xQUR3ei01VFIwNS1qbFBHWHoyRE1KS3I3TEhaaTJpSXQ2clNwbnoyY3BPcTVrQjVONHFtRTlOOVhDNFV6TlRPVE0ybmV5YmhVb29RdkNjZXNEUmdRZ1F1aGV3?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "*Borsa Londra: Ftse 100 chiude a +0,84%",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTm8xZ3VMZmZITkNwaUZrTFo2VTVSZlExaVRNS2w1SnlaTzh1UG5talQ1R0RiWDliWXdndnNIaVBoZzEyYlFJVmVMV2V1bDQzcEJCUVZJckMwTkVxV0lzLURBLXBjTk9KS0lOakVjQlVUdlVhMnByRVBkM3I3cElwX2oxTGc2cFQwTEJaaTZtRUxOV3NyRjBHa0I1OA?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "*BOND: spread Btp/Bund chiude a 100,81 pb",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGVHRVg4eE1ZUUk0Ny1ycnhyMldRckM5NHQwZnZuSDhhX0xtR3NjUTFzdVd5SE5hV0I1Q0RiYmR5eUdYX295aGdZQ08tRklsa3ZBNWt5dlRQT2tEb3gyNmxmcDlGbHFLOWl2UlhPRUlNQnVMTTc0TGg2MDFQbWhiZmNVZWFSSFktOWs4R1dBSXRGb082bUw5UC0tYWNtbnhn?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ace0od9",
+   "cat": "fin",
+   "titolo": "Manovra 2027: via libera a Quota 64 e stretta notturna alla Camera",
+   "sommario": "La sessione notturna alla Camera sblocca la misura sulle pensioni e le norme sul silenzio-assenso.",
+   "corpo": [
+    "I lavori parlamentari sulla manovra hanno subito un'accelerazione durante una seduta notturna alla Camera, che ha visto l'approvazione dell'emendamento per l'introduzione di Quota 64 in via sperimentale a partire da maggio 2027.",
+    "Tra le novità emerse dal dibattito in commissione figurano anche il via libera al meccanismo del silenzio-assenso e l'arrivo di riformulazioni mirate per i precari della ricerca e altri settori, nonostante le tensioni politiche e i rallentamenti registrati nelle fasi precedenti."
+   ],
+   "fonti": [
+    {
+     "testata": "Adnkronos",
+     "titolo": "Manovra, seduta notturna alla Camera: via libera a Quota 64 da maggio 2027",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjV1ZEFEcTAzT1IwUVRacXFycWdXRWE0bHRPTDJ2UHlfTk1rZkZZNjV6RDJxY3Q5TG1iMlNmdEswQ01CZzV2Mml4Q0JaOFROTS1qWEo2MTF2M1hZQ2lxVzRBYlo4dmRRSXhVOUJUUThqWloxQ2lyNWtPdERpejl6WFFUSnhZTkNLQzVJWmVwbXhtUm53VF8w?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Manovra, pensioni: via libera all'emendamento che introduce quota 64 in via sperimentale da maggio 2027",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOMDRHSDFudkZKV2lBcXcwQVVPYVd6ZnVob0c2Y1R4MWt6YmV1QXBkYThaSWFNQjFyT2dMZE5NWWNfVWx5blZ3N0NrNEtxeVV2ZDJQWHB5RE1pajl5SUFHUTZOcG5GS09tYTZMVkp5ejJOT000amM4UkgwaVdrbVY4a21BMFRUaWN3b1pxeTZpQmFJQVp1dlhuUjRUT0MxbWNTajZWN0lJWXkxblMwRG9CVGQ3YTBEMzZ5WEpQV3RDa0o4WllhaDBqR3FOMGNETC1PMUxqa29fNFg4QW5wNk83UnlYN2pvTHhRUmRhakw1TndES28zT3hZOWQyVW1ocnNBX3p0QkI2ZFAzQjRfcDgyMEVmLWZjLW13RVZUT3FzWlllaDlRcDFyWdIBrgJBVV95cUxPRERyT3JrQWlhSFpvdERYcVBBYU9CUW9LVFM1VWtzS2VONHBiR01VYlFBamhSQnhIMGdjaTFFN01TUG5ubVlON0Jab0UzS3gxc2tkSnV3Tk5nYmt3MHZMZ0QxQ3V4RHRBUXJabnByV2dFSi0tamx3am14amc0UGR6V2hBNTZzTy1MVFIxS0FoN2Y4dHk3R1c5NjZ4Qm4xLTVoQk1yUk4zT1E0ZExpcU9uby16ZlIxN2QxbnJlOHR0b0xvVXY5M2lGamphdmFyZlNXMXpNMi1DS2x4MGVTb0Q2WHNScWstRlQ4R1NfSEROUzBQbmpFTGsteUpUV2t3RFkzcm8wQnJrUUNCZ3pnZHk0ekFPM2c3Z05RZFFtdGlHME51bTJoNWFaa3hqUjNrZw?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeDlvdHpsQTNqeUJGTmdSd2U3aWtXZ21IRl9XRDdtOG9yTUY4SjdkZWZUZ3Z5TE1UX005bkk5VnpERFVIbDBDWVBxMTRRMlBUS2pmeVlvOUFjS082VkFCWFBvWFRpeFB0bTdYbUV4NDk4ck1nQm5oUzNaZFNtTWYwVGpOOUdGa3Q2MFVHQ1gtLWdTX1R5VUV3LVNjLTc0Z2xGb0RiM3ZXS3BpRUF5MGM5cVhpeHY0Tng3Y1FwUk1yd1U0VlRKSUx6c3BFLXZLZVRxT0daV1BaMFpmdEdwQ3NIaElyVS1WMkhuWkkxOXZhdFdBeFFwR1lmTGF6LUhCenUzcTNr0gGIAkFVX3lxTE03eUZ1c1pfWWY3dVlOSkNyZUVHc1JsVVNTUnlRS1FoNEZlZnJ2ejU3QTFHOEQzd2tKWnRqMmh3WFRjby1jbVdkb1g0cXdnYzJBUExMbG5falEyWlNTQ0w2b1Z1SnEyS0Z5ZVhValhhNWhtTzZDZTBzeE1jWE9hSjFlVmgzdE9iSHpvVy1fa0tBRWM4TUFDR2Q0NzJ2Z3g5WS00SGNoczljQzMtVDllOWowZEswZmp2UmxiOXlBVjdkekVDYTJEZEJRSHAyN2FPb2RtUFdkZ3d5d21YZFZlazh0V3NxUnhXMWRfVWhENmN1Q0Fib1JXRDEwQlNYa0lzcThKb01QcmVXag?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQenB3S1pNc0RpQjA3ZXNkTGludWtqQzl2R3J0WDRVY2pjRVh2aXVSR1AzdlBqY0tLLVRFME9QRTRGMmRRUUxIaGE2YUhJd3FhYzRwRjkzMlc4TW1vLTR1YWM4WkluNjV0anQ3T2x6SHFIWVJVNG5QT2RfRHQ2YW91cHNLRHltQzRqcmhkd2djNUJobXpBQUk0dHQxcVRnMnI0ajdjN25aVXJpeXZic2pmTURvellEa3RrWXdtM1FSb05NcXBUUG5jcWxhVmhpbFhxRGZKSEdVcDVpZm16WTNFbDRpTGVpakZVbDhxQmFpUkJ2Tk5CMUHSAfsBQVVfeXFMT3FlN01hd2JFUUhrdS1yb3EzSHJOT09idDE2UHlrT2R3elZtXzhGbnBsZmtId29lMUN6eU1MRkZXbW5jaE1ob0JPZ2hxOXB4YXlUZTczTFA0WlFvVUNaN0J5cEZLR1VFRFUwX1NVU3RMRGp3MWE2NzVuX2tRYmxqbE1LZEJVbHpiLS0wNk1VTk5oci1semtLbmNCSFZSaENJQmtYOFloaUhfa3pMNktfRldkU2hXMjFta0JOcjV3QXpZYlhmd0FLZFlXNm90UG56ZmZYRkF0SG13SjZ6SFFIMHppbWh1OFRRTTFCdUd1UVM1a2dhZVJlczRMTk0?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObUFzdll5NUhOYnhvaDZCMEhPS3o5NlM5N21XclFXLVNTbUJncFFCZnRwMloxVlNraUdScVk4M2V0VXlVMGd0RF9iNDl1MHptUnRFMUF1cnh0aHl0aUFVZ21wQ01JNFVSalctcnVmQ1Y4X3Y4ZndQZ2lQU1o3SFdfR3MySXlPMEVTTXowVi1INm1ucVRTNlhINTRPWDh6c0x5MnBXSnl4NTZQandSTUJ6d3BGX0xEWUgxV2JnYTBQWndDTS1EaEZMaFhIUXNnWkN3bGpXQnRhMExROVhhSEJ5U2dHeU9zWnUwdk1hbzNfaTFXZGEwSnZ5Q1AwQWpzcmhB?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNzdBZFRiNklENndRVzNpNzNMaHRlM1dac2xYdENTVkItQVVCbjdrbGtGNGJXcVRIZEhvYUtNWDUyemdQS0k2aWlwZFA3VjFNMTZ5X1N1U1NzNmNpQTBTZVc5Y1dNVTFhdUNqMmVvQ3h5Xy05SjQtLU80b2FtVVBuWVk4ZVBtY010YUQ5cHhLejQ5d01DWkx1ejM2UEF4U2NjNEZfU2lUSzlBZFo1ZUlndlpBcXl4c3BveGhPRHE4RnRINXVkSXd2UlBmUHpMRGlRcXh2dmtSOXdrTzZSX2hPbGtzRGItdXFLRGUybnpTdDctd052V0x3?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "af2x8i1",
+   "cat": "fin",
+   "titolo": "Manovra e fisco: salta il condono dopo lo stop del Colle, arriva l'exit tax",
+   "sommario": "Il Quirinale frena sulle ipotesi di condono fiscale, mentre la manovra introduce una tassa sui patrimoni all'estero.",
+   "corpo": [
+    "La partita legata alle misure di definizione agevolata ha registrato una battuta d'arresto a seguito dello stop imposto dal Colle, che ha portato a un dietrofront e al fallimento del blitz normativo sul condono inizialmente discusso in commissione.",
+    "Nel frattempo, il testo della manovra si arricchisce di nuove disposizioni fiscali, tra cui l'introduzione della cosiddetta exit tax, un'imposta mirata a colpire i contribuenti ad alto reddito che decidono di trasferire la propria residenza fiscale nei paradisi fiscali."
+   ],
+   "fonti": [
+    {
+     "testata": "Fisco e Tasse",
+     "titolo": "Legge di Bilancio 2027: condono e bollo conti correnti, le ultime novità",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0hSc0Z6VC1PVXhDSGJUNmRxZjZ5MkNORVlJdkVaQTk5bWdZamFlbDVWY3lfMHZtNFlQYlNwYWdxem5QbEZrVkVVbkNMUExONkdiSmRGTENmZEdtcmNiNVNYNEhaZ1lCYXVjckFMaklmaG9JRXNoN2NoYzJXNkZ3ZTRSaExCNWlhcjQzUWdmM08xS3VvbFp2MWdVWnk2OC1jSjRaME9MaGNmZjJFTGxPcFYzMm4wekgydW1QVlZXMDdRTk91NmVF?oc=5"
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Manovra, la partita del condono: lo stop del Colle e la mossa di Palazzo Chigi. Cosa resta",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHdCTE02amxPakNfRDRXN2hvbnFoRUJOaFFKSEpvZ3FwX09GZ0h1Z1VWWGJ3ZF9pb1BHSzFuOWhVUnJKTE96TmF1VkJPWVhnZlU3Qmp6Z19jbEFlMTFaY3VybzhadE9DdDZRa0JBV2NPWHBxblliQmRFQk1HUmd3MXR1RnMwZ2tHMExKNjZIVU1lWGUzcjJJelh5YUdMNERQdkowdXQwMDZCZkpodHZOY3NqY0ttWjgyblFaOA?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Manovra, ecco l’exit tax. Come funziona la tassa sui Paperoni che scelgono i paradisi fiscali",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHplWjVReDBFQlJ4WUpXTWhLRGJ4ZVpFZXNaQzdnQkVhXzhBYXZYRlV5TUhtdXI2SHZOaHZWMlZKV2JxeEFGWGRBT2JUbjVsZHgxUzNLZ2RrdmV3M1NNcUxUV05MQzNvcW1aN01QR2JBOHJ4dHVPMUlxWlA1SF9oM0dDWi1vdzRfM3ZUV0hkTHlNM0h6Vmx3?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeDlvdHpsQTNqeUJGTmdSd2U3aWtXZ21IRl9XRDdtOG9yTUY4SjdkZWZUZ3Z5TE1UX005bkk5VnpERFVIbDBDWVBxMTRRMlBUS2pmeVlvOUFjS082VkFCWFBvWFRpeFB0bTdYbUV4NDk4ck1nQm5oUzNaZFNtTWYwVGpOOUdGa3Q2MFVHQ1gtLWdTX1R5VUV3LVNjLTc0Z2xGb0RiM3ZXS3BpRUF5MGM5cVhpeHY0Tng3Y1FwUk1yd1U0VlRKSUx6c3BFLXZLZVRxT0daV1BaMFpmdEdwQ3NIaElyVS1WMkhuWkkxOXZhdFdBeFFwR1lmTGF6LUhCenUzcTNr0gGIAkFVX3lxTE03eUZ1c1pfWWY3dVlOSkNyZUVHc1JsVVNTUnlRS1FoNEZlZnJ2ejU3QTFHOEQzd2tKWnRqMmh3WFRjby1jbVdkb1g0cXdnYzJBUExMbG5falEyWlNTQ0w2b1Z1SnEyS0Z5ZVhValhhNWhtTzZDZTBzeE1jWE9hSjFlVmgzdE9iSHpvVy1fa0tBRWM4TUFDR2Q0NzJ2Z3g5WS00SGNoczljQzMtVDllOWowZEswZmp2UmxiOXlBVjdkekVDYTJEZEJRSHAyN2FPb2RtUFdkZ3d5d21YZFZlazh0V3NxUnhXMWRfVWhENmN1Q0Fib1JXRDEwQlNYa0lzcThKb01QcmVXag?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Manovra, ancora lite sul condono: il dietrofront dopo l'alt del Colle",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObllRSV9OeHFWQWRsMDJlcjM5X2dxY0JRLTkxRXRBZTB0NmFLSjFBYnFvY2diNFBnZ0o4WHFUYUIwNXYzTEJLSWlVSzAzeVpJTXdlX3NWNW0tUWJYUkNBU0ZUZjA4dDVCWTlOUnNld3BlWmpuWVRqR3dTOWFaRkRqazFkTXZvdG9mNy1fTjNTUkxQSWtrU0tPdlVfQm5xaFN1TGtYc3UwYkNZalM5WkhJaHg1UWFlWWRBX3BrMTJkLWFwQXVTNG1zNngxeXdGNXZNZ1VWaXpxZ3ZGZVZrWFRESUdOYzNKM1U2b0tCRTBiUjY5YUJDVGRoTFZ30gH_AUFVX3lxTFAyQ1pRMU9HOEFXZ3BSbmtWQmxxcTllVkk0Q2FLZmtmRGFLVndtZlByN0VNdW1yaXVpd21pY21QdF9vamM4Sm45dFFHQXNWb25QalpLVWcyV1Q2TVVQVFpFNjFBZHlGSmlzNzBBcUdHTjZhT1g2Rkx1cEFRWGM0cDhUTUhLS2U1eW9tdXIzWmFwbnZQV0xGbm9KV3RsWi1pbFNGV0w0a1E1OENQYjVDaDRIN29uYV9QYVppaTFGeTV5Mnp4ZkVUTVUzS2R0RVpwa2pNTVM4Y25NU0Nrb2VvWE1BT2paQ21JTmVZMmktdUVOdkYyOWJHa1ZqSDQ0SGd3SQ?oc=5"
+    },
+    {
+     "testata": "RaiNews",
+     "titolo": "Manovra, le novità: sgravi del 30% sulle assunzioni degli under 30 ed exit tax",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOXzlqdHJRODExZG9fbzNpNnRpR1FDZU94RFBtSWlhVjhEZUZwdmw2NzdWUFBwMnZoc2tvRGRvdmpLNWs2NzhCdDRIM2Z5Vl9lbDNRMXpHZzVoRzZuRDNLUjN2dGpvT044RnU2enhIZ2NmYmpQSXl4RUpSVW9SeDlPZXR3N0tfNC1QeTJ2OWxzaGR4U08tOVlpNGw2cHNHbkZTQWJGUE1leWdEZ19xLVNmeW1TdnhCRjBPUzNZVVJ4MFI5NFZOZWlMZ0VveGhiZjcxRVl1d3ZxRGptRXRTbEhIUUlDME5nWWpuRWx0am9PNzlad9IB9wFBVV95cUxOODdZVklhckhSdHc3R3FjNllqaVRpejYyNzBoZWs2UjBoNUlrUGJKdEFSYm9aaEVhTFg5b0tMOF9adWt0NS1jM0lQVFNPTzJyM2llRFBINHFPMWJiaXhKMC16TV9LLXRVRmZwLTA5akxTc0VjcDYtMFBFanFnbnNEMjlPblBFbUFSWWowOU02RUR1c3o3YzdWS05aYmZTMERTYUdIRWFzelZsSjRZTkZqWERrcEFuZHY1LU5fd25COVZBc29wN2NmMWFSWWNQMGM1cUk0RnpQcVZrMi1xZFBtenJRbWR3R2JfTGFwSW1oeEdPOEFHaGU4?oc=5"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Manovra 2027, via libera in commissione al condono: c'è silenzio assenso",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTZkNnUwSF9JdEVyb3E2bDVCNzREN2NnRHIzUVAzWUJ5Mnp4MElPdW0zOGpla1daRkRZY0FOYkphQzRYOXhVYU0wU0gxclJOdWFQcGlJNWF3YkdXWHJXNGVGTUc5aDFuanJoSS13VXMxRmlkOU9fM1hKQVIwXzVSSFVWV19PZlFQRmxIanhqRHZTc05YZ3BB?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a1jv54f",
+   "cat": "fin",
+   "titolo": "Imprese e investimenti: slitta l'iperammortamento e arrivano fondi per PMI",
+   "sommario": "Rimodulati gli incentivi per la competitività aziendale con il rinvio dell'iperammortamento e nuovi bandi.",
+   "corpo": [
+    "Sul fronte delle politiche industriali e di bilancio, le novità per il tessuto produttivo includono il rinvio al 2029 dell'iperammortamento e il contestuale ritorno del bonus per le aggregazioni tra imprese.",
+    "Inoltre, si segnala lo stanziamento di risorse dedicate alle piccole e medie imprese, con l'apertura delle domande prevista per fine gennaio per un plafond di cento milioni volto a sostenere il credito design e la competitività."
+   ],
+   "fonti": [
+    {
+     "testata": "QuotidianoPiù",
+     "titolo": "Manovra 2027: l'iperammortamento slitta al 2029, torna il bonus aggregazioni",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2dwNTZMdWVzdW5GVTF4YkVOLTRPMW9Nbjc4VXlNdUtQNHNwbi10SEVwT2FsNER1dDN6WjZyb0E2M1J0bE9JSmswSFpWdXBnNzNWcTZGVEtSb3lUSXE4QXlJWHg4cVV1X0FIZF9Pc3gzQ0toQzh0UlZNQWtpS0lEaXFqdU44c0N0Wmtmc08xaWNESTUzeDRlWWs4ZlpBc3JuUTlYR0NIVk5rMnUxQllMV0R3ZS1scV8tTU1FdWRn?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Cento milioni per le pmi: domande dal 28 gennaio. La manovra rinnova il credito design",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTksxdFBMY1plakxZV3RzLU1vR05Ud0ZsX29TeHFPQUtoeWRFZ1RPbE1SeEJXRjNrcmJ2b3NwemlKNUd3Y0RQYkItUVJzd2xWNXdaRnU3c1ZVa3Exc1FPa0lOaFNlOTZneXNZVDlfOEVobW5lTDlyR0R4VTJCZ0JBdkxyNUdpSEhDNTdzVTNjTUxfNFF1VlpJX2JYZFlPdU5mTFJTaDNWeTNzeDFVUjFTZA?oc=5"
+    },
+    {
+     "testata": "MEF Dipartimento del Tesoro",
+     "titolo": "Innovazione e competitività: una priorità per l’Italia",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeDVmcEpmTExfWklWSE0yZW9SNmxYTThRM0tVQnl3RTNLeGR0SWVMZ3FSSHVOQXp4b0J6eWFNRzVtdVJKQnVreDFEQkd4dEZOZkp2TjJNdzhIWkYzcmRsXzczN0J6NXM0SncxVWtaS3lxY00tWklhLUVIa0FNYmc2ZER2NGNOOV9nRUs0MXBYOU55NEN4dTlqV3FiMC1pVTU4Z3NPa09pVWtIeWlPdkxwSVRhM281M3d4b3hJaEczYmxPZ0hPNExwRVB3eGFBLVk0?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "age986d",
+   "cat": "fin",
+   "titolo": "Sanità e welfare nella manovra: proteste sindacali e accuse sulla non autosufficienza",
+   "sommario": "Le organizzazioni sindacali e le opposizioni bocciano le scelte di bilancio su sanità e servizi assistenziali.",
+   "corpo": [
+    "Il pacchetto di misure sanitarie della manovra scatena la reazione dei sindacati di categoria, che hanno annunciato nuove proteste denunciando un presunto favorendo del business sanitario privato a discapito del Servizio Sanitario Nazionale pubblico.",
+    "Dal fronte politico, le critiche si concentrano anche sulla gestione delle risorse per il personale e sul tema della non autosufficienza, con l'accusa di aver eliminato i vincoli di spesa sui fondi promessi e di scaricare i costi direttamente sulle famiglie."
+   ],
+   "fonti": [
+    {
+     "testata": "Quotidiano Sanità",
+     "titolo": "Manovra. I sindacati della sanità annunciano nuove proteste. “Si favorisce il business privato. Spariti i vincoli sui 500 milioni promessi al personale”",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTDJqckQyR2JxSmdMS1ViMUoxaUEzUC1fdC1iY2hNaGg5N0Q0V2VweFA2OG14VWpvN1BTbnNWNUx0WTd6MDJnM3psUG9EN2kybVd1WmdxUC1hbUxTT2xua04teEFlMHAyOGF6M3RlQ1NvdllPMGswbE1xLUZZalRRRUZrMDBCUnhnWVhVYTdPU3h1RUZwR2lkRHlwXzFPU1Y3NHJ0bVJTRDdtVnZTLW9MUFhhbnRVLXpmdGZ6SjRiUGtLT3c0NWtxWVdrdFRrVDk1WG9zY2Q4eEdPaWdVZEdRWnB0dE1ld0FRaFVpTmtRZHBWV1dGb3ctMmRTLU4tQVF5emw2dy1RdndNakphcHZYMUJiNjc1aFV2MlhpRmJFNA?oc=5"
+    },
+    {
+     "testata": "Tv2000",
+     "titolo": "L’Ucraina divide il centrosinistra. Sindacati contro la Manovra",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFZuTWl1ZjhFNzNCQ1ljV0JQZGk5WVNYOUFDZWNudmJuajRuWjNsRm53T0pQd1NaeDItRDl1TnpyV3FmbXpBMDRFdlJLZ3pRZ3BuWnB0ZWYwOWVVaEVCVTNVNkZfTGVyeUZHYmNJVzhJalNuMzdKUl8wc1BVUTdocVVPb2hqd1BnSVV2V1d4V0xzd1FsNy1xbWxFVFp2QQ?oc=5"
+    },
+    {
+     "testata": "Quotidiano Sanità",
+     "titolo": "Manovra. Malavasi (Pd): “Governo scarica sulle famiglie il costo della non autosufficienza, a rischio i diritti delle persone con Alzheimer”",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLWE2aHdkcmhoa21DclZFMVBuWkpFT1NEMUppYXFaUE4zMEdjUmpOVEhfODN1cFlHRHdQQmRJdEthUVVpeHVJVmRNZXdwT1dOT3JqY2tnb0RmOGYtNE9GNGxsYjJaOGJraXc3QTZfc1g4ZG1yM0V4LWZaV0JKTGl4UWdsQ3p4UGdwblNzMkM1TGxKdEZHVmdyVTFwdlZGd2UtekluekJJRmZDZHcyTWZGRXdYUFBXNU1hUnpjbmtpZ0NqMGp4WFRkOER0Z0g3R3Q4LWtTZDhuOFVOLWJnYWdZVjh1aWRlS3dVWHJrZExweW5uMGx1N1JrcW9jRi1nSXlfOXk3NUhacTFQamZv?oc=5"
+    },
+    {
+     "testata": "Fp Cgil",
+     "titolo": "La manovra si ostina a favorire il business sanitario privato invece di investire sul SSN pubblico e sui professionisti. La mobilitazione prosegue.",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUk5zTHFUUTFDUVJmQXY2RzVHbHBqVDRXLWZVckpyU2VHbzRTTXF0RWY1UGtlUEMwT1U2dTBMX25zSU9yeF9PQlBGU1BSY1hrUDYzb3NwWFpoaGVjX2ZneEo1dlNxOTRCN01LSTkzU2todXFDVnZrSVd5Zl83cmJWNFVXWGxLSG5ZdmJNX25EMnFDdU92R0lpTFd3TUpFUHNxRnlRNndzb2NvUXJuclBsSkhMVHpyRWtlem9CNkNWS292UjNSTU93LUtTYmRlZzdFQXowOE5mZHFVdlJYNU5ZcXBZdXg5bTlIMHRqeHlzaG04MzFLdUlLQ0tnTUdXNmRNRldWdjhBMjVJcE0?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a22dleb",
+   "cat": "fin",
+   "titolo": "PA e innovazione: dati aperti MEF, sgravi under 30 e cloud dei colossi USA",
+   "sommario": "Spazio alla digitalizzazione nella manovra con l'apertura ai giganti tecnologici americani e incentivi all'occupazione.",
+   "corpo": [
+    "Il quadro economico e amministrativo si arricchisce di interventi per la digitalizzazione e il lavoro, tra cui l'introduzione di sgravi contributivi del trenta percento sulle nuove assunzioni di lavoratori under trenta.",
+    "Sul piano della pubblica amministrazione e dell'innovazione tecnologica, si registra l'autorizzazione all'utilizzo di capacità di calcolo affidate a colossi statunitensi, mentre il Ministero dell'Economia e delle Finanze ha reso operativo il nuovo portale per la trasparenza OpenDAG."
+   ],
+   "fonti": [
+    {
+     "testata": "NoiPA",
+     "titolo": "È online OpenDAG, il nuovo portale dei dati aperti del MEF",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhPZXA0TVZheGhPOXlQWTl4LXR3Qm1TSUhNQjVvRk9NMmF3R0xNSXhIRXJTNzN0WVAtTWhYdi1UYkhjcnlGQnNNQXVFU3N4d0R2YlNxQ1l4YWlLOUlfX2tSczkteXN3N3B3dzdHMEY0ZXJLalktVzRManhyYWRpbTBkTVN6LXRTeEdRNHVXZ0tjTWFJeEV2UmlSRm9FZw?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Manovra, capacità di calcolo per la PA: via libera ai colossi Usa",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZjM2VVZ4bVRGb2hWRENYUEVSWXNxTGs3UVJjNTV6b1pRWVZpUDB1WGFPT0Q1V19LVF9OYXpsR19ZdFpDRXJfdUIzQ2YtRTZzNkZWdDY2N3pIeVU4QXBoZjR3Y3FIaldGaDlrZ1ZmQU9RR21QNWNrTG00RFlQMG53Y2FZQ0tCa3daMXVSVHF0bFVEMWEtd05wOTdGMEZoRnk3Mm9meEUyTmU4Wi1SUjlv?oc=5"
+    },
+    {
+     "testata": "RaiNews",
+     "titolo": "Manovra, le novità: sgravi del 30% sulle assunzioni degli under 30 ed exit tax",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOXzlqdHJRODExZG9fbzNpNnRpR1FDZU94RFBtSWlhVjhEZUZwdmw2NzdWUFBwMnZoc2tvRGRvdmpLNWs2NzhCdDRIM2Z5Vl9lbDNRMXpHZzVoRzZuRDNLUjN2dGpvT044RnU2enhIZ2NmYmpQSXl4RUpSVW9SeDlPZXR3N0tfNC1QeTJ2OWxzaGR4U08tOVlpNGw2cHNHbkZTQWJGUE1leWdEZ19xLVNmeW1TdnhCRjBPUzNZVVJ4MFI5NFZOZWlMZ0VveGhiZjcxRVl1d3ZxRGptRXRTbEhIUUlDME5nWWpuRWx0am9PNzlad9IB9wFBVV95cUxOODdZVklhckhSdHc3R3FjNllqaVRpejYyNzBoZWs2UjBoNUlrUGJKdEFSYm9aaEVhTFg5b0tMOF9adWt0NS1jM0lQVFNPTzJyM2llRFBINHFPMWJiaXhKMC16TV9LLXRVRmZwLTA5akxTc0VjcDYtMFBFanFnbnNEMjlPblBFbUFSWWowOU02RUR1c3o3YzdWS05aYmZTMERTYUdIRWFzelZsSjRZTkZqWERrcEFuZHY1LU5fd25COVZBc29wN2NmMWFSWWNQMGM1cUk0RnpQcVZrMi1xZFBtenJRbWR3R2JfTGFwSW1oeEdPOEFHaGU4?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a4rbgva",
+   "cat": "gov",
+   "titolo": "Vertice UE lampo e stallo sul bilancio: nodo Ucraina e tensioni sul Pac",
+   "sommario": "Si è chiuso in appena 58 minuti l'ultimo vertice dei leader europei, segnato dal mancato accordo sul bilancio e dalle divisioni sul prestito da 45 miliardi per Kiev.",
+   "corpo": [
+    "Il Consiglio europeo ha registrato un record di brevità con una riunione durata complessivamente 58 minuti. L'assemblea dei leader non è riuscita a trovare un'intesa complessiva sul bilancio comunitario, lasciando in sospeso questioni cruciali per la stabilità finanziaria dell'Unione.",
+    "Tra i nodi principali figura lo stallo sul pacchetto di aiuti e sul prestito da 45 miliardi di euro destinato all'Ucraina. Sul fronte politico si delineano divergenze tra i governi, con la premier italiana Giorgia Meloni alla guida del fronte favorevole al Patto di stabilità e crescita, in contrasto con le posizioni di figure come Friedrich Merz in merito alla gestione dei conti europei."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Giornale d'Italia",
+     "titolo": "Vertice UE, record di brevità di 58 minuti per l'assemblea, saltata intesa su bilancio e in bilico altri €45mld per l’Ucraina",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQnNPV284bnlQSFIwMDRCVmNqa3BDVzM5NmltbkxHWEtjSFNNckx3cDVOSUJ3Vzh4cDBnU0EwdDhJbUx1MEJxRTA1Rzh2eDFCdlQyQVJXRzBSNF8xVVVOaEVFLUdqV0ZacHpnYkxQelJxejV0RnlaSjlDNkR1MWFYakZFbHBYT1VhQ0ctX1F5YlBEUF9mZXBKRXNZNkpTYng1V1NOX1FsU1ZkRGpZZ281Uzg2dEhuY0VMSzRhdXdTdE5fbHJYWXpfTFdSR3B1QXMwTEwtOExDdEhWR2tvUXdibDFZMzVlTFBhcWE5elZZS204QzB2R0ExeUJScXFIcUswZUExdXVSMi1zQQ?oc=5"
+    },
+    {
+     "testata": "OmniTrattore.it",
+     "titolo": "Meloni guida il fronte pro Pac: scontro con Merz sul bilancio Ue e dubbi sul prestito da 45 miliardi a Kiev",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBib3pEYUZGVWhaMmlRZE1MSmFmMDNyOFhFX3ZIVENVVEFkNHBRUVY3YUFKbmJyUXl2bUxwQlBwWU4tRFFJeDc2cy16Mk94bEcxb0pwQTNOTHNoN0wzMzlmX2o3N3ZwcUpVYWoxUDBhOWl2UjZReHdYUnZKRQ?oc=5"
+    },
+    {
+     "testata": "Per Sempre News",
+     "titolo": "A Bruxelles il vertice UE più breve della storia",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjN0aXF3ZFg1b2ZGY2hnWkRlYTIxOTdWMlR0VUNlQWtKS2Y3Q04yXzltM2l5RE9zRUloeUdib3pJOG1zb3R0MmttTWJwOUtabC1WREF3SV9fNllZWWhkVnhwOS1oOVp0VV9YQ0M1R0xKaVpIajNDaU8zZWhxckZUNQ?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "aqwcv5",
+   "cat": "gov",
+   "titolo": "Francia: approvata la manovra 2027 ma i rischi finanziari restano alti",
+   "sommario": "Parigi vara la legge di bilancio per il 2027, ma le difficoltà fiscali del Paese continuano a pesare sul futuro economico e politico.",
+   "corpo": [
+    "Le istituzioni francesi sono riuscite a far passare la manovra di bilancio per il 2027, offrendo una tregua temporanea ai conti pubblici dello Stato. Tuttavia, l'alleggerimento delle tensioni fiscali appare limitato nel tempo.",
+    "Gli analisti e le fonti internazionali evidenziano come lo spettro di una crisi finanziaria rimanga sullo sfondo, destinato a riaffacciarsi in concomitanza con le prossime scadenze elettorali presidenziali."
+   ],
+   "fonti": [
+    {
+     "testata": "Politico Europe",
+     "titolo": "France passes 2027 budget, but specter of financial crisis remains",
+     "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "afj3uoa",
+   "cat": "gov",
+   "titolo": "Accordo UE-India e dazi: tagli alle tariffe doganali per vino e birra",
+   "sommario": "La Commissione spinge per la chiusura degli accordi commerciali, mentre l'intesa con l'India prevede forti riduzioni dei dazi su vino e birra europea.",
+   "corpo": [
+    "La Commissione europea ha sollecitato i governi dell'Unione a concedere il via libera definitivo alla firma dei nuovi accordi commerciali con l'Australia. Nel frattempo, sul fronte asiatico, si registrano importanti novità doganali per il settore delle bevande alcoliche.",
+    "L'accordo commerciale con l'India introduce una significativa riduzione dei dazi doganali applicati ai prodotti europei: i prelievi sulla birra UE scendono dal 110% al 50%, mentre le tariffe doganali sui vini europei subiscono un taglio drastico, passando dal 150% a una forbice compresa tra il 20% e il 30%."
+   ],
+   "fonti": [
+    {
+     "testata": "Vinetur",
+     "titolo": "La Commissione europea chiede ai governi dell’UE il via libera alla firma degli accordi commerciali con l’Australia",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0ZqV1lCZVNFOVhGZ2owQXpkUkwxSUlCT1k4UFZLTkNqaVhDMmEzN3B5TGU2TF9DTUxWLW9jSUNZRUpzekpCdWhGaUZqdGhNRWh0alNXUEltUHcya21IT016OXNJNldycklQSE5Pc3RLdEdEaWE0VGV2bVNHQ1JteTA0UlE5cTAzenhCVnNiQnJxTmtEQmItRTNrRzdxQUVJUTZpbXA0a2xSam52RUE4Sk5uS25KLWF2UkdQcXNSY2cwa2ZfYWVFQUx4dUxBVzJoejAw0gHYAUFVX3lxTFA0N241VmZxSGVLam9Ka1FIZkxUSGtrNzdBMVJSVEh4bGlES3F4UlE4TVQ2MmFDejN4dnJhOVgxT1pPV2FXM1I4RE96QWhtQVh4dDRCYmRERkhkU2hycVpyVWJQOGVaLTBhemFDc0otY1o1WHV1Sy1yTjVlcFVjVTY2cE1GaFFXM3VUX0VLZTY5U3RFcHdLZXhaSXB4TjJpV1FYajcxZTB4Rk9HcENpTE03bmlNMHZQUGZ5a19YbEZETGZrMnN6YnA3TWJpeG15YjFqRmtfVnMwYg?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "Accordo commerciale: dazio sulla birra UE ammessa in India dal 110% al 50%",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXRXUzlSR1JVZUMxVTcwd2IwLTJIei15b1FoNkVOREJZeU1hbFRJeFRiZVZXdU1JdTN3b0RWcTRMcVZfQm9yejA5YUVhV0NvSUN4UHIwbFYyYVhKYTF5WFhERk9zcEJBTHNtR0VTUUZmRVVKYUlDa1V6N0hJeVh2N2ZYb2JPdGc3a0YxdEp6c2E3V2lFbTd0eFhTRHpiVTVLa2QyZlFFbGdUY3RhUVdjMzFETGZXS3FSeGEwRDNuWmJ1UdIBxwFBVV95cUxOQmZ6WU4tMXM4S3NtVnY1WXNRTnNpaTNraUpGSzhhNXVSNERXcDYxWWpkMkVvemM1a0RhWjExdE01MXNqVElpY0RjalBRYUlaVWpwRXhDVVZUWjdnV0ItTF9wdWZVeFotMWIyYXRjN3d4amxOcjN2TGVCY2F1N3Fnam1FRGdSYm9kNFE5LXBXZzJLcUI3cmNiOTVkYWpTTTVWWUp1LXNBeEYtNGUtTm9BVFZnaUM2ZUFmeVFIWEQ1YVk5aFhBRGFv?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "Accordo commerciale UE-India: dazi indiani su alcuni vini europei dal 150% al 20%-30%",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ000ZXZ0UWlrSlFGMHdMWjRFNXJwWDl1WEQxMHQ2RXdiX2VXakpGNXh3WnNBY3gyQkpHeDFUeHlqSjQyLTVCWFJjRTlod0IxaEREcGF3aFlpUS1kck1BVWdiVmg2ZkVWVlh3MHdJQ1owcFg3QkdZNVZJSjNPaWVxcnc2bzRfWDEtZmVQbXlia2V4Nm1vZFZyQ2pPNWUyVnlzR2haVWV5cnQ3SzY2Q3l2S0VCQmQ1QnVkT01veXBtYkM0S21od1g1YVduVmdXVHRoYV9jVllaONIB3AFBVV95cUxQRkh2blp4a3J4dmY2ZUlsLU45YnFYR2hCc0p2QWtkTDJTSWtQQjBneUh3OXk4WTJlb1lnT09DUk1KM3dlNm5nMnFZTTkyaVdOZWthVHRDYnI0ckx4Y2dZY3NlcDRRWWZOX1hhdzNwaTRJTkYxVzVNYTRucHo0RHM5UnFaSTVwdEo1c0NCZ1dOaGNBNER1MThHMmdTbTIwSll0MEtHa3VoOG1zdTZxc1VqTE5IM2U5SlhISi1NQ0NpQUlsY3NZcEdvTTI1OVdZVTU5c0NkdW1pVmNIdlcx?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "asocvud",
+   "cat": "gov",
+   "titolo": "Germania: i Länder aprono all'esame per la messa al bando di AfD",
+   "sommario": "I parlamenti statali tedeschi avviano un iter di verifica per valutare la possibile interdizione del partito di estrema destra Alternativa per la Germania.",
+   "corpo": [
+    "Il Bundesrat e i rappresentanti dei Länder tedeschi hanno compiuto un passo formale verso una possibile procedura di messa al bando nei confronti del partito di estrema destra AfD (Alternativa per la Germania). La decisione arriva in un clima di forte polarizzazione politica.",
+    "Il tema divide profondamente lo scenario politico nazionale: mentre esponenti come il ministro Boris Pistorius sostengono con fermezza l'iniziativa, diverse forze politiche e settori della stessa CDU nutrono forti timori che un tentativo di bando possa produrre effetti politici boomerang."
+   ],
+   "fonti": [
+    {
+     "testata": "Politico Europe",
+     "titolo": "German states approve step toward possible ban of far-right AfD",
+     "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
+    },
+    {
+     "testata": "Politico Europe",
+     "titolo": "Bundesrat vs. AfD &#8211; Kommt jetzt das Verbotsverfahren?",
+     "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/bundesrat-vs-afd-kommt-jetzt-das-verbotsverfahren/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "abzpuud",
+   "cat": "gov",
+   "titolo": "Vigili sulla transizione: l'UE stringe sulle regole per l'IA e il settore agroalimentare",
+   "sommario": "Nuovi allarmi dalla finanza europea sui rischi legati all'intelligenza artificiale, mentre Bruxelles applica norme più severe sulle filiere globali.",
+   "corpo": [
+    "Il nuovo vertice della vigilanza finanziaria europea ha lanciato un avvertimento sui rischi legati all'intelligenza artificiale, sottolineando che l'Unione non può permettersi di farsi trovare impreparata di fronte alle insidie tecnologiche.",
+    "Sul fronte della sostenibilità e del commercio internazionale, le nuove normative comunitarie impongono alle aziende maggiori responsabilità lungo le catene di approvvigionamento, vietando di ignorare abusi legati ai diritti umani e alla deforestazione, in particolare per i fornitori di olio di palma."
+   ],
+   "fonti": [
+    {
+     "testata": "Politico Europe",
+     "titolo": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+     "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
+    },
+    {
+     "testata": "Politico Europe",
+     "titolo": "EU&#8217;s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+     "url": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "apnjkf",
+   "cat": "corp",
+   "titolo": "Enel Energia nel mirino dell’Antitrust per le clausole sui morosi",
+   "sommario": "L'Autorità Garante della Concorrenza e del Mercato ha avviato un'istruttoria nei confronti di Enel Energia in merito alle condizioni contrattuali applicate in caso di morosità.",
+   "corpo": [
+    "L'Antitrust ha aperto un'indagine formale nei confronti di Enel Energia per esaminare la legittimità di alcune clausole contrattuali relative ai servizi di luce e gas. Al centro delle verifiche vi sono le disposizioni che prevedono, in caso di mancato pagamento delle bollette, la sospensione della fornitura anche su utenze diverse e collegate, come ad esempio la prima casa a fronte di morosità sulla seconda.",
+    "Tra le ipotesi al vaglio dell'Autorità figura la possibile natura vessatoria di tali condizioni contrattuali. Secondo le segnalazioni e le verifiche preliminari, la prassi potrebbe esporre i consumatori a disagi estesi su più forniture domestiche a causa di singoli inadempimenti.",
+    "Da parte sua, l'azienda energetica ha replicato alle contestazioni sostenendo di aver operato nel pieno rispetto delle normative vigenti e delle regole contrattuali accettate dai clienti. La società avrà ora modo di presentare le proprie memorie difensive nell'ambito del procedimento avviato dall'Antitrust."
+   ],
+   "fonti": [
+    {
+     "testata": "La Stampa",
+     "titolo": "Enel Energia, indagine dell’Antitrust. L’azienda: “Norme rispettate”",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGUyRy01YlByY3U5SjA4bGZqb2ZMcl93dU9XODl6c3RVUzlyU0Z2YXN3bG9DY3Z6TGtiNVc2dWhfUGZQeEs2eklNeER5a1p0N2VkQmdfaHJ1SUJWZjZyRnVJdk5CUEVWVm1HcWxZTUgyU19UUkFScEh5QUtoTkJJeWxVeUdQbVFRcUZCV1llRURRM0t1eEctOGZxTTQ?oc=5"
+    },
+    {
+     "testata": "Hardware Upgrade",
+     "titolo": "Enel Energia, l'Antitrust indaga sulle condizioni contrattuali dei servizi luce e gas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU3V3T1ZIYVFFOU80NnAyV29aQ20wYjRiM1VtYVFmbEo0UElzYThXd3V4alRjSlBvRkQ4dm5OdWVWaHBKVjNhcEVtWDdpLUZmWUkyYm1uT3M4ZVVySHdhYkc3SU40Si0zYTNJeUNiZzhjWVJpQmpEMmlOOGFtb3NZUDR3WGhQMTVvbnNGbGRuUng4MEJYV2xsT2taVUJBWjZhUjRuNV9yaGQ3UkpaYzhKSEVWQW5wdkxLSGx1SUgyaFNqUVQweEJXS0R3?oc=5"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "L'Antitrust ha avviato un'indagine su Enel per alcune condizioni previste dal contratto in caso di bollette non pagate",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONUZ5MkQyZFc4cW5QSG44eGxTWW9KSkxmdkx5QkVpQWZCdFdadnk4VzhqZGh1MFpocm5BNjhqYUp1MnpzWGhYSUNKNzJGUFotSTZfajh3RTV5X1FyU2FVWWxIUXRaYzduOGZ1Z0QteE5GajNPQWp1c0J4X1BFSzVScTVzdHlXdw?oc=5"
+    },
+    {
+     "testata": "Business People",
+     "titolo": "Enel Energia, istruttoria Antitrust sulle clausole per i morosi",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUxBYUJRd3NaWDF3alJJTS1iUHV4WkZwUmF5dVdTSUR5b3RGSG9JOFJFeDk1eUhiRU5qTi1ZYWpUdTVheHllRUZ2SExaaGY5TXQ0RHA5R1RkMkZ5VThpQU5oSDBqbUhTSHd4dWN1Wk0zcU1fM25jd1VhYXZseERqX0lOZ2xMRTFpTXNTY0VBcXc2WGREZzJGalVPOGltWUN6TW0yRjRHRTdSOTRmTXh2Q3hSZW5FX2dicHZ2TjlR?oc=5"
+    },
+    {
+     "testata": "Traderlink",
+     "titolo": "Enel Energia, l'Antitrust apre un'indagine sui distacchi per morosità: la società replica",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWEJuRHVDQTBkb1ZyazFHdG1xd2dKOGNTajJNS0w1YXExbkR6N1Z0WWZ5Yi1iOFA1VkVGN0xULW5tRlNJZUJHTzFCZGNHeHI4TDh3UHRxNGNUMDhNWklzdHBOd2xqR21BNnk4U19pMFZXVXhCWDNSeG9sSnJubk1OcldoREhVdHdRN2IwOGJNUUNhMG5UNnZIVG80T0tiTl9YYnJnbUVRaHNNLV9tSk44Z1poeElfR2VLdzlVYTNVVmlvM3ZqMmsyZjBuWmZmU2VNZzdNV0NLYXljTVdyczVKNTV4M3VldEJ0?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Enel Energia, Antitrust indaga sulle clausole dei contratti: se non paghi le bollette della seconda casa rischi il distacco di luce e gas anche nella prima",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdXpxMXVRVzduTWN2eE44Q0VNYkROSlBaRUxJV3NkVThHZ1JmZDB1WndPc1NuX3Z2aEs3TF8yT0dfQlJxbjk5MmQzSmQ4ZEhuUkw0dXAxR2ZYY2NWVjQ1QW9RSTlXd0ttQlJSX0Z0RkhXYjhua2E1bF9JbXl4dW9KWm50X3NrX0Raa2FZcjV3RmNHRV85ZE9FanQ0Z1h3N0JxUTk5TFlmU2JLZWg1R3RuR3UxRzloSEZSZHNma3A3UV9oWXJFUmIzMkJqODRVUkExWC1fUkdTSXBQcGJBZ196bm51aVJQQmN3OEZxOUJEODVMQmZhVS16eTJhdTJxaWg5WGNDNkcxcGtYWUxPTnVyX2tNa1BJTDR6WUFmMXdQS2lmUFgwLUd4cThsX2tjOUNhcXIxNlJCQnZucWttWVHSAcMCQVVfeXFMTU5WZDcyZ2hBQkpDSWUzTXlpY0hFOEZxNWlJWWNRS2h4czVwZFpXVnRnV0lGZFlzT3pLZklOemgwWllmLUU3eDFuOUQ5cEltZ1Y3NU9aLXlKLXpiV2x1bm44eWotcFFwXzM4eTRZeTZaOUVGVGp6SXlTNXp5M3VWUng1UUtETUVxRmxId0pxenVudWZoYlJpVjVCdE5TYUI5THFkUGtqekV6NDQxZlRzMFIwTW5TbnIyUHJ5YnBDWGl4NG9NTFhxUExweUs1aFo0WC1Kd0JUT29mbEhnSXJWRm1KVWhqUllXMF9yX1VuX0ktV1NVN2tTdW5HMElQUjl0dnowVjhNaFRlUjZlWGlBNGs0czhEQnBmM184UFFzM3hFMVl6LWRRWG45QmdMWmpzbHZZY0l5aGNiYU1GVzItNDQ2Y2M?oc=5"
+    },
+    {
+     "testata": "QuiFinanza",
+     "titolo": "Enel Energia, indagine Antitrust sulle bollette non pagate e il rischio di distacco",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXpraTE0VVJNbDNMc281QWlaeXRJQnFwM2VYZVpTZzJyb21WYk9EQlVGalM5X1ozajUyM1l2ejI1TDFLaGVIWVlCdFNNNUxYV0psQ25qSFFaSmFnRGh1NGhrZlVTY2Uyc2N1YUlicTdTMXBHMzJmWktVQVF1cDhWaW9oM05HREl2X004Yy1TdjVCbFAzV0pjOVJrVzl0QdIBowFBVV95cUxQd3VIYVVtMTNfNDRWQkZoM0tpdjFBaEFYZHFLNDFlQkp3QU9oRlp0VnlieE15TVZVTEllbU1URTNWUDAwb3d0SUhrYVhyelVTblBXRkdDTWNxbnJiU0tDb3h5YzFPVi1jOU1WQUVxclppU0cwYnVNb0ZjOW9JMFk5Z0hjMkpmVHVyWFNKMG55ekFXdUFHNFlNYmhydURVNFNaWnNR?oc=5"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Antitrust indaga Enel Energia: clausole vessatorie sui contratti luce e gas",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaHVHeXZ5cUVxS3FfX3B1d3Rha1J5aFJCOFhsM0o5cVVYaGI5UEU0V2wwSFl6azhFWS1jZm9yUHowUkc1ZDgwc0F6WF9hemRvamlfMm9jaDlOU1h2V1d4T1JFX2Z0dE1jNTNrUFFibU1fMnp3LTdLRXh3UklsdlZuRHdmSHRKblQzal9WVFE4YjNYa1pOUDNMaDlmNUNaaVA4bVl2VzVR?oc=5"
+    },
+    {
+     "testata": "HuffPost Italia",
+     "titolo": "Antitrust vs Enel: \"Non si può staccare la luce ai morosi in altre case\". La società: \"È accettato dal cliente\"",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSmNKRHhuU2VVRW9iN0NOazBKNk5TUXh4aTZCZVkycXVhcGxFdm9Sc2U4U3h3ZG80enJ0bjRXNHB3SG5YNmROcnBHRXkydGlPb1FHbGRLLXRtRjhteE41QnNYTzJCdFNHU1IyeFJlUUxyZk1wRmtLT1d2X3NpYjJtNEc0WHpNUmhlZmhjWjJ5RkttQjdoYmFMR3packpXclBxS3FtVEdfemZaTjBqSE9oQXhqb3ZqVzE5dFA1aU90U01mWURnbHhkNHMyRmtMN011QTQ5S29rb1gxd3hnelZLWnIyWDRtVTlVMmkzSXZWcmtaTWRpWnphZVlR?oc=5"
+    },
+    {
+     "testata": "Punto Informatico",
+     "titolo": "Enel Energia: indagine antitrust per possibili clausole vessatorie",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzJRMTY4SmU3MEpBMFQzNFYteU1YallyTHRlY0FTZ1ppN1FBSS04OUh4Y1hRTFdnQzVRa2tkNXJDUHZHWjN0OTFJSFVoSXBYS2hFakxKTjA2NzlIa3JZdm56RTJoaXdJY010Rmx6Nkh1Y3F0aEFVc3dPbVM4ZS1ST0k1RTI2WnZ1R0NobF9aMWlSVTBtU0x4UnBXRQ?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Stop alle forniture di luce o gas per i morosi, l’Antitrust apre un’indagine su Enel",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkxDaDV1MmtOT040VnY1aTgzci1GcU82ZUNaeXpIa1Mya205YzhyTmxQYnd1Nm11REw2SGNPWEx5SGZlenU5WUJxUTR3bVlISmZ6Z1I0NC1xYlVlMFhjM1BlMElmVlBKUHFDVzY2NHVVQ3FpcERTdHc4bGJoVjlxcE1TWmd6UkE1aW4wWG1FMXBLNnowenB5aGhqa0Vla2pONkRfVzNod0ZiWU5sZG5jd3k0SQ?oc=5"
+    },
+    {
+     "testata": "il Salvagente",
+     "titolo": "Indagine Antitrust su Enel: con bollette non pagate distacco anche su un’altra utenza",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZ4cTB3VlljZGNFNEJ1cDNpdlZPb0ZaUnhBcnNEOVJrMTV1R2xVUHp4WFRCVGZVbzZQMjJsV1BPODZ1U2lnUGFHcnlOaUt2SHJmTWptQnh0SW9rSkVKb0xOSU5MZTd4T2x5WDd3SDAzU3ZTNnVYaHpRMXhsUl9lT0FmZDRvZnd2eGJJc0U3SGhjamNCOTdxbjBnMlBFR2ZhZ1BpMFdBZlA3cU1iRURJcElqMlpUWUV3ZWt3?oc=5"
+    },
+    {
+     "testata": "La Nuova Sardegna",
+     "titolo": "Enel Energia, Antitrust indaga sulle bollette non pagate: rischio distacco anche per altre utenze",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPaXRoN3JHMDZmNVkzUVpZYmZ1b2ZxaHB0MHZPSF96MHBJWTJrS0hQcG95d19ZblNvSGYzTV95QWxoU2NPTFN2cG9LSzhzcDl2Uk1hVXFldFF2dkxXQ0N0MC1HMEhzUDJuS2FZTHNPT1JyTFdaMjVpMVdTSFB4OFlTUkhfa1M0ZG1QejZPY195OENMOVJVOHZJQkFGcGxTRjFESElZeER6RkNKZ1lxQWhKS2hnRV9hTkZMbGJwSkhxc29iSzY3TUFrX2pKeVJENDc5VllNTzh3U0stOEhYN29NUnlGVWRZYkRjYU50QllRSXBHaWhscUZTcGxDSVpVV0hfbTBWRDB4NjU1dDV0ajJoVFRzV0NUZFA5MDBuMWVOQTl2clJVSGxvdEpCWQ?oc=5"
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Antitrust: avviata istruttoria nei confronti di Enel Energia. La società: \"Normativa rispettata\"",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdTBEemYwSWlBVWZxY1NRNDhKbEZLSWs0cGhLNG04aTl3TEpPLWNoNmlMa09NN2hvU2Q3MU5ZVENGS24zYVJFN0xCYjY0RTdGQjdVVmFoc2xHU2RuQjJrZXBTOFZ3ejBtRkhndEM0NHdMTUN1bms4MGY2ZUo3bmRBQlZKWTlUdFRfRXVmbXV6SFltLTdOWmYycU9tczdnQnk4S0c5UjRxczhOUnhxMW5nZWI4WEh2TGlrQnhKT2QwX0ZyNVRhUmlQNTdhc0I2c1pyZ0o2RlZVOA?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ah5n154",
+   "cat": "corp",
+   "titolo": "Maxi frode informatica nel bellunese: recuperati oltre 760mila euro",
+   "sommario": "Un'azienda di Belluno è stata vittima di una truffa telematica tramite una e-mail manipolata, ma l'intervento tempestivo ha permesso di bloccare i fondi.",
+   "corpo": [
+    "Un'azienda con sede nel territorio bellunese ha subito un tentativo di frode informatica basato sulla manipolazione della posta elettronica aziendale, tecnica nota come BEC (Business Email Compromise). I truffatori sono riusciti a deviare un maxi bonifico di oltre 760 mila euro verso un conto corrente estero localizzato in Ungheria.",
+    "Grazie alla segnalazione immediata e all'azione combinata della banca e della Polizia Postale, il flusso finanziario illecito è stato intercettato. Le autorità sono così riuscite a bloccare e recuperare l'intera somma sottratta, sventando la truffa a danno della società."
+   ],
+   "fonti": [
+    {
+     "testata": "ANTENNA TRE",
+     "titolo": "BELLUNO | MAXI FRODE INFORMATICA DA 760 MILA EURO. BANCA E POLIZIA POSTALE RECUPERANO TUTTO",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGRDRTgzVE50QjAtYVNIZkdIR0lfQ19tdkJaQnM5bERKYjhhcmtpc0lFM2lCR0pYT1lYdXZOMTZwN3lZSk8wdDVuS01NejhFT05aWmtwMHJoR3BfOUFBT0RqblQ2MGJKYmlUT3hxUGJNUVh4LVZVVlF1WG1wZVktNHJNMnM4LUNfV3YyZjU4ZS1pMkZFbmg1M1RPeHIzOU5KSkJabjlxbl9pc1pYd0hWWkVKakNzS1NIbWtOZjVyNG9LbE96YkRjSm5KcTRDUdIBzgFBVV95cUxOUGRDRTgzVE50QjAtYVNIZkdIR0lfQ19tdkJaQnM5bERKYjhhcmtpc0lFM2lCR0pYT1lYdXZOMTZwN3lZSk8wdDVuS01NejhFT05aWmtwMHJoR3BfOUFBT0RqblQ2MGJKYmlUT3hxUGJNUVh4LVZVVlF1WG1wZVktNHJNMnM4LUNfV3YyZjU4ZS1pMkZFbmg1M1RPeHIzOU5KSkJabjlxbl9pc1pYd0hWWkVKakNzS1NIbWtOZjVyNG9LbE96YkRjSm5KcTRDUQ?oc=5"
+    },
+    {
+     "testata": "News In Quota",
+     "titolo": "Truffa informatica a un’azienda bellunese, recuperati oltre 760mila euro",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcllmZTYyVU5BMlVLR3BUbDFHNjZXa2lpMTZDblVHMFhvckp1N2p6VFdrNUkzY2dFLTFwZXdrdGxZXzN5d0dCWTNVVnVGR3dsZWhBWnRwWTZHaVdrVUlWcWJka3ZPQXl5c0xFRDRNWUhfSkdFNHFsTDVNcjU3blU0MG0zRTNZV2FDMmhZNjNBVTdoR0VTeDlZdjFpa1VlYms?oc=5"
+    },
+    {
+     "testata": "La Piazza Web",
+     "titolo": "Frode informatica a Belluno, recuperati oltre 760mila euro: bloccato il bonifico sospetto verso l’Ungheria",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeFRyQ1ZGT0p3UmJfNlVIWDRlSFZvczdVWWI5VnhCbXNlbzd0X0oyRnVPcFBZSTNWcEEzRFpBeUlwdHJzY2pDTGp1ZzhwbXh1RFFTcXhaRU1hWFR3eVhwRkk4UjhudGxGeFVzTGtTUFkzUTVtSHBZNDNvY2xsWkZGNHNQTmhDa1pmOUZKUU9UcmJ1Y1FGNl9weWNfQzNyV0pQMWhIWnc0QlFQZDZLY0xDckxKakYtSTEyLVdXWjNZY0NjaDlEM0NBRXVaeTJMeVBLZFNKMnRHUmdTMnkwQmtwdklrZ3phRGljYUNJ?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a7izcsd",
+   "cat": "corp",
+   "titolo": "Frode sui fondi Covid nel Bolognese: sequestrati 9,5 milioni",
+   "sommario": "La Guardia di Finanza di Bologna ha eseguito un ingente sequestro nell'ambito di un'inchiesta per frode fiscale e truffa sui contributi pandemici.",
+   "corpo": [
+    "Un'operazione condotta dalla Guardia di Finanza nel territorio bolognese e nelle zone limitrofe, tra cui Imola, ha portato al sequestro di beni e risorse per un valore complessivo di 9,5 milioni di euro. L'indagine riguarda presunte irregolarità nell'ottenimento dei fondi pubblici destinati a fronteggiare l'emergenza Covid-19.",
+    "Al momento risultano complessivamente quindici persone indagate nell'ambito del procedimento. Gli inquirenti contestano a vario titolo i reati di frode fiscale e truffa aggravata per il conseguimento di erogazioni pubbliche, mentre proseguono gli accertamenti per chiarire le responsabilità dei soggetti coinvolti."
+   ],
+   "fonti": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Covid fund fraud in the Bologna area: 9.5 million seized and 15 suspects",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUS1ueVJDUVRxNTBScHhaWnkxaDdrQkcyWURDTE9hZDI2MDNzNFczamNlZ3h1bHdkMzlmd2lSMEhxNTJKZ1NMQ1dBVnJ0TXBVS0ZITFFOMWlBUGFyMjloNXZndUN1V003VEROY0Q2ckJtWE1UanNRNFpGTXRKT1ZsWWR6SjZ4bkhhdlAwcktOcC03MGd2ZHl4dTlILU5aM2VSNmNIaUxFMnE0eEh1RF9jNU9IVGpXUzd2c2VJVi00TmNTdU5ERDE0TE5OdUo5VGlL?oc=5"
+    },
+    {
+     "testata": "Italpress",
+     "titolo": "Frode fiscale e truffa sui fondi covid, sequestrati 9,5 milioni dalla GdF di Bologna",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVNFZ1kwOER3WWkwV1F4WTdRcThwWDhoSzFWWXl1RGFyTUZWdUJFNUFjRFZ2TF91NEZrdG1VRDUza3E2VzNlNXk4TEtuYVlkMTEwenhqQmZwZXY4NUVIOERBYmNScExhMjNCR2N3TFJjblgxSU5GZk8yV19ocEg1cDhUZlIxNDRNSGlVVVNaUjFTLUQ0bmlzY1VRWHBmQUQzV3FjQ01ZTUN6ZG5pOGc?oc=5"
+    },
+    {
+     "testata": "Teleromagna",
+     "titolo": "IMOLA: Frode su contributi Covid, 15 indagati",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXoxNHJ5V1JOaU9hU3YwbnBsQkdvcjI5QUprZ2V3NDJ3eU14UjBCVHZUS3Y5Rzlra2FlNVIwcjZsQlFKV1RZa1FGNnUyVldDTUNUb1l4RjhsQ1FsNlFPZFlzSzcxWFhaeFVaT0tuVW54Q3Nzc3NlRG5TR2ZJZVdrS1ZpR0hDbjlYbGY3YzN6eWlSZ3VzekVF?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "a6t8n13",
+   "cat": "corp",
+   "titolo": "CATL fa causa al Pentagono per rimuovere l'etichetta militare",
+   "sommario": "Il colosso cinese delle batterie CATL ha avviato un'azione legale contro il Dipartimento della Difesa degli Stati Uniti.",
+   "corpo": [
+    "Il principale produttore mondiale di batterie per veicoli elettrici, la cinese CATL, ha deciso di citare in giudizio il Pentagono. L'obiettivo dell'azione legale intrapresa dall'azienda asiatica è ottenere la cancellazione formale dell'etichetta che la qualifica come entità militare cinese.",
+    "L'inserimento nelle liste del Dipartimento della Difesa statunitense comporta restrizioni e pesanti ripercussioni reputazionali e commerciali per i gruppi tecnologici ed energetici stranieri che operano o intrattengono rapporti sui mercati occidentali."
+   ],
+   "fonti": [
+    {
+     "testata": "Automoto.it",
+     "titolo": "CATL fa causa al Pentagono: il colosso delle batterie vuole cancellare l'etichetta di azienda militare cinese",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzZNYlF4Z1lGbEVnLWhzYm5BblJQMWZrUUJVdzFxb3hwa2JWRmdVM1NlNzN6WHl1dWJ3QUpRUFVieUlGV1VCUFdqMzNGcm10bGVfWmU5Qm9pbENacDhqclJmd2NwMV81c2hnTVRDcllXWWhBRDl1anJhcjdLbU9yYjhXOVdOdmNCZDY2REpLWUFKdzZWeEVrbUllN3NvUEFOV1MwcG9mY2xmcUw5YjAwRmZqMF9IOGtzUkRhSVFqRDF1Ml9vdGROZ2l6MV9id0t1d00waWVxWXI?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
+  {
+   "id": "ab8macj",
+   "cat": "corp",
+   "titolo": "Toscana: Eugenio Giani non è più commissario del rigassificatore",
+   "sommario": "Il governatore toscano ha commentato la rimozione dall'incarico commissariale definendola uno scandalo privo di rispetto per Piombino.",
+   "corpo": [
+    "Eugenio Giani non riveste più il ruolo di commissario per il rigassificatore. La decisione ha suscitato la reazione diretta del presidente della Regione Toscana, che ha definito l'accaduto uno scandalo e ha denunciato una mancanza di rispetto istituzionale nei confronti della città di Piombino.",
+    "Al momento le fonti si limitano a riferire le dichiarazioni e la presa di posizione politica di Giani in merito alla revoca dell'incarico commissariale legato all'infrastruttura energetica."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Telegrafo di Livorno",
+     "titolo": "Rigassificatore, Giani non è più commissario: “Uno scandalo, nessun rispetto per Piombino”",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHl0X1Y2bWtpY1dRX0JZQXFhSmctRmtlaG1XazdXOGE2enhoOVJYZFFUZlR2VmF2SXcxWkIyZkYweG1XMVRNdnpQTG5zX2xIaEw3UTZoUTd2R3hleWlmb2xzNXRFSURxZ3ZnSXVfQklEeVRSeFJRVVhHM3llazUzQWJHNGRXUk5ETlJwZEFxekJ1bVZNZzBWaw?oc=5"
+    }
+   ],
+   "data": "2026-12-19T06:02:06.937Z"
+  },
   {
    "id": "aq5s08o",
    "cat": "geo",
@@ -2452,818 +3337,6 @@
     }
    ],
    "data": "2026-12-16T06:10:00.183Z"
-  },
-  {
-   "id": "aguppmi",
-   "cat": "geo",
-   "titolo": "Vertice G20: divisioni sul conflitto in Ucraina e tensioni commerciali",
-   "sommario": "Il vertice del G20 si apre tra divisioni globali, il dibattito sul conflitto ucraino e le incertezze sulle relazioni commerciali tra Stati Uniti e Cina.",
-   "corpo": [
-    "Il vertice annuale del G20 si è aperto in un clima di marcata divisione tra i leader mondiali, con discussioni incentrate sul conflitto in Ucraina, sulle regole relative all'intelligenza artificiale e sulle controversie commerciali internazionali. Nel corso dei lavori, Vladimir Putin è intervenuto definendo la situazione in Ucraina in termini differenti da un'invasione, suscitando il muro di sdegno dei rappresentanti europei.",
-    "Sullo sfondo del summit permangono le forti tensioni nei rapporti tra Stati Uniti e Cina, con una tregua commerciale in scadenza il prossimo 10 gennaio. Le parti non hanno ancora risolto le questioni cruciali legate alle terre rare, lasciando le aziende in una situazione di persistente incertezza. Il presidente statunitense Donald Trump ha commentato la situazione sottolineando che per risolvere la guerra in Ucraina 'ci vogliono due parti'."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA",
-     "titolo": "Putin al G20: 'In Ucraina non è un'invasione'. Gli europei fanno muro",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1JFZVhUUFNkeGlqWi1TVGpjYjBzbTV6aDlMUktEVDdlZFhqSUdoMXAxQjRqT2x6MzVNT2U5WXhvWGNIajF4bGJPLTZqY0loZHJHUW5nbHhLN3RjZDE0bnAzdW9EVUFNenJQTW1DTnNOcWhNNW1INFEwNnZuY3M3WXBmSnlweUxMM3dWSTdBeHp5OTNNR2hiOFp2a2FyMTd2d3Y0eVVFOEs0MHhPQzk2WDJCV052dkhzQXFBOFdhdWp1cW01VEpBaFhwd1BoUk9pNW1YYVZQaTlDYXMwdWJWNXFkQXVXM09vUnAwMjRob1hMbzhqWmlN0gH8AUFVX3lxTFBlYnJkYVhHVEJhZGpQbVZ4UjEwZXpRbWp2LTdVTzR3YnhJSlhXVXBqVXZxUTRJX1JTdjNITnpTOE5wQ0RoZVZLSlU5NEI5STVWelRRa2tPaUtkV3F1LVRWcG43cURuVWo0MG1LQ0RnUjh1SkdfQkRjTFdDcUtlalI5dURnQl9fX1U5cUdWNFlyLWF4V0dXQjFkRFo1ZWdKakxIZXRpN2lIYUJkdlc3bHQ4STZ3TE1sTFlLWXp0ZzN3TGl5aDhRcWNFZURDZGJPb1FYV0NKZE1uOVJtTUF1N1FXRTd6QVNId2szVC1CSWNrTHpYWnpWaXR2TW85aA?oc=5"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "G20 summit opens with leaders divided on Ukraine war, international trade",
-     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
-    },
-    {
-     "testata": "CNBC World",
-     "titolo": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-     "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
-    },
-    {
-     "testata": "CNBC World",
-     "titolo": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-     "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
-    },
-    {
-     "testata": "BBC World",
-     "titolo": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a5qjnvj",
-   "cat": "geo",
-   "titolo": "Frenata dell'economia cinese a novembre: dati negativi e mercati in calo",
-   "sommario": "La Cina registra nuovi segnali di rallentamento a novembre, con vendite al dettaglio, produzione industriale e investimenti inferiori alle attese.",
-   "corpo": [
-    "I dati economici diffusi a novembre confermano una persistente debolezza nella seconda economia mondiale. La produzione industriale, i consumi e gli investimenti hanno registrato performance inferiori alle aspettative degli analisti, evidenziando le difficoltà interne del Paese asiatico.",
-    "La frenata si è riflessa immediatamente sui mercati finanziari regionali e globali. Le borse cinesi hanno chiuso in rosso e il valore del rame ha toccato i minimi registrati nell'ultimo anno, mentre l'indice Kospi ha segnato una flessione del 2,7%, segnalando la prudenza degli investitori di fronte al rallentamento della domanda."
-   ],
-   "fonti": [
-    {
-     "testata": "Borsa Italiana",
-     "titolo": "Cina, nuovi segnali di debolezza a novembre con vendite e produzione sotto le attese",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWXdoZVNzemx6aGZueXhjVm1TSnZTWk1JdFpST2ROdVhwWmhxX0ZRWUZXNmdGZnlkUG95OGxYcFprMFUxbkw2N21OT3NsTk45Y1c2S3pLYlo2clhTYTVWakhyTVo1Vl9nR2lKb1Jnc0dMY1ZRMGhsTFNXM25hZHNES1JmVmd4TW1Yd3pHS3hybzVOVDFYX0xqXzhiWjVORHpVWkZ4cEJUUUdSa19EelpYNFloWGhYektSUnZrMnZELVl6SkhiMW1EREQ5dU9nbDY1aEw2WWlaelBaVjEzNG1pTDJNd3Y5bDZpQldqVkdBQlRoeFR4enB2bjNFOA?oc=5"
-    },
-    {
-     "testata": "Milano Finanza",
-     "titolo": "Cina in rosso, rame ai minimi da un anno: deludono crescita dell’industria e consumi. Kospi -2,7%",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaUhWdHBFM1ZEb19jSjFQaFlFUGlSVHBCMTd0d24xazdFZ096SEo5VWpYU294Nk5MeS1wWm9tMk5LZS1Lbll5NkE3a0kwTVFzQ184UnFwQUp4Z2xxQVFBaW1RcG96RXZKRy03d29iQnU4YjN6ZzBPaDhkYjQ3UGt6bVJ5M0xPNE1PNkFpVWVkMXdQN3AtNC0xTENmaXd2Nm1tWnJpN25RQi1YYWllQ2JSeXA4ZDg0RVFIWnhxNW1IR280YUt5MTVCbm5qMlpLWm9zcFFvZWhfTllVOUtqeUE?oc=5"
-    },
-    {
-     "testata": "CNBC World",
-     "titolo": "China's economy shows continued weakness in November as key economic indicators disappoint",
-     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "ajs3c6j",
-   "cat": "geo",
-   "titolo": "Accordi commerciali al G20: intesa Stati Uniti-India e accordi con il Vietnam",
-   "sommario": "A margine del G20, gli Stati Uniti siglano importanti accordi commerciali con l'India e il Vietnam per abbassare le tariffe doganali.",
-   "corpo": [
-    "Durante i lavori del G20, il presidente statunitense Donald Trump e il primo ministro indiano Narendra Modi hanno supervisionato la firma di un imponente accordo commerciale bilaterale. Sebbene l'intesa sia stata definita dai leader come una delle più grandi mai realizzate, al momento i dettagli specifici sui contenuti restano scarsi.",
-    "Contestualmente, Washington ha formalizzato intese commerciali anche con il Vietnam. Secondo quanto dichiarato dall'amministrazione statunitense, questi accordi avranno l'obiettivo di ridurre i dazi sulle esportazioni a stelle e strisce, offrendo un forte impulso ai settori agricolo, della difesa e aerospaziale."
-   ],
-   "fonti": [
-    {
-     "testata": "CNBC World",
-     "titolo": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-     "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "India and US sign $500bn trade deal",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
-    },
-    {
-     "testata": "BBC World",
-     "titolo": "US signs trade deals with Vietnam and India at G20",
-     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a8y0fxm",
-   "cat": "geo",
-   "titolo": "La Colombia interrompe le relazioni diplomatiche con Cuba e Nicaragua",
-   "sommario": "Il presidente colombiano Abelardo de la Espriella ha formalizzato la rottura dei rapporti diplomatici, ordinando l'espulsione dei diplomatici.",
-   "corpo": [
-    "Il governo colombiano ha annunciato la decisione di recidere formalmente i legami diplomatici sia con Cuba che con il Nicaragua. Il provvedimento è stato adottato dal presidente Abelardo de la Espriella in adempimento a una specifica promessa fatta durante la campagna elettorale.",
-    "In concomitanza con la rottura delle relazioni, le autorità di Bogotá hanno ordinato l'immediata partenza dei diplomatici dei due Paesi presenti sul territorio colombiano. Al momento le fonti ufficiali si limitano a riferire l'avvenuta interruzione dei rapporti senza ulteriori dettagli diplomatici."
-   ],
-   "fonti": [
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a4v5kxp",
-   "cat": "geo",
-   "titolo": "Il Senegal bypassa il Parlamento per varare la manovra e sbloccare i fondi del FMI",
-   "sommario": "Il presidente senegalese Faye adotta per decreto il bilancio 2027 per superare lo stallo parlamentare e ottenere il prestito internazionale.",
-   "corpo": [
-    "In Senegal, il presidente Faye ha scelto di aggirare l'organo legislativo promulgando direttamente tramite decreto la legge di bilancio per l'anno 2027. La decisione si è resa necessaria per sbloccare l'accesso a un corposo programma di finanziamento e prestito da 2,2 miliardi di dollari concordato con il Fondo Monetario Internazionale.",
-    "Non è la prima volta che l'esecutivo sceglie questa via per superare le resistenze politiche interne, accelerando l'iter di approvazione dei conti pubblici per adempiere alle richieste dell'istituzione finanziaria internazionale e garantire la stabilità economica del Paese."
-   ],
-   "fonti": [
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-     "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a8zdlud",
-   "cat": "eco",
-   "titolo": "Stellantis: stop produttivi negli Usa e calo in Borsa",
-   "sommario": "Nel primo trimestre 2027 il gruppo automobilistico fermerà la produzione in nove stabilimenti nordamericani, spingendo al ribasso il titolo a Piazza Affari.",
-   "corpo": [
-    "Stellantis ha annunciato l'interruzione della produzione in nove impianti situati in Nord America durante il primo trimestre del 2027. La decisione industriale ha avuto un impatto immediato sui mercati finanziari.",
-    "In seguito alla diffusione della notizia, il titolo del gruppo ha registrato una forte flessione a Piazza Affari, cedendo il sei percento in una seduta caratterizzata complessivamente da toni incerti per le borse europee."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Borsa: l'Europa piatta con Wall street, scivolano Stellantis e Ferrari",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Stellantis, stop produttivi in 9 stabilimenti nordamericani nel primo trimestre 2027",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-stop-produttivi-in-9-stabilimenti-nordamericani-nel-primo-trimestre-2027_7845c201-6df3-4eb2-957e-b194a69e840f.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aegrk58",
-   "cat": "eco",
-   "titolo": "Nuovi accordi commerciali per gli Stati Uniti al G20",
-   "sommario": "Durante il vertice del G20, Washington ha siglato intese commerciali con Vietnam e India per ridurre le tariffe e sostenere export, agricoltura e difesa.",
-   "corpo": [
-    "Nel corso del G20, gli Stati Uniti hanno formalizzato nuovi accordi commerciali bilaterali con il Vietnam e l'India. Secondo quanto dichiarato, le intese serviranno a ridurre le tariffe doganali sulle esportazioni statunitensi.",
-    "I patti mirano inoltre a stimolare diversi settori chiave dell'economia americana, tra cui l'agricoltura, la difesa e l'aerospazio, in un contesto in cui i leader globali sottolineano l'interdipendenza economica internazionale."
-   ],
-   "fonti": [
-    {
-     "testata": "BBC Business",
-     "titolo": "US signs trade deals with Vietnam and India at G20",
-     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Von der Leyen al G20: 'Nessuna economia in questa sala può crescere da sola'",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSXhfb1Zad0otcXRPWXI2ekc4NUxrN1Y3ak9ZbHdBRWJIQ3VoNHBDTUxwR1EtOHdQZHpSUlVvZ3JfMU5DNWN3SkcxSWkxeVpDdzQtai1rX1dsd29IMlNPaXRMNVB6ZXdVR20zWEEtLUwxRUZmMWxwby13d0lfbDFRZnFxNzZjOXBVWlE4YWJ1NGhuWWp6WEFKbWFUZ0tlUHVTSUxtRlNBa21Md3BOZmtVMGFvYWstLUtCd3lkRHRRYTFJUTBiWUdGTk9EcUFMZ2NDZTBQYkViOWFKT0xGYkhKbE9VNExVVDJVZXpCeS1kb1lQekY4YloyUGZoanJfVHluUXlQSHhNZ9IBhwJBVV95cUxNSXhfb1Zad0otcXRPWXI2ekc4NUxrN1Y3ak9ZbHdBRWJIQ3VoNHBDTUxwR1EtOHdQZHpSUlVvZ3JfMU5DNWN3SkcxSWkxeVpDdzQtai1rX1dsd29IMlNPaXRMNVB6ZXdVR20zWEEtLUwxRUZmMWxwby13d0lfbDFRZnFxNzZjOXBVWlE4YWJ1NGhuWWp6WEFKbWFUZ0tlUHVTSUxtRlNBa21Md3BOZmtVMGFvYWstLUtCd3lkRHRRYTFJUTBiWUdGTk9EcUFMZ2NDZTBQYkViOWFKT0xGYkhKbE9VNExVVDJVZXpCeS1kb1lQekY4YloyUGZoanJfVHluUXlQSHhNZw?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "at7n1j2",
-   "cat": "eco",
-   "titolo": "Borsa e mercati: gas sotto i 70 euro e rating di UniCredit",
-   "sommario": "Il prezzo del gas scende per la prima volta da settembre mentre S&P migliora il rating di UniCredit ad 'A', isolandola sopra il livello sovrano italiano.",
-   "corpo": [
-    "Seduta di ribassi per le materie prime energetiche in Europa, con il prezzo del gas che è sceso sotto la soglia dei settanta euro al megawattora, registrando i livelli minimi dallo scorso settembre.",
-    "Sul fronte bancario, l'agenzia di rating S&P ha alzato la valutazione di UniCredit portandola ad 'A', due gradini sopra quella attribuita all'Italia, assegnando un outlook stabile all'istituto e alle sue controllate."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Borsa: l'Europa piatta con Wall street, scivolano Stellantis e Ferrari",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Il gas scivola (-6%) sotto i 70 euro al Megawattora",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "S&P alza il rating di UniCredit a 'A', due livelli sopra quello italiano",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "azh3h5l",
-   "cat": "eco",
-   "titolo": "Dialogo aperto ma senza intesa finale tra Conte e Schlein",
-   "sommario": "I leader politici proseguono il confronto per un percorso comune, sebbene permangano distanze su alcuni temi specifici legati alla difesa e all'estero.",
-   "corpo": [
-    "Il confronto politico tra i leader prosegue in modo costruttivo, confermando la reciproca volontà di proseguire la collaborazione, sebbene non sia ancora stata raggiunta un'intesa definitiva.",
-    "Durante i colloqui, caratterizzati dall'intenzione di aggiornarsi presto per mantenere aperto il dialogo, sono state scartate alcune specifiche formulazioni relative alla protezione e alla difesa di Kiev."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Politica",
-     "titolo": "Conte e Schlein non rompono, ma ancora manca l'intesa",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html"
-    },
-    {
-     "testata": "ANSA Politica",
-     "titolo": "Conte-Schlein, lavoro costruttivo prosegue c'è volontà di andare avanti insieme",
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-schlein-lavoro-costruttivo-prosegue-ce-volonta-di-andare-avanti-insieme_933d20a8-39a6-4cb2-affc-bdec247d49e4.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aa2i4qj",
-   "cat": "eco",
-   "titolo": "Inchiesta e pressioni della Casa Bianca sulla Fed e Lisa Cook",
-   "sommario": "Proseguono le tensioni istituzionali negli Stati Uniti attorno alla governatrice della Federal Reserve Lisa Cook, finita al centro di un'indagine e di un'audizione.",
-   "corpo": [
-    "La Casa Bianca ha tenuto un'audizione a porte chiuse nell'ambito dell'indagine per valutare la rimozione della governatrice della Federal Reserve, Lisa Cook, nonostante le precedenti pronunce della Corte Suprema.",
-    "La battaglia istituzionale era iniziata quando la funzionaria era stata allontanata dal board della banca centrale che decide sui tassi di interesse, a seguito di accuse relative a presunte irregolarità sui mutui."
-   ],
-   "fonti": [
-    {
-     "testata": "The Guardian Business",
-     "titolo": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-     "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "ah1cf7z",
-   "cat": "mkt",
-   "titolo": "Ribassi in Asia per i semiconduttori, l'oro sale con il calo del petrolio",
-   "sommario": "I mercati azionari asiatici registrano perdite a causa del calo dei titoli dei semiconduttori, mentre l'oro avanza spinto dalla flessione del petrolio che allenta i timori inflazionistici.",
-   "corpo": [
-    "Le borse asiatiche hanno chiuso la sessione in territorio negativo, penalizzate soprattutto dal comparto dei produttori di chip e dai timori legati al settore dell'intelligenza artificiale, che hanno prevalso sui risultati positivi registrati da Oracle.",
-    "Sul fronte delle materie prime, le quotazioni dell'oro hanno beneficiato del calo dei prezzi del petrolio, una dinamica che ha contribuito a ridurre le preoccupazioni relative all'inflazione e che, unita all'andamento del dollaro, ha sostenuto il metallo prezioso."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "Gold rises as lower oil prices ease inflation concerns, dollar caps gains",
-     "url": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373"
-    },
-    {
-     "testata": "Investing.com",
-     "titolo": "Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat",
-     "url": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-5086163"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "akyx6el",
-   "cat": "mkt",
-   "titolo": "Rinnovato interesse estero per i titoli di Stato giapponesi",
-   "sommario": "Gli investitori internazionali stanno tornando ad acquistare obbligazioni governative del Giappone, segnando un'inversione di tendenza rispetto al passato.",
-   "corpo": [
-    "I dati e le analisi di mercato evidenziano un ritorno dei capitali stranieri verso il mercato del debito sovrano giapponese.",
-    "Le fonti segnalano che i titoli di Stato del paese nipponico, a lungo trascurati o evitati dai flussi internazionali, stanno riconquistando l'attenzione degli investitori esteri."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "Analysis-Foreigners are bringing Japan’s bonds in from the cold",
-     "url": "https://www.investing.com/news/economy-news/analysisforeigners-are-bringing-japans-bonds-in-from-the-cold-5086521"
-    },
-    {
-     "testata": "MarketScreener Italia",
-     "titolo": "Gli investitori esteri riportano dal gelo i titoli di Stato giapponesi",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnhBY1ZsQzl5UU13cHRNVHVYMlB6TUlzX2dTRDk2VDBPdF9TanNlZWhrdW1JUzRPTEc3MW5UUEdtQnM2Qm1zUmRvVzQ1VnZDUzFvUTRtTFJNSG41QkxqNEx3V213SDd0SHRoWnVGYnRBV1NpY2dyWlI3cXZtZmxKYTZSMjdGNWV3dTBYYVBpSG9GeW9sXzY2SGZIWnMta3VRZXJwWTNKMXh4MTlxUFhrOHBjdGhPc1l1T1l1aTF3Y1Zremc?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aavjrxg",
-   "cat": "mkt",
-   "titolo": "Cina, debolezza persistente a novembre per i principali indicatori economici",
-   "sommario": "La seconda economia mondiale continua a mostrare segnali di rallentamento, con investimenti e dati macroeconomici inferiori alle attese nel mese di novembre.",
-   "corpo": [
-    "I dati economici diffusi per il mese di novembre confermano un quadro di continua debolezza per l'economia cinese.",
-    "In particolare, la crisi degli investimenti nella seconda economia globale ha registrato performance peggiori rispetto alle previsioni degli analisti."
-   ],
-   "fonti": [
-    {
-     "testata": "CNBC Finance",
-     "titolo": "China's economy shows continued weakness in November as key economic indicators disappoint",
-     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a6p8428",
-   "cat": "mkt",
-   "titolo": "Tensioni sindacali in vista per Volkswagen e i siti produttivi tedeschi",
-   "sommario": "Si prospettano negoziati complessi tra la casa automobilistica Volkswagen e i lavoratori, mentre i vari impianti in Germania competono per il proprio futuro industriale.",
-   "corpo": [
-    "Il clima attorno al gruppo automobilistico tedesco si surriscalda in vista di un ciclo di incontri sindacali ritenuti particolarmente tesi.",
-    "Al centro del confronto vi è la competizione diretta tra i diversi stabilimenti situati in Germania, chiamati a contendersi le prospettive industriali future."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "Volkswagen, workers set for tense talks as German plants compete for future",
-     "url": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "awg5sxb",
-   "cat": "mkt",
-   "titolo": "Brightspeed chiede la bancarotta in Texas e ottiene un finanziamento",
-   "sommario": "La società Brightspeed, sostenuta da Apollo, ha avviato le procedure di fallimento in Texas assicurandosi al contempo un prestito miliardario.",
-   "corpo": [
-    "La società Brightspeed, che fa capo ad Apollo, ha depositato istanza di fallimento presso un tribunale del Texas.",
-    "Nonostante l'avvio della procedura concorsuale, l'azienda è riuscita a finalizzare l'ottenimento di un nuovo finanziamento per un ammontare pari a 2,5 miliardi di dollari."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "Apollo-backed Brightspeed files for bankruptcy in Texas, secures $2.5 bln loan",
-     "url": "https://www.investing.com/news/stock-market-news/apollobacked-brightspeed-files-for-bankruptcy-in-texas-secures-25-bln-loan-93CH-5086507"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "agv4y8t",
-   "cat": "fin",
-   "titolo": "Manovra, scontro e trattative su scuola, pensioni, sanità e condono",
-   "sommario": "La legge di bilancio entra nel vivo con un confronto serrato tra le forze politiche sugli emendamenti del governo e dei relatori.",
-   "corpo": [
-    "È in corso un acceso dibattito parlamentare e all'interno della maggioranza riguardo ai contenuti della manovra, con tensioni concentrate su temi chiave come la scuola, il capitolo pensionistico, la sanità e le ipotesi di condono.",
-    "Le fonti riferiscono di divergenze e di un confronto serrato su diverse misure, tra cui lo stop ai tagli alla scuola, le modifiche al Superbonus, il pacchetto pensioni, e le risorse destinate al comparto sanitario e ai voucher.",
-    "Al momento le fonti indicano che il negoziato è aperto e si procede a tappe forzate per trovare una sintesi definitiva tra le parti."
-   ],
-   "fonti": [
-    {
-     "testata": "L'Unione Sarda",
-     "titolo": "Manovra a tappe forzate, è scontro. Oggi l’esame del disegno di legge sui fondi per la continuità",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd2s0VF9Id1hzcUxCUFQ0NGdzZ25hSHRuX0prVHBlUU1TT0E5aGxYUGxQQUtGMnpHdXdqSnZ2QmtkdDAyWEhWY3VYQ2N5Sm1KUVFtNmY0VEZBLVUtcm5INUJKVi1lQUpaNzNGNlR5RkhRX2hUQXIyNzFuVmZISkRCVWJwVGVRRUtSUkFuYTc3OUxuOHBMSmVNRmNMd2R2WS1MR0wzd2JTY1ROZm9RejlsRmt6am1UNVVzaGNLUnA1WDUtY1pvdDhfMGU5MFF4aGRka2FZTWR30gHeAUFVX3lxTFBUcnR4dzNKQmpPT3lRbGtESktUVU1aM1JDTWk3S1J4VEdRTFNrZkIxSUVBV2l3QWktQ0RpYnROTkNmaGJvWTg2T1I0TEh6ME5SMzRRVjZBc1J0Y1htblhtWjcyTF9mQldGX0RYWlp4bXIzN01wTDM0em9Sc1F5bG9hY2tZOUZCdms2bkl5QVF2b1h5WWtyRm5qMjVLOEhfRHRlcjVOVXhodHFXZkk2dGpwOWZlMVVFbWZ6R3VCSXJXVUE3SlNLRWk0bmExQ2czandUVmZRRlV6Sl93ZG9MQQ?oc=5"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Stop ai tagli alla scuola, voucher anziani ridotto, le modifiche al Superbonus: manovra, cosa cambia con gli emendamenti del governo",
-     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNVUFUSUcwY3VSbWVXMlZ4TzdCTDNsSG0xMUhDR2p0amd2cUVweGhSdVhEUldYWXhGWjlnMzk0X0tqeUNjZ2RuWHpfUmt3cHFNZlJhdm1QOFpiMmVidW1ScnJCSS1QU2NoUFN6TTFja3AxdkQtdEhaUUVWeWphX1lkQk4tWW4wLW5EZGFNZ2l0RkJGNVBQUk9Da3l4cXh1VDk2aWFlZHNvV1JMUTFKeDJpTjkycE5FaHZqbnJsSjRoRTd1OVZyOGJrdy0tcllMZTNEV1djUUFSWjh4QlRMUFVOVWtjQ0w1emprOU5tY3dUNXBzelZ3cTJ3Mm1VVWw5RkFkelFQR2ZBMndhV0ZZNWZkUl8zOHhvOUJGRUZYd3NPSDAxZVczWWN3UW8xSXFTTk5zNmJpWk9ucE13SHVqVVRRWWNUMVJHaThuN0dB0gHQAkFVX3lxTE5KamZSOUsxODhYMFZiYUY5YUVpenRoNV9rUEJmSDFQdEJZaWFtMXNWSi1GWWRsd05uTkJoY3BxbF9wV014SUZoSUVtdU1tTmEzYlEybXlPT2p3SktxcTJmV2UxWFpKeVBBLUZVSmFNSzREZ2NHNnZmdUxEVFRZMjZtUE5sYkc1RVdDdndLOFhuWmNXeW44clRLYkV4dlhGdmczX2hlczQxNFFpYVMzZjBTOHUxVHY1dEhLZjVITU9sajFNYnllaU9ETWZMZDZvc05QOEh2WjY0MjdUZFg0cTkwVS1xOEMyV1kzMnFmcWtJNzRWeGdTeGtDZnYyR1BEakFCRmYwMTJSakJ5Y1RaNWcwcDJIMTdwbVhjV2NzVlQ0VmxQMUFBN0p1X1lKX2ZZV2lOM3Fkc09ZcjBMMnFzNWdYbFl3N0N2RUJWMnhnaHoxMA?oc=5"
-    },
-    {
-     "testata": "Corriere Roma",
-     "titolo": "Pensioni, c'è l'accordo: Quota 64 già in Manovra, si partirà da maggio. Voucher da 300 euro per le spese sanitarie degli Over 75",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTGxqVE1IVjk0TjFLLTJqMDg4bTFqOW9UdzRqZjBTa3NOTEZ2dTJfV1lnWmJGektHb0gtSlVCbnN6UlF6Wk9mcG04dXlQLUhLZmMtdXlVY1lmSGNhRnMxS3Rhc0N4SWZfM0RPOEt3bHRKMFV1NFZDQ1dzUGFRLUYxbktMWldCS0IyaWZXanNYY3VxR2JobnhRWFh4ZmtHWmtBanhYam4yc0kzWGZEcmJnN2Vzak0xdTY4dkhyb3ppNGU4anBDLUFlLWFobFlJbkhLbVVOMXlLMnpSd0xBVkhrSzZWRXLSAeoBQVVfeXFMTVRPQXFIcmRzeFd2SXVOVGxDUzBvd2I0UUxBUUFyNXVzMmI1alVhWXVOaXl4U3Y5M3VoZUxCb0NyWk44QUYxbHZBOWp6WV9LRDNmY1VGWE9weFdlTmJrQTVxVUtyaWNzRlhfOXlsRGFoaThvcXdncmtBWTUyQ3dfNVp0OURhS2x2SDRabkx0ZGZpTjloVGEtS0FHVzFDX0ZhZGdiMF92YTFCVDBHVlp3S1NwZFBseG03ZTk5Q3VoNEF3c0lJNHpWQ3hyTmZiTnhrRW5rbGwxZ1h3SzU4akNMYU5ZYjZiNXY4V09R?oc=5"
-    },
-    {
-     "testata": "Domani",
-     "titolo": "Scuola, pensioni e sanità: finora solo parole. La manovra produrrà più disuguaglianze",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcUJ2dnNiRC1Cb3JUY3gyUl9nWDB3ZTlReHcwZVFBd0RiYTNiX3R2amJtUTkteUtYbWM2TmtuejNZUUh0THNjWTRKSXdzWTkwUGs2TXprUkFkOFlRc1Azb3ZNcWtBQkZXLWl5M2VvUFFoUzNUQ0htb0I0UEwzb2NTbmlDX3kwc0QzU09ZeWxCY0tQVWJoc2tBZi1CeW1RNWxYWVd2VWJDWHNwSkRxM1Nz?oc=5"
-    },
-    {
-     "testata": "Il Foglio",
-     "titolo": "Idroelettrico, sanità e pensioni in manovra agitano ancora la destra",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUG5yZDJpZWlqTjdzMkFqRTFodm9ZXzlSU2V5Yi02N2FXZGNIQkxuM2hPQVA1RUNoMElKTnNPUGhWYVRpSDM4WUwyNTRwNEhUTGtFSkdHQW95TUtnR3JzNWozNDh5Y2dVakItZnBJakd1VFdrUmpsTUxicXFueUxhdGFueHROQ3JQc1g4MGg0SzNhRnhOSDlHVHF4bjhRcXA5cmVKSC1xOGdlTWluTmZ5d3JKUkppSGtNSEZHR0JZcjNKUQ?oc=5"
-    },
-    {
-     "testata": "ilSicilia.it",
-     "titolo": "Manovra 2027, presentati 34 emendamenti dei relatori: braccio di ferro nella maggioranza su condono, pensioni e sanità",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEEyWG1tQ01hWkJ0TGxDNk11U1NKUGJwaGE0R2hNM0xILTlHa0ZheHFXQTBsckdwS3N3QmQzYnlVNENUbDN5blVjZ3h0Uy1OR1pMQ003Q3JPUFhsZ29nOXB5ZE9yc0NvSG5Lc2NzZWVsR0dfWHNPU1MtNXprb3ZreU9OSldJQQ?oc=5"
-    },
-    {
-     "testata": "AGI",
-     "titolo": "Condono edilizio, fondi alla sanità e scuola: oggi in Manovra gli emendamenti del governo",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDVKV3NEOWU4SGVIX2k2ZmJwUTRiWkNObmFfbmZDV1VmY0NONXl0bk9sdVJMUEYzNVUwY3VPS0w4cy1pck96VVVfQVRPS0ZqRXlDSkdUajBDelRrMDBjWjNIMDZHa2ZjeUtCMm9sY1BncVJfQWNqTEVLc09WUU81YW5ySkdaaHo1aUJIQjNQWlh0Mi1STzJxV3JseUpoSXRyRDd3?oc=5"
-    },
-    {
-     "testata": "La Stampa",
-     "titolo": "Manovra, dal governo fondi per la sanità ma non per le pensioni. Condono, proposte di FdI respinte",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXRnVWVIYjZjeUlCYnJHdnBLMzNwSkJJRmhoTFFFcnZDVTdxWm5jOXRvTko0akdWdXE5bUg4elNBd3V3NVY2c3RsUVZHb1duYV9OZ3VPMkg2cnFFZEpqMkNFQzM1SGNtOV9FQVpTOGJKcEdOVXl5aHJKb0RoVklveUFFMkhGOVRpN01CUDhGbEZZUjRFTjB3dWVWSXNOa0ZuZGotVHJfM0U4ei10dVN6VnpGSUdxblp2Ync5dTJsb0dmdUE?oc=5"
-    },
-    {
-     "testata": "Avvenire",
-     "titolo": "Come è stato risolto il caso del condono e quali dossier della manovra restano aperti",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3pMOHg5Njl4ek4tVnY0R1RhZzNZa09RMzBNREFaM1JjSG9lMlpNR0UxcWVjaE40MWZEWVNrcmpjQkVmLUphOG5ZMENqWkpWY0lrN2NYTHlyQVBNRW5WbHlHeV9lRER1aU9YN0FLcE10WVVQQnJ1NmN0cjlIVFE2YXpkT2pSM2xNbjRDSndVTjB5QzVZcy0xNEM0REtEVWhFU2pTbkNJOVYzS2VLaElfSEpmU3dpYVlFSndZRjBoMUo?oc=5"
-    },
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "Pensioni, condono, sanità e scuola: l’ora delle scelte. Settimana decisiva per la manovra",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnhxUVNCVS1sYVV6SkIyYjNhUHFRLUZPX0RqbU1YSUdiUVlCeTExLXk0TW9QYkVhRU95QVFZeFIwdkthQ2VZN3BWN05FaFA5ZzZXZnJGRDIydWpPNTRtbGE4RjgzQ3gxenMwWHpVUDRLUUQxOEJQUG4zdHNQMUUxSko1bUwxRFlaNW9pR1BrS0hWaThFXy1mcmVIMG1UYmFBU2RnbUY5Qy1fLW9RendpMERyRjFDUzQ?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aa1jilj",
-   "cat": "fin",
-   "titolo": "Sanità in manovra: 4 miliardi in più e nodo coperture tra le Regioni",
-   "sommario": "Il ministro Schillaci annuncia maggiori risorse per la sanità, mentre il Mef cerca le coperture finanziarie.",
-   "corpo": [
-    "Il ministro della Salute ha dichiarato che la manovra prevede 4 miliardi di euro in più per il settore sanitario, sebbene il Ministero dell'Economia e delle Finanze debba ancora ultimare la ricerca delle relative coperture.",
-    "Nel dibattito emergono anche questioni legate all'efficienza della spesa, con il richiamo agli esami ritenuti inutili, che arriverebbero fino al 20% del totale.",
-    "Inoltre, resta aperta la partita sul riparto del Fondo sanitario, per il quale viene auspicato un accordo condiviso tra le Regioni."
-   ],
-   "fonti": [
-    {
-     "testata": "Quotidiano Sanità",
-     "titolo": "Schillaci: “In manovra 4 miliardi in più per la sanità, il Mef cerca le coperture. Ancora troppi esami inutili, fino al 20%”. E sul riparto del Fondo sanitario: “Le Regioni trovino un accordo”",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSDFocERRU0ZtMTIya3ZxWXQwbkIwOG0wczFuZF83ZzZ2cXFFT2Y2eWVYTWZWY1pJM29vbWRXUC1YdXctUFd0RGlmT1N6b0F0djNOUzROQlhiVU5hb1BDamdIekpXWG5seDBvdDB1eUpZdkZFQ3NaeTlZc0VkLWw4Q0pidHlDUERGLU1La0d0U2lLTy1JZS1VNGlpczE2UHo2bVpOcEoxbU83OUUwT3RubTR0VzRTY1pwLUpMNThGbzhjSGZ2a3lOdmdIeWNRdnlLWURtZlRlLUM0MEp6Y0hxaU90dU92OXZXM2NIMW50VnhRWmZqZmtQNUwyNm9OZENSbnl3dU9MNGF2amcyOGV2OG01T0llejlXV3YyaVlpUzFUWVppV3dYeElIYmNrLVNlVElfR254a2pJVGtYN0dpekJaSQ?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "amgksy4",
-   "cat": "fin",
-   "titolo": "Novità fiscali e digitali: dai pagamenti Pos ai servizi AI per la Pa",
-   "sommario": "Le modifiche della manovra toccano i pagamenti elettronici per gli esercenti e suscitano perplessità sulla concorrenza.",
-   "corpo": [
-    "Tra le novità al vaglio della manovra figurano interventi che incidono sugli obblighi degli esercenti in merito all'uso del Pos e dei pagamenti elettronici.",
-    "Sul fronte della digitalizzazione e della pubblica amministrazione, l'associazione Anitec-Assinform ha espresso preoccupazione per possibili rischi legati alla concorrenza, chiedendo il ritiro della norma relativa ai servizi di intelligenza artificiale destinati alla Pa."
-   ],
-   "fonti": [
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "Manovra, Anitec-Assinform: rischi sulla concorrenza, ritirare la norma sui servizi AI alla Pa",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkVWVTVxd3RhNzhraDhIWEhrYXdsa196WFBtLVhRM1Y4ZmU0LVlBMHdLTlJjY3ZkdFo5WEViREN1WXAxRGdPRjFGakloNDQ2S25HbnpYd1lPNVZYY0RGNzE5V3lHYjZCN2lEMDBsNk1tQ0tWdVh4VTVTdWM2Y2JwWlBpM3F0cGlwU2ZoUENDZ2tkdGx1N054Y1VtYWstZXRDWWY0dElfZDJuLV9hZ1ZXMWNpdFdJNUMx?oc=5"
-    },
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "Pos, cosa potrebbe cambiare con la nuova manovra 2027",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQm1ScXJaTWwwY1FmS1IzaUFmWEpDQnB6ZGowUnVPdTdjalRMcXQzanV1TDNKWGE1TWhZVU5ya2pld1NmVTlPVzYtYUV1V29IcDEtUVZ3QlJHNEhUVWtVamZoQl81V1J2TGphV21JZVZLSVJpajBQUGh1NnU4V0hkTFUwN0hvQ1VOdlMxbDRRNWthRVZEV0drQm5vNElnZ1IyVHdZZENTa04?oc=5"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Manovra 2027, cambia obbligo per esercenti su pos e pagamenti elettronici: le novità",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3JFUmVQOVlpSGZBY1EwMFJULW5jTk53TXJGdXZ2OUprN0tTcTg1SDVsQnRueFE2NFRYUUJLb05aWFdpd0JFZGJlMF9GU1NLaHJVQWhnY2xMUlhSQ1JpUHpBaUhTQ0pMZndHUlVUWFBoWWtabVMzdDdnR2xjankycy1RdnI?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aher01e",
-   "cat": "fin",
-   "titolo": "Amco cede un portafoglio di mutui residenziali da 110 milioni",
-   "sommario": "Operazione sul mercato creditizio da parte della società partecipata dal Mef.",
-   "corpo": [
-    "Amco, società controllata dal Ministero dell'Economia e delle Finanze, ha perfezionato la cessione di un portafoglio di mutui residenziali del valore nominale di 110 milioni di euro.",
-    "L'operazione rientra nelle attività di gestione e smobilizzo dei crediti deteriorati, confermando le strategie di alleggerimento patrimoniale avviate nel settore finanziario."
-   ],
-   "fonti": [
-    {
-     "testata": "Idealista",
-     "titolo": "Amco (Mef), ceduto portafoglio mutui residenziali di 110 mln euro",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaTdLeXZubnVFZTBTY3ZWNTJQR0RmQ3ZVSlp4MVN4ZWlkOHkzREJOUjNWY2NIZEJfNUdHcmVWbXdXeTZjdHpObkhOWndhQVFFWW1NVllENEhnQWh1ZFpJRU9rTXluT1FWY1o5T1BBc0w5ZEw0TmE1QTF4bmRIbHdNNmxuUG5aNXhranpDdnhZZTJ6ME80QVdHcEtvRXg1Ql9MR1JNTERRTTVYRDZzZkd3bUZYNE5zTFVYZEFEc1h3UXlyQQ?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aa5o5ys",
-   "cat": "fin",
-   "titolo": "Il MEF presenta OpenDAG e le nuove strategie per le PMI",
-   "sommario": "Il Tesoro lancia il portale dei dati aperti e punta su semplificazione e formazione per le piccole e medie imprese.",
-   "corpo": [
-    "Il Ministero dell'Economia e delle Finanze ha reso operativo OpenDAG, il nuovo portale dedicato ai dati aperti dell'amministrazione finanziaria, volto a garantire maggiore trasparenza e accessibilità alle informazioni.",
-    "Inoltre, nel corso della Conferenza nazionale per lo sviluppo sostenibile, il Dipartimento del Tesoro ha illustrato i nuovi progetti previsti dal 2027, incentrati sulla semplificazione amministrativa e sulla formazione a supporto delle PMI."
-   ],
-   "fonti": [
-    {
-     "testata": "MEF Dipartimento del Tesoro",
-     "titolo": "Il Dipartimento del tesoro alla Conferenza nazionale per lo sviluppo sostenibile: semplificazione e formazione per le PMI al centro dei nuovi progetti e strumenti dal 2027 - MEF Dipartimento del Tesoro",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UOWJHTnRJMEkzZ2tFajduM29rZkZ2RDUtV3J6S2hIREwyakpSYUFTM2dMOU1ReFg3clIzb1ZWaEpFbDdDNDQzUVJXYXBTN2Vxd21KVlp1enBiQTktUVh4N0dyNnc2T0Zi?oc=5"
-    },
-    {
-     "testata": "Ministero dell'Economia e delle Finanze",
-     "titolo": "Progetto OpenDAG",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCODZKQW4wWEpJV3J3dkdRbG8tQ25udG5iNU8tY05lbTBWOG1zSjZoaDM3RXgyVW4teGhOcWNvM1ZWN2hMbDlJVDN0UzNTRC1OR3k3VEtn?oc=5"
-    },
-    {
-     "testata": "NoiPA",
-     "titolo": "È online OpenDAG, il nuovo portale dei dati aperti del MEF",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhPZXA0TVZheGhPOXlQWTl4LXR3Qm1TSUhNQjVvRk9NMmF3R0xNSXhIRXJTNzN0WVAtTWhYdi1UYkhjcnlGQnNNQXVFU3N4d0R2YlNxQ1l4YWlLOUlfX2tSczkteXN3N3B3dzdHMEY0ZXJLalktVzRManhyYWRpbTBkTVN6LXRTeEdRNHVXZ0tjTWFJeEV2UmlSRm9FZw?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "av53xg3",
-   "cat": "gov",
-   "titolo": "Tensioni al G20 di Miami: Meloni e l'Europa sfidano Mosca su Ucraina e dazi",
-   "sommario": "Il vertice G20 di Miami vede il confronto diretto tra i leader europei e la Russia, con l'accoglienza di Donald Trump che agita i partner occidentali.",
-   "corpo": [
-    "Il vertice del G20 in corso a Miami si è aperto sotto il segno delle tensioni geopolitiche, in particolare per quanto riguarda il dossier ucraino e la posizione degli Stati Uniti. L'accoglienza riservata da Donald Trump a Mosca ha generato inquietudine tra i leader europei, mentre il presidente russo è intervenuto negando l'invasione.",
-    "La presidente del Consiglio italiana Giorgia Meloni è intervenuta duramente nel corso della prima sessione plenaria, condannando l'azione della Russia in Ucraina e ribadendo il sostegno a Kiev, chiedendo esplicitamente a Mosca di fermare il conflitto. Al contempo, il vertice fa da sfondo alla trattativa sui dazi, con la scadenza dello stop alle tariffe commerciali fissata al prossimo 10 gennaio e i timori legati alle politiche statunitensi."
-   ],
-   "fonti": [
-    {
-     "testata": "bigodino.it",
-     "titolo": "Meloni attacca Putin e Trump al G20 di Miami: doppio affondo su Ucraina e dazi",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFJRY1hsTUctdDNaZGIyczd2NFZXMzFZeG1BMFoySVQxVmNuU2Y2aW12eUdEajNGUU00b3l6Wml0d2prYUE5TWM0SGU2ZllnekpLN0d3Z1FSaHZlSkkzT21NRUo5Nk1IOG1rRnZUYV9xTUREVUMzX3kzMTJLVXA2Z1hHOWlyaVd1cmJDclpYbUxfUQ?oc=5"
-    },
-    {
-     "testata": "Politico Europe",
-     "titolo": "Trump’s G20 unnerves Europe",
-     "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/trumps-g20-unnerves-europe/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    },
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "G20, l'arrivo di Giorgia Meloni al vertice",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQUZ6ZkVtRGk2dENBRnpaczdDX3ZvWDhXZHFXYlNIVC02QVQxM0dOX3RVQTN3aXItX2s5R1JlLWRpRHB4Qi03MnBMVy1wLTZ0X3daaG0xOE45UkE?oc=5"
-    },
-    {
-     "testata": "Governo.it",
-     "titolo": "Vertice G20 di Miami",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jTXg5Mmw3bFJkMXFHeW0xTUhLNzQ5RDNxR0NNa2NkWmxfS0gwdVp4d0gyRjVfUzlKcGVtWTg0Q1JjaW5SN1FKNHU1WUw?oc=5"
-    },
-    {
-     "testata": "Euronews.com",
-     "titolo": "Putin nega l'invasione al G20, Meloni: \"Fermi la guerra\"",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmFhSzktLXBVSFF0a2d1VGkyRFVhZHZRSjRvN0cyeEEtNnowZzU3MlpwdWFCWjFqcjhoWlB3RVRWSXpsVWE0TG00RVRCWWRFNE5ESTgtZnppQU91RlJ6YkJjeVktQk1PUVFiRnA2N1FGTGUtLW1rQXlpcFZmTU9FdV9tbzNCajFhVE9QMk83U2JteGZPSXB0aGhoamxFQnJYbzlnaHJqTEh3b2c?oc=5"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Meloni condanna 'l'invasione' della Russia. Merz a Lavrov: 'Smettetela di sacrificare soldati'",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONW9hMWotcHUtRlFjcEdDREM1UmJXY1B2SURQeDVieExQUm8zY0FqTTNEVmExTmpaOVRUS3VhRUl4NDJwNUh1a3RJQndkMHZSMGFJM2RxS2RabnhIbUZLRWpCd242cmNGLUxkTHI0ZkoxUWRuQ1dWSWpla21ON2lnU0MzT1RkcmtmYlJqWGk4dm81U2E1Nmt5NFJTYnVFbFdvVGxVcGdNSlE5YXo1NmJOczB3aldvMzR4ZVcyLWk5M0gtMW85MWtjT3pBQjFuZDRWbElFbjlWa2ljNmUxRGJWQVNTVG5Nd3lvVlM2aUc5TW9Nek1hS1VWb3F5Y9IBgAJBVV95cUxPTm1CTlZSM2g5T1NvVXRyWlhtZElMS1ZQblppN0J4UWNNZDF0U01pS0REdWNxemRnTGVnbzh4V0k4Z3hESXVjMXlFTTUwWDI0aDJlSnZ5OHNPV1FIcjh1al9IYmFtMG1vQ1M1d3l6Z2NqMjJzc0djTWEzR0JUNGhPWTc1eS1NSU9tcVJfLXpienk2cUtoRVVfVzBSeC1ZSkgwTUprUzF2eDFJbzVXd3NkUVJxeEMwd280RU93NE5LVFIweWRNLWRGVkx2VjZ1cHZQWmhHZm9PWkJKRTlGcnJ5RWZMN1gwTWMtb0hpYkhzYlBCT1Fla0p0WlhQOG9fSUEz?oc=5"
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "G20: Putin parla di Ucraina, Meloni parla per l'Ue: \"Ferma la guerra\"",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzhySU5QU2pGTVA0VlNFb2JGOU9IRENWb1hTSHFSRFRqdUZiRmFiUFktV2FtSDJrZ0ttQXE2alZ5Ml9oRHZOUUhHMGJ4NDY5dUhiTTdtQl9FWkd0NHR5LWtUV0o2UjA0aUFBZWJxSDNwRmpybkdiMXdEdVdXclRvd2ExOTVMeDFrcEpUYw?oc=5"
-    },
-    {
-     "testata": "RaiNews",
-     "titolo": "G20, Meloni: Mosca metta fine alla guerra",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV9ZQTg2QWpHSlNqYmh1SUp0TE9FWHl0QWpPcXY1cWNQbE5JX18xOFV1ZVBCZGY1akdEeWhqQ1VtMk9HMGppekt4YlNmdm1oQmVWaGtwRk1zTmZ4QUtYcHJXNEkzYm8wMXhuWmgySEY4R3BRVnQ4VmJSbUtMeVpNRGlFc0NuSk5GSXBHakxGZlc4a05USE9kZ3NINVE5UGNOMHJyMEpkLTJpMmxUakM4RXUzQ0czcWptTGdyYXFCVdIBxAFBVV95cUxNcFJvc1JrZVJtUy1Rb1Z6bmN0OGpDSEZjbnZCYUN2N0Z3cEN3QTBpWFBiSGptcks1Q3ZmVXo1V0g0VWl5MkhYb0IxYjFjM1dSMDZYNXFoQzlBekpRU2hJWERyUTF6aDJ3V0l6NC1UbHlWZkZQVlhYblJycHVKdE10VFg5SEdMc2dYZVpRTUVWYmhqQ2Q5NHRVdWlGR2dkMEdYZW91OEkxbGh4Y09pU1c4YjFpd1lKSW12LTdYbUVETUxGdnow?oc=5"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Meloni al G20: 'Condanniamo invasione Russia, noi dalla parte di Kiev'",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAydXRhaTdkUjRwR1pHZkptQzB2WC15WHQ5RmozTkhOUXF4NkF1VmdPRFNOZEc4UWhoSWM1MmE4RGhNMUk4THBXOFJJbEdBM3pYeURiMC1jMS1oV0VvRXE5Zl84TkN3cWZ1UEtPQUJNMUppRWxfX3ZsZnNn?oc=5"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Auto, dazi e Ucraina: perché il G20 di Miami è il vertice di tutte le sofferenze europee",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT0RjZ2VTT1ZQUEtBUzZudTluazB3VUIyNWUzRXpyLVRJa2pUUTZnd3R6LU9ZQndQMGpPTl9ZQWMyTnNUSTN4cVRodWRUNmdDV3VicGx2cy0tQmZOdGJObmxRcVF2R1NjU2pWUC11ZDVqRG05X1h2Z243MDNMWHZhMHhjdzVNQWU0THZhMkdvOFNrbkZSUTRWU2JMeVdqMGU5aE1jTDFWZ2pCNk90cDFRSTdnVFkyX2xIMEtfOGs2TzlfeDI3SFZJMk9pejg2WENGaW5sYUVfWUVjU0ZmMWpQRmVKb2xUYjZGYVZzS1Y0bU5kZG9ZbzRiNVZBLTBwaXcybDFVSTdvejNQY1FrTklkRFVrSk5HcjB6Zk1BQjVwUm1SRkVmVXdtdjJzQdIBsAJBVV95cUxQZUc0dTJ5bkV5eGhFaUZxYncta1hrNlpTcVBGOEkzSmRaVFhjOVpwT2NHMGwwZW1uYTIwOHlUUHVUa1VJYUdZYXBJa01xNHBZMVplX3FqR2VxZHhYOGtEQmc4eFpKX0FWTkZRdUVtZG8tZ1hMLVd1bnc3UUtFSWVSN1RMRmUxNEVIb0kzVk9NbzhIYk8wVDk5akNqaWNHdGRrQjh4Y1NjOXpheEVqY1RYX3JnVzhzTFNzQ1NXeEFOdm56b3ZubFZhZUJtNHQwTF9SdnNzS0lRcnNOTUdmb1BwSjlmT2ZYbFlxLXdVQnoyUVNhVVJlbXZUTFY4VzREeW9CajZjVU9mYlVteDVsWUFMY0IxaG9Renl1R3ZWTW9uUGhFNVhhYk9DRWJqTkRLVzY3?oc=5"
-    },
-    {
-     "testata": "Esperia Tv",
-     "titolo": "G20, Meloni arriva al vertice a Miami. Putin si collegherà, Trump: \"Leader europei siano rispettosi\" - Diretta",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPam53Uml5TFN0TVhKRW0yVk1PM3dPR1BzRW9adGhNLWg5TDNmNzlVWmI0Y2tNczRZbURsOWsxajl4Zl9OTXRmNWZSQXRCU3dYV1JSRHBRT1NoLS03Yl9Xcm1QYXM2c3hiemV6eFVta3RsSHVmUTA2YnRkcmhLU3U4X2xMQ0xjMkJsUlBfSjlrN2VVeldPRUhLUDJMR1VsNzFpbkhTeFBsbnNZS3J4VmtNcTVIdnRyb1loYWNPTTFKc2V0M2ZhNkhDcHlkRndWNmVP?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aufqwaa",
-   "cat": "gov",
-   "titolo": "Accordi commerciali USA-Vietnam al G20 e intesa in vista con l'India",
-   "sommario": "A margine del vertice di Miami, Washington sigla nuove intese economiche strategiche in Asia, tra cui la fornitura di reattori nucleari.",
-   "corpo": [
-    "Nel corso del G20 di Miami si registrano importanti novità sul fronte del commercio internazionale e della cooperazione bilaterale tra Stati Uniti e paesi asiatici. L'amministrazione Trump ha formalizzato un'intesa con il Vietnam che prevede la rimozione dei dazi e l'esportazione di reattori nucleari.",
-    "Parallelamente, le fonti riferiscono che gli Stati Uniti e l'India sono vicini alla conclusione di un accordo commerciale complessivo. Al momento le fonti non offrono ulteriori dettagli sui volumi finanziari precisi di queste intese, che si inseriscono nel quadro delle manovre economiche globali discusse durante il vertice."
-   ],
-   "fonti": [
-    {
-     "testata": "Demócrata",
-     "titolo": "Trump stipula con il Vietnam l’esportazione di reattori nucleari e la rimozione dei dazi",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc241MkVkYllKbmh1elVmRnV6eG85MDFnWGhVRFBpYWExN1lwcEptRGhEZFZqQjgtT3Q4RTZrc3ZzM3FZMXlzVjltdkFPSU1XRElmcm9IekhmYy0wY2FyaVMtdEFwTTNkM1BqQXZxTnFVWEhORmVZajJDaHZoWVgweGtTam1lckVJVHNuS2dRcjNQLXpRSGhKSzE2c2lGZ0U4Z3dDYUlWYTNYanNzczNBTk9vVk9tRHBmSk9ibGhKcEhOZ1dHWVRpdmhTa2nSAdIBQVVfeXFMT3piTzY1V2xRYzhfanNLX2stODdXMlFnNzRFc0hJZ2JnNnhpSHhrazdJbVFNRXB0SnkxTGJ4RFItMnE0NTJnSzJkMTdidlB2OXl1Y0tJcFZhYzhpV3A3Mk1BVjBWeklfY3FiRkNaMENlc09tTjFZeVFsMWdKdmtrbFFmampFLVNIWHk0Tng0Qk10U2NzUm03eTFuWEI2U3RRQ3haamNGakFUYWlDYVZ1OGpEMndCZlpwLW8tV0t4WnZtOEljb2c4Y1QxdHlzbnlmbHRB?oc=5"
-    },
-    {
-     "testata": "IndexBox",
-     "titolo": "Firmato al G20 l’accordo commerciale tra Stati Uniti e Vietnam | Trump e To Lam - Notizie e Statistiche",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmZDX0x3SHVRTlhWVTJ0c1BFakJ2QmdhOVJNN3BVRDY4eXlIalVXeVo5SW5sWEJmTzNZQUcycjA0dWhYTzB1Tkc3d1BuejVZN3Rvb2JmbnluOHpoV1Z2V0h0UWhBdVJGd1A2TC1IWThtMU1qYW9JQ0YxZVBKdl9uQ1ZEd0V5LVVBS3E3YkNEQklGcjFPQmhpbzhn?oc=5"
-    },
-    {
-     "testata": "Le Temps",
-     "titolo": "Gli Stati Uniti firmano un accordo commerciale con l’India e il Vietnam al G20",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRm5reTlJcTRxSHlBXzEwNnBwNUJXVUUyYUNQWC1rQmEwNVlWbjZJMV8tNlRpN0JrUm5BdkpHUWZuMzJnWTdJYVhmbUdnRVFhUGgyNUM1MnJJMU9ydE9hbGxkVDJRWlNFNm1pQzA4RFE0R1hZckN6THN5N0Zwc2RiTmxPMEZQajhiZVpsRFlnUlFoN200a2tlZmxoMUt6c0pNWDdxa3o2MC1SWE8xODhrSU8yRQ?oc=5"
-    },
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "G20, Trump: «India e Usa vicine ad accordo commerciale»",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNk43ZFhVcHlBWEZxTm5TbUlVWm1kLWhiaklaYmZ4MlBfRDhjVG9VYUphRTkyRG0wT0Y4UGJLUWJ6dHRacTkwVzlscmZ5WXRRWk8yOWdJMXQ5SW1abzRtQXc1dUw3c2RmaFozN0lUaDdYay1qOWRtQll3X0J1ZElrUk5fTFhHVHQzLXdWNklNSXBLQVBlbUNB?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "amj0fvu",
-   "cat": "gov",
-   "titolo": "Sassonia-Anhalt: realpolitik e promesse mancate per l'AfD al potere",
-   "sommario": "La prima fase del governo guidato dall'estrema destra in Sassonia-Anhalt evidenzia i limiti politici legati all'assenza di una maggioranza autonoma.",
-   "corpo": [
-    "La prima settimana di gestione del potere per Ulrich Siegmund alla guida della Sassonia-Anhalt si scontra con le difficoltà della realpolitik. Nonostante la celebrazione del programma iniziale dei cento giorni, diversi impegni elettorali centrali sono stati ridimensionati o disattesi.",
-    "L'analisi politica evidenzia che la mancanza di una maggioranza autonoma costringe a fare i conti con i confini ideologici e con il supporto esterno del BSW, delineando un quadro complesso per la stabilità e la coerenza dell'esecutivo regionale."
-   ],
-   "fonti": [
-    {
-     "testata": "Politico Europe",
-     "titolo": "Die gebrochenen Wahlversprechen des Ulrich Siegmund",
-     "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/die-gebrochenen-wahlversprechen-des-ulrich-siegmund/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aij7hsd",
-   "cat": "gov",
-   "titolo": "Bruxelles e la sfida tecnologica: IA e dipendenza dalle materie prime",
-   "sommario": "L'Unione Europea vara nuove misure per limitare i rischi legati all'intelligenza artificiale e ridurre la dipendenza economica dalla Cina.",
-   "corpo": [
-    "L'Unione Europea sta affrontando il nodo della regolamentazione tecnologica attraverso misure volte a garantire il controllo umano sull'intelligenza artificiale, in particolare per quanto riguarda i mercati del lavoro e i potenziali rischi sistemici paventati anche dai leader internazionali.",
-    "Sul fronte industriale ed economico, Bruxelles ha presentato il Circular Economy Act, un piano che include restrizioni all'esportazione di materie prime critiche. L'obiettivo dichiarato è quello di svincolare progressivamente il blocco europeo dalla forte dipendenza commerciale nei confronti della Cina."
-   ],
-   "fonti": [
-    {
-     "testata": "Politico Europe",
-     "titolo": "EU-Handelskommissar reist wegen MATCH-Act im Januar nach DC",
-     "url": "https://www.politico.eu/article/eu-handelskommissar-reist-wegen-match-act-im-januar-nach-dc/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    },
-    {
-     "testata": "Politico Europe",
-     "titolo": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
-     "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    },
-    {
-     "testata": "Politico Europe",
-     "titolo": "EU seeks limits on AI running the workplace",
-     "url": "https://www.politico.eu/article/eu-seeks-limits-ai-running-workplace/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    },
-    {
-     "testata": "Politico Europe",
-     "titolo": "EU unveils plan to recycle its way out of dependence on China",
-     "url": "https://www.politico.eu/article/eu-circular-economy-act-recycling-china-critical-raw-materials/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "am77q47",
-   "cat": "gov",
-   "titolo": "BCE: addio a ponti e finestre, arrivano fiumi e uccelli sulle banconote euro",
-   "sommario": "La Banca Centrale Europea rinnova il design della valuta unica introducendo elementi naturali al posto delle architetture ideali.",
-   "corpo": [
-    "La Banca Centrale Europea ha svelato la nuova serie di banconote in euro, che vedrà la sostituzione dei tradizionali ponti e finestre con immagini dedicate ai fiumi e agli uccelli. Tra le scelte grafiche figurano rappresentazioni faunistiche come il gruccione, preferito ad icone culturali nelle valutazioni dell'istituto.",
-    "Il restyling della moneta unica rappresenta un passaggio formale rilevante per l'autorità monetaria, volto a rinnovare l'identità visiva della valuta circolante all'interno dell'area euro."
-   ],
-   "fonti": [
-    {
-     "testata": "Politico Europe",
-     "titolo": "Pretty fly: Birds beat cultural icons for new euro banknotes",
-     "url": "https://www.politico.eu/article/pretty-fly-birds-beat-cultural-icons-new-euro-banknotes-ecb/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication"
-    },
-    {
-     "testata": "Euronews.com",
-     "titolo": "Bce presenta le nuove banconote euro con fiumi e uccelli al posto di ponti e finestre",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGdteFdOTW9PdUN4TGJVTE1HWGp2dTVES196aTU1SWVKNXZJWEVkS0VCai1xd05wek44QnJ1QzlKYzEzd3Znal9vYTEwMHY1VGI0Tmh3WUxqNDJndEtCdWNQOHVQaXJ1bXZQcVhadkJ1V01XNXhTdWN4M3NMdkdYMTM5Q1RmbTFGWktfMmZuQy1MM0xRMGxFZmlQaksxc21IaW1ucWRxcmJHSjdQbXpuTWZSUE8zVzFPMGxtTA?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "asimyrx",
-   "cat": "corp",
-   "titolo": "Stellantis taglia la produzione e Boeing riduce il personale",
-   "sommario": "Due colossi industriali riducono i costi e tagliano la produzione e la forza lavoro per frenare le spese.",
-   "corpo": [
-    "Stellantis ha annunciato l'intenzione di fermare temporaneamente gli impianti di assemblaggio in Nord America. L'obiettivo della casa automobilistica è ridurre le scorte accumulate e contenere complessivamente i costi aziendali.",
-    "Nel frattempo, la crisi industriale tocca anche il settore aerospaziale. Boeing ha comunicato la decisione di tagliare oltre 800 posti di lavoro nello Stato di Washington, dopo aver già annunciato la riduzione del 5% della propria forza lavoro nel comparto aereo commerciale."
-   ],
-   "fonti": [
-    {
-     "testata": "CNBC Business",
-     "titolo": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-     "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
-    },
-    {
-     "testata": "CNBC Business",
-     "titolo": "Boeing to cut more than 800 workers in Washington state",
-     "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "a6jjacc",
-   "cat": "corp",
-   "titolo": "Antitrust: ok a BCube su Alha e a Green Arrow su Piazza Italia",
-   "sommario": "L'Autorità Garante della Concorrenza e del Mercato si è pronunciata su due importanti operazioni di mercato.",
-   "corpo": [
-    "L'Antitrust ha dato il via libera all'acquisizione della società Alha da parte di BCube. Tuttavia, il disco verde è subordinato a una condizione: il gruppo dovrà rinunciare al magazzino ex Amazon situato a Malpensa.",
-    "Sempre sul fronte delle approvazioni antitrust, è arrivato il via libera anche per l'ingresso di Green Arrow Capital all'interno della struttura societaria di Piazza Italia."
-   ],
-   "fonti": [
-    {
-     "testata": "Milano Finanza",
-     "titolo": "Piazza Italia, via libera dell’Antitrust all’ingresso di Green arrow capital",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2xPeHFXWERRb0ttWmticjdHY1FRclNwLUk3dXpZeHJxQWpmdFhBQ05JSEY5S1NYSnVyNWU2QVlqdlduVTNBTGU3Y0h0WHpua1UwaFpocmlMR3RwdGlkYjh3Q2NVM1ljcW8yZmVWLUhZUW9VWmt2QzlZTlN3b0x2MlU4TTZHMEF3OXY5NzNFRGdTUmt6cVNpa05UZXFqQUMyVnZNaHFPNG92V1BiQnEyOUZqN0VnNzl1QWpoQkNWdkViMjE2VGhFQ2FIZw?oc=5"
-    },
-    {
-     "testata": "MalpensaNews",
-     "titolo": "Via libera dell'Antitrust all'acquisizione di Alha da parte di BCube, ma il gruppo deve rinunciare al magazzino ex Amazon di Malpensa",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM24wRmQ5azNWZm5tOFJINmVjWXRyS0hHcU9OOGlFcEEtdUgwenFveS1hVzJtS1lRRTZFU1R3M3FJaDdCVVVHRkZTckFNZXF6RGNjbE8tV01LU0dYd3NfYnE0X2RZY0wzUlViMm1LLTllZ0djZnZoZUg4MnEzQVRWenhBZU01RkxQeEViV3V0dDZqX3AzYzJGTmU3bkJ3ZkZpZm1mWmk2S2owd3NvOWREa3JDcmRaV2FmbWtCRm10OV9qU25FUERqZmllbkd6bnR4U3psNjN6aEdzemVaYkVRekhuTlBMQjF0eXZzeDhKQm85ZXRaZEpXY2dqbzE4ZnVxaURJcw?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "aeve0nd",
-   "cat": "corp",
-   "titolo": "Eni Plenitude: prosegue la class action per i rinnovi senza preavviso",
-   "sommario": "Continuano le segnalazioni e le azioni legali promosse dall'associazione Codici contro le variazioni contrattuali.",
-   "corpo": [
-    "Prosegue la class action avviata dall'associazione Codici nei confronti di Eni Plenitude. Al centro della protesta vi sono i rinnovi contrattuali e gli aumenti applicati sulle bollette di luce e gas ritenuti non preceduti da un adeguato preavviso per i consumatori.",
-    "Al momento le fonti riferiscono che l'azione legale e la raccolta delle segnalazioni da parte degli utenti interessati continuano a svilupparsi attraverso le indicazioni fornite dall'associazione."
-   ],
-   "fonti": [
-    {
-     "testata": "Oltre Free Press",
-     "titolo": "Codici, rinnovi senza preavviso, prosegue la class action contro Eni Plenitude",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3BfY2Q3Ml9KRkFRTlV0b2Z6dGp6QmdFbDA4eDJXejlEU3N0WTRPb2R5eW9YV1dkOS1UUVQxNlM2MWRlNWZDb3BhNVpKMElLaFVTTU9ldUNMMUpRVlVzeUlFRUR6TG5MWGlMTjlTUGNjbFJYMVdMVkdnT0QzWU0ySGpRVEFqRW9uRXJVUjc0ZDRObHlqeUctQVVvekt6T3haNElwTnVWRmFQcUZY?oc=5"
-    },
-    {
-     "testata": "DB - Non solo Diritto Bancario",
-     "titolo": "Consob: il dialogo con gli azionisti nelle società quotate",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORjJidnlLb3kycTBVcjZEYXdFMVFodGFHbGt4dk5zTmtJb0VManpUNm1qMEJRNlBtRlFtZFNJRUhlaGNnVVJqUnJLSERoRUdsNkZaUzZMbzRVXy1udUQ0VWdCSS13RjkwQTVyQV94NUhWXzA1bTRQTTBCUDNVLVNOcDg2SG5BRng4MnZIc3EzZEdKTEtYcjNWTA?oc=5"
-    },
-    {
-     "testata": "Giornale La Voce",
-     "titolo": "Bollette di luce e gas aumentate senza preavviso? Prosegue la class action contro Eni Plenitude",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONVh6LW5GdHZQOWxqNVJETDlRYkNZbk5ONGVseTVNbjlmMFZSbTY2ejBPSnBpRlhUTl9wY2M2bXREMkhqb2xUbVpzNTYwam5qaVk0akIxM2NLN21kZFJ1TjRrNHpHQV9yZUZlV1RTbkdHX1huRFMyWXFxSUM3dmJrNkE2ZUQzM3NuUzlFdU9MVVI0OWdEclYxX3dHLVJ6ZW4yZWJQcHdLaXJpMjY4SV9ycUxiVWJUR0phTjY5blpLcmdwNGJmNDdEd1dSOEVZVW1WZW1aYzJlVkFsZVgyZ3JtMV85Vlo4dw?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "apboqyc",
-   "cat": "corp",
-   "titolo": "Nuove operazioni e fusioni sui mercati: Talawar Tx e Medtronic",
-   "sommario": "Si registrano importanti movimenti finanziari tra fusioni transfrontaliere e sbocchi a Wall Street.",
-   "corpo": [
-    "La società Talawar Tx ha perfezionato la sua fusione con JATT II, completando il percorso di sbarco sul listino americano Nasdaq con il nuovo ticker TLWR. Sul fronte delle acquisizioni nel settore medicale, Medtronic ha finalizzato l'acquisto di Contego Medical per una cifra pari a 380 milioni di dollari.",
-    "Inoltre, sul piano normativo internazionale, le autorità del Vietnam segnalano che un nuovo quadro giuridico sta aprendo la strada a flussi più agevoli per le fusioni e acquisizioni transfrontaliere."
-   ],
-   "fonti": [
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Il nuovo quadro giuridico apre la strada ai flussi transfrontalieri di fusioni e acquisizioni.",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDIxNnMtSFhJQTRhN3EtbE41dzVra2xqUDRZOV9zQWZQZEZrTjRSTFdPUzBZazZubWZ6YjNnYzNXYXVOdjFPNnQyX0JJQWsyUkZldjhFdHlINWxmT1BDTnJJVUF5YnVHbEJ1Rm1XVnoyOVJFTVpLeElMU3JqQ2lQbW1kNE9uRlUzTENiWTFn?oc=5"
-    },
-    {
-     "testata": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-     "titolo": "Talawar Tx completa la fusione con JATT II e approda sul Nasdaq come TLWR",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNE95a25rUC1FY3l2ZGg0VE5DZm8wTzBRSk9OU0hPQ29VS3M3eWgxbElqczFLM1BoQzdOLXBSeG5kU1BFQkhQUU9qT1BPdFg5SWxZRUVtckpVYUZwR3F4emZUaWRkZ1BvY0xOU2lkc1BrdmQzRTI3RHdHdUE5MEVLMXBGWWRwNHgtdXRNZnZ6T3VVR1RGZ1JwYU9MWTJ2RU1laVc4YkpqQnNoVnV4UUJnTEItTV9YM2lLeGxyNU91MkdkWFhnYVpJ?oc=5"
-    },
-    {
-     "testata": "MarketScreener Italia",
-     "titolo": "Medtronic finalizza l'acquisizione di Contego Medical per 380 Mio USD",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmpJQmNrUjBteXBJNVN3WVo4Z2dJaVg2MzcxYlZoaVZ0bURjZUswSkdzQXVXcVRXRmlUS2lTRGZqazlIdGV0VThEVFpLMnNvX1F1X1U4VGlWOUE4cEJzUVk3dWxETzlHakFGMXV1QTlsX3F1eE9pMmlPeXI1dEJGNVhRVGlPN3FHM0ZaTktDOWhhQUh5SHkwa1FqbFNaejBEenRUWEFBdkw0RFFQMVdweVI0Q0ZOU2xmVTBvbDBhVFhBQQ?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
-  },
-  {
-   "id": "ayjelcm",
-   "cat": "corp",
-   "titolo": "Datavault AI fa causa a Biconomy ed emerse frodi e controversie",
-   "sommario": "Tra cause legali per criptovalute e inchieste finanziarie, emergono contenziosi milionari.",
-   "corpo": [
-    "La società Datavault AI ha intentato un'azione legale contro Biconomy Exchange Ltd. con l'obiettivo di recuperare circa 837 Bitcoin. Nel settore finanziario e giudiziario si registrano anche le accuse formulate dai procuratori federali nei confronti dei fondatori di Uncle Nearest, coinvolti in una presunta frode superiore ai 250 milioni di dollari.",
-    "Infine, sul fronte delle dispute tecnologiche legate al copyright, il New York Times ha avviato una causa legale contro SpaceX accusando la società di utilizzare i propri articoli per addestrare modelli di intelligenza artificiale."
-   ],
-   "fonti": [
-    {
-     "testata": "01net",
-     "titolo": "Riassunto: Datavault AI intenta una causa contro Biconomy Exchange Ltd. cercando il recupero di circa 837 Bitcoin",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNGJKcTVlZmt3aDJyQ2w1d19tMkZuV3k5QzUtY1FPalE5U1hiT2MzMEFvRGJOTzRoNFRuWVdTSndjNzMwTkpPTFpPM0s1UG1rcXBGLXBfM29MSzY4V0NwNC1CRWNUNFBfLUViZWJoUFZMX1ZjQl9jejBjem05dW5XT0UzQXYtd3BCTGNJYzM0eW1FZGFOVFE4dDU0ejJ4OTRoanZqNm1tbXRrWnhmS29UcWlzOU53b0RxV2ZaNG85MklLb19jT1VJOS1UVzhWQQ?oc=5"
-    },
-    {
-     "testata": "nss magazine",
-     "titolo": "New York Times fa causa a SpaceX per l’uso dei suoi articoli nell’AI",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejR4WjB0VWdpcS16TFB2TzFPNVZra2hkWjRQNzR2dy1FdkpHU3ZSMDZPUjJoTVlMSVR2d1ZMSDRFT2tLVFRlVzdXMGxVOGJvWGxWTWI2TlIzNjRsYkJ0MDNkLTlrVVlvanZhZFhVb1JvS2Z3Nzc1UnNUWWxteVNLaDVNOEluN0dpUWpKYVRHbDQ?oc=5"
-    },
-    {
-     "testata": "Vinetur",
-     "titolo": "I fondatori di Uncle Nearest accusati dai procuratori federali di una frode da oltre 250 milioni di dollari",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0NyaTdOVVdHN3lUV2VjaU5pRC1xd2JvX0Y4LTJjbmxfX2ktNnp4dk1MR0ZrcnVKWlNkZE9kNVdObE9QM0JsbTItS0FqREwtT2JvVUJiQUxRc0F2OHJzOWVkMUFKSVBlZEhGY29HYjRIbks0VVFuQWxud21jcUpibl9ISkIzTjRqMDRTaU5EY2VBaWFLN2lMWlFnWlVBbmk3ZTBPZVgtUldzT056OG5XRDY5R3FzblhpVmhhNHNhRXU2MkFha2lTelFFTlVodUXSAdQBQVVfeXFMUFpBWGt4NnlxaFpGYWUxX2tfQmJQM3hUVTZkbjhEYjEzN0dVX2pqQ0RFajhXdUdwMnJRMm8wX1B2RC0zQ2ZnYXJQSVdZX0NHM3RjY2VPTXpvWWVYRHhGdDRSaGtDZEtQc2ZDX2tmOTQyZ3FGdHpaNG05RXhETWo4eExkYlZiQXhQNU5fMW1ZSEIyeTNTX2ZZUmlqQjN1ZVFCRzdCZm1nQWRHSjhwRHpBOEZFWjFmZlYxbXI1cEhscUFWdTdUWFIwQXBoU3dBN2c4dGlQYzQ?oc=5"
-    }
-   ],
-   "data": "2026-12-15T07:14:04.930Z"
   }
  ]
 }
