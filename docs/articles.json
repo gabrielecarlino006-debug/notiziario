@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-25T06:21:23.182Z",
+ "generato": "2026-12-26T06:09:45.524Z",
  "modello": "gemini-3.5-flash-lite",
  "categorie": {
   "geo": "Geopolitica",
@@ -10,6 +10,756 @@
   "corp": "Aziende: M&A, cause, scandali"
  },
  "articoli": [
+  {
+   "id": "at2q3c6",
+   "cat": "geo",
+   "titolo": "Ucraina: scaduta la tregua, missili russi su Kiev e disagi idrici",
+   "sommario": "Immediatamente dopo la fine del cessate il fuoco natalizio, la capitale ucraina è stata bersaglio di attacchi missilistici che hanno provocato feriti e interruzioni della fornitura d'acqua.",
+   "corpo": [
+    "Al termine della tregua di Natale durata quarantotto ore, caratterizzata da accuse reciproche di violazione, la capitale ucraina Kiev è tornata sotto i bombardamenti. Secondo quanto riferito dalle autorità locali, tra cui il sindaco Vitali Klitschko, un attacco missilistico balistico ha colpito infrastrutture chiave.",
+    "Le esplosioni hanno causato almeno undici feriti e lasciato gran parte della città senza servizio idrico, in particolare sulla riva sinistra e in parte di quella destra. Le fonti giornalistiche confermano che Mosca non ha avanzato richieste per prolungare la tregua dopo la sua scadenza."
+   ],
+   "fonti": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Ucraina, esplosioni a Kiev poco dopo fine della tregua",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTlYV2hXQTV5c0duWUVDNjB6eW9BaENDRkhKam9HS1BmbTVjUTRlRzNqS04wNTJIazRmWHktLUVCbS16X3FONEI3cFZ0NW93SmZpcE4tLXBoNDg4OS1fSVNQRmRxbUNhZEpiMmFIWkRuOUNFWWFEeTk4ajZaSWo1aW8tOG4zQnVOb1dDUi1IUEhHU2FBcUpvVlJFUkNtdVlhS2p6OXltNA?oc=5"
+    },
+    {
+     "testata": "Open",
+     "titolo": "Ucraina, attacco della Russia alla fine della tregua: 11 feriti",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05VWdBcWJSc2RDajE2WjlTZ1JZWHVmZGwtZnBOQmhTN2xGY0JuME5lWDdiTmI4eWEySVRUVlU3dFQxeUJ6c0RIRjlZX2F3YXZuclJXcExTNFpIdTdjdDdLUnRDMC1sMTNmQzJxRG16S05JX2xGU0tOejNHRzA1b2M?oc=5"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXBpejg0Mkc2aTM2UUEtRWQ2MlduQjlic0JsNUtnUEJZMmVmSUdFbDFOb2VDM1IwcGMwaHlObWFmT29pOVFYWlJIaXhmaVg5cGlWZlhWQVFRZ1hreXdzbTNFd2pxNTdaU0lpX29ZN0VxLTlNamQ5UTFYTFJGWk1NS0NVZkF5ckliUnlwNFhOcl80aWtETl80cHFmQktBbDMxRkw1QXZGT2ZsbkIzMVhuNUY2R1htb1BpY1lDWUs5S2Z1V01ySzBnZ0VNRWpxb3lHZGl5QXhveXZkeV9GYVZQMVM3VzRRbkZwR25RQlQ1clN3ZHfSAfgBQVVfeXFMUGVIaklVcEVOdFlTeHBka3RqRmZSSGZ1TEpvSGdwRUN0aUMwM2NHai1pZ1hTRWFrdFhia2p1RWhxRUpuSkNnbXBNeXVXZGJWQ3ZUbDAzMzlSb0NPbmwxUG04QnEybHUwMl9kNk1GQ3cwanF4bTFtZGgtMUhvQ1d5aXh4UmxPREFwNEJKeWxBby10bjlRSmoxLUdPNjlDUEw5b0JDRFppLU9jM003QXNBYkE3WlFLUjhjYUk1R2JoV2hGMXZZajFyUlJOcXVqMElfbk92VjVCbnlrQnVWVnIyNEYwa01RWC1XUENzdnJNOUp6dE9DSzkzQmg?oc=5"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html"
+    },
+    {
+     "testata": "AGI",
+     "titolo": "Ucraina: scaduta la tregua di Natale, missili su Kiev",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUc3bkFpZ0xFMWplQ1lQVjg2STQ5V0FsekQ4OWJCSUNuSnN5NnphY0Y1cVRNTnd6RVp4T09PbkpKX1l3VkF5SUk0YnR0Z2l4RXZYT0xncGRuWUZyelpVTzUteVV2NEFQV0xrN3hOMjNSczI0bklHTzZJc0tBcE5sQ3cxSFFDNzZZUVI1aFM2RlRWT0hnREE?oc=5"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Conclusa la tregua natalizia tra Russia e Ucraina",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html"
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Ucraina-Russia, tregua di Natale è scaduta. Mosca: \"Nessuna richiesta di prolungare cessate il fuoco\"",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSm16UlEyTVJ6SWUwU0ZtOWROSXRkV2ZRLV9xd1dhcXVTTkpkazVuTzVoQWFocGw0OHNsOTF0djcwbUNHeWxIVER4OWszZFhobWl6azY1LUdiRk1oOFhJb2VQbW9yOUNWZGRVRE9wa244M3lxWGlSRlREUTg2RFJqWUxPVVpHVndURlFDcHd5OUJQRkNmcmEtcF94S0gzbm5UazlMR1VCZFB4dDBvZGp1NA?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aaeh50q",
+   "cat": "geo",
+   "titolo": "Tensioni crescenti tra Washington e L'Avana: nave da guerra al largo di Cuba",
+   "sommario": "Una nave della Marina statunitense è stata avvistata a breve distanza dalla costa cubana, alimentando le preoccupazioni internazionali mentre Pechino invita gli Stati Uniti a fermare le minacce.",
+   "corpo": [
+    "Il clima geopolitico nell'area caraibica si fa teso a causa della presenza della nave da guerra della Marina degli Stati Uniti Hershel 'Woody' Williams, avvistata a breve distanza dalle coste cubane e a poche ore dall'Avana, con elicotteri a bordo. L'episodio si inserisce in mesi di crescenti tensioni tra Washington e il governo cubano, alimentate dal fatto che l'amministrazione statunitense non ha escluso l'opzione di un attacco.",
+    "La situazione ha provocato reazioni internazionali: il presidente cinese Xi Jinping ha esortato gli Stati Uniti a porre fine alle minacce e alle sanzioni nei confronti dell'isola."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "US warship spotted near Cuba as military tensions escalate",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "US warship spotted off Cuban coast as fears of strike grow",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_d594d40d-c673-4b55-b151-24b87a562054.html"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Invasione Cuba, Xi: Usa la smettano con minacce e sanzioni",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTZZMHlOYlJmS29rYXJqQ3dvRS1FeDdGY1N4bkk1Mll0NGVCUkxtN1hNQ0tVWl9RUzd0WGY2cDVMY1NfVWxTZEw4SFZxbGZvU0laN2psNWxCWHRSR0h0X0tENG9pMWVBZHZkUE1idEI5UGw1QVpDc3dtMGduOTRMUEszSTRMN0xHWDEyRG1xRk9wTGhIcm1XbWJFNWtPRThxZlpBaTgwb3lBbFk?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aiv8t0i",
+   "cat": "geo",
+   "titolo": "Scenari economici al 2027: attacchi informatici e nuove rotte bancarie",
+   "sommario": "Le previsioni di mercato per il 2027 elaborate da Syz Group delineano rischi sistemici legati alla cybersecurity e possibili risedimentazioni geografiche degli istituti di credito.",
+   "corpo": [
+    "Tra le proiezioni elaborate dal gruppo finanziario Syz Group per il 2027 figurano scenari di rischio estremo per il settore bancario e i mercati finanziari globali. Tra gli eventi ipotizzati figurano un attacco informatico mirato contro una banca centrale e contro istituzioni finanziarie come UBS, oltre al potenziale trasferimento di quest'ultima a Miami.",
+    "Le medesime previsioni economiche stimano inoltre un impatto negativo sulla domanda di prodotti alimentari confezionati derivante dalla diffusione dei farmaci per la perdita di peso."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC World",
+     "titolo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "a9vm26o",
+   "cat": "geo",
+   "titolo": "Ghana: il presidente Mahama spinge per l'autonomia sanitaria dopo i tagli USA",
+   "sommario": "In seguito alla riduzione degli aiuti finanziari da parte degli Stati Uniti, il governo ghanese sollecita i Paesi africani a investire autonomamente nella sanità.",
+   "corpo": [
+    "A seguito della decisione di tagliare i finanziamenti esteri da parte degli Stati Uniti, il panorama del sostegno sanitario in Africa affronta una fase di profonda revisione. In Ghana, l'iniziativa MahamaCares promossa dal presidente spinge affinché le nazioni del continente africano assumano una maggiore responsabilità diretta nel finanziamento e nella gestione dei servizi sanitari.",
+    "Al momento le fonti riportano l'appello politico alla mobilitazione interna, mentre proseguono le discussioni sulla sostenibilità economica dei sistemi sanitari locali di fronte alla riduzione dei fondi internazionali."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "MahamaCares: After US aid cuts, Ghana looks within",
+     "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "as1gf3e",
+   "cat": "geo",
+   "titolo": "Cipro Nord: accordo politico per un governo tra partiti pro-unificazione",
+   "sommario": "Per la prima volta dal 2019, la presidenza e la premiership dell'enclave turca risultano allineate sull'obiettivo della riunificazione dell'isola.",
+   "corpo": [
+    "Nell'enclave turca di Cipro Nord si registrano novità sul fronte politico istituzionale. I partiti favorevoli alla riunificazione hanno raggiunto un'intesa formale per la costituzione di un nuovo governo.",
+    "Si tratta di un evento politicamente rilevante, poiché è la prima volta dal 2019 che il presidente e il primo ministro dell'amministrazione locale si trovano allineati sulla stessa linea politica riguardo al processo di riunificazione."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Pro-unification parties agree to form Northern Cyprus government",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "auq5wer",
+   "cat": "eco",
+   "titolo": "Manovra 2027: arrivano incentivi, detassazioni e rinnovo del bonus mamme",
+   "sommario": "Il pacchetto di misure punta a sostenere salari, occupazione, famiglie e giovani con sgravi dedicati.",
+   "corpo": [
+    "Le nuove disposizioni economiche mirano a dare slancio al mercato del lavoro e al potere d'acquisto attraverso il rafforzamento degli incentivi e la conferma del bonus mamme.",
+    "Le linee guida dei provvedimenti mettono al centro la scommessa sulla detassazione per favorire l'occupazione e sostenere i nuclei familiari."
+   ],
+   "fonti": [
+    {
+     "testata": "La Nuova Sardegna",
+     "titolo": "Economia La scommessa su lavoro, giovani e famiglie tra detassazione e bonus mamme – I provvedimenti",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUW1ZVXN3WG9ScGlTc1lTWGZTZ1d0aTFlRC15eGIxb21EdnF2aFVHbS13ZzRfNDRVbllkSTBzM2p2ck1uSHFkTlVYTHZ2bGtxdWxRNHVzbjJZalVJRktNNWpoYWJxODNXSENyTTIxcXlRdnZZSGNPcmxiNmdpTHJSZjZsODJlVzNhb08zZld6bXNtVjkyeVVpR3pZcjRseC1LVVg1MDJEMkNLSlExd1BKOWE3U1ZiMF82Q0hBN25xaVZLS0ZKMDhLODJpbEp4STdQbWlvREFEVVZHZmplWExoTWpzWWRpdmtrbF9v?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Manovra 2027: incentivi potenziati, bonus mamme rinnovato e nuove detassazioni per rilanciare occupazione e salari",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTZIVEF4ZlpSOUxTWGFPYk9ib0NySGF5VHhzazhjdDJMTmlUT0FlaFUzS1VrWHJJT0taeGk5b2tYaGcwOWRHSEVSaklxTDhDMHgwM3Vlc0NuajliNTdCdVdkbjdJc1lmdnM3TEZCWEt3d0xEdXIzNEtNdUdhTHZxUVJIeXFueUUwcE9MUjBDd2FsbjZIUW5LQ3JZUkFiVkE?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "a7mk31h",
+   "cat": "eco",
+   "titolo": "Allarme geopolitico sui semiconduttori: Pechino avverte gli Stati Uniti",
+   "sommario": "Cina e Stati Uniti estendono la tregua commerciale, mentre persistono le tensioni sulle nuove restrizioni ai chip.",
+   "corpo": [
+    "Washington e Pechino hanno concordato di prolungare di sei mesi la tregua commerciale in corso.",
+    "Tuttavia, la Cina ha messo in guardia contro il rischio di caos economico globale derivante dalla normativa statunitense sui semiconduttori, una misura che lo stesso Trump ha riconosciuto poter innescare una vasta guerra commerciale."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC Business",
+     "titolo": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "BBC Business",
+     "titolo": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "appbqvy",
+   "cat": "eco",
+   "titolo": "Attacco informatico a Nexi: violati i dati di 42mila transazioni",
+   "sommario": "Un accesso non autorizzato ha coinvolto i sistemi della società, che ha già provveduto ad avvisare i clienti.",
+   "corpo": [
+    "Nexi ha individuato un accesso non autorizzato a uno dei propri sistemi che ha portato alla sottrazione di dati relativi a pagamenti.",
+    "L'azienda ha precisato che l'inconveniente informatico ha riguardato complessivamente 42 mila transazioni e che tutti i clienti direttamente interessati sono stati già informati."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOU9VT0dGWlhkVXBvTzZGbmNJZk1ZRDl2Rkl4MmJweGF1aFl5TlRmZlZnN0ZYTm1zdkNaRnduX1RHRFY4dXR3U09ETXJFeDZ0YXFRWDVEa002SWVDZHYzV1NLYlNuODRwZVJ5SzJnVXBHN3NQSWlFeVdmRGpPRmtYVlFRQm1NSHRpV016eHB2Z2NRZEpjZW1NOG4zSFQ3SDQ1YUFBZ0VZbzhyNlltTzBsd0xJb1RqU0ZkZm9jVXZR?oc=5"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aevtqhn",
+   "cat": "eco",
+   "titolo": "Imperial Brands verso l'addio alla Borsa di Londra in un deal da 30 miliardi",
+   "sommario": "Il colosso del tabacco e dei prodotti alternativi è pronto a lasciare il listino principale britannico.",
+   "corpo": [
+    "Imperial Brands, gruppo proprietario tra gli altri dei marchi di sigarette Davidoff e dei dispositivi Blu Vapes, si avvia a lasciare il mercato azionario britannico.",
+    "L'operazione di acquisizione si aggira intorno a una valutazione di 30 miliardi di sterline, rappresentando un ulteriore addio di peso per il FTSE 100."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC Business",
+     "titolo": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ab07szc",
+   "cat": "eco",
+   "titolo": "Meno imprese attive ma cresce l'occupazione: i dati Inps e le stime regionali",
+   "sommario": "Il quadro del lavoro mostra segnali contrastanti con milioni di posizioni attive e un Pil in espansione in Emilia-Romagna.",
+   "corpo": [
+    "Nel corso del 2025 si è registrata una contrazione del numero delle aziende attive a fronte di un contestuale incremento dell'occupazione, con l'Inps che certifica il superamento dei 16 milioni di posizioni lavorative.",
+    "Sul fronte territoriale, l'Emilia-Romagna evidenzia per il 2026 un Pil in crescita, sostenuto da export e occupazione, sebbene accompagnato da alcune criticità rilevate dalle fonti."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Mio Giornale",
+     "titolo": "Emilia-Romagna: Pil in crescita nel 2026, bene export e occupazione, ma...",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVRKdGVNNTVHRF9rTzZZVEJSRl93SHUyN3pLSHpXNWVJcGxNdEtSblRValNSa1JqeEozVjJFNUdnN2hKWDcwM3FNS1o1UXlPTHZkVnVWRk41M1M2TnVWMlJJVC16ajE5ZGRlWWJDOFhRQ1MyMFo0eEpDTTJLbkdXNzZtR1U2S2FaZ0VWTTBVbUdheDgxZ3N4R0dYUdIBoAFBVV95cUxPZXJFQk1kS0R0Qzd4RjZhdFAza3JVZEo5WG9lRDBQZHN0RGljT3h1dVNwWnUyM2ZpQ1E2ZGEtT21FLTVtTEN4Ym0xd1BWdnA2MVJpWmNmYWhHNHhuR3d6cVRUTkswQUs4T3pkYkc4WnE0NU4xbW54am52eEFMdjR6VkdYQlFHTlUtTUR0a2tQZE5qVF91bE5sMEVHNGVCRnJT?oc=5"
+    },
+    {
+     "testata": "La Discussione",
+     "titolo": "Imprese, nel 2025 calano quelle attive ma cresce l’occupazione. L’Inps: oltre 16 milioni di posizioni lavorative",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1bjFJSXpLd1lGTVp4Mi1EaW1ad0dfZ3EwX3ppUlFabGt6SnhfY2prbzIwek9BdmVUME9vMU51SUhwckVLU3hjb29McjExWWxndTdwVGJGNko2Qk8ycFQ1NmhIN1F4YlBYR2o2V0FnMlJmVngzX3c?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "apazvbl",
+   "cat": "mkt",
+   "titolo": "La Corea del Sud avvia il progetto per un sottomarino nucleare",
+   "sommario": "Seoul ha iniziato i lavori di progettazione per un sottomarino a propulsione nucleare e punta a ottenere il combustibile dagli Stati Uniti.",
+   "corpo": [
+    "La Corea del Sud ha dato il via ai lavori per la progettazione di un sottomarino a propulsione nucleare, un'iniziativa strategica rilevante per la difesa dell'area asiatica.",
+    "Per portare a termine il progetto, il Paese sta cercando di assicurarsi la fornitura di combustibile nucleare da parte degli Stati Uniti. Al momento le fonti non riportano ulteriori dettagli tecnici o tempistiche precise."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "South Korea starts nuclear submarine design work",
+     "url": "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+     "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aliklcg",
+   "cat": "mkt",
+   "titolo": "Snam cede l'unità di biometano agricolo per 429 milioni",
+   "sommario": "L'operazione prevede la cessione delle attività nel settore del biometano agricolo con una valutazione del capitale proprio di 429 milioni di euro.",
+   "corpo": [
+    "Snam ha finalizzato una mossa strategica sul fronte della transizione energetica, annunciando la cessione della propria unità dedicata al biometano agricolo.",
+    "Secondo quanto reso noto, il valore del capitale proprio associato all'operazione si attesta a 429 milioni di euro. Le fonti finanziarie non specificano al momento il nome dell'acquirente o la data di chiusura del deal."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Snam cederà l'unità di biometano agricolo per un valore del capitale proprio di 429 Mio EUR",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVExeGptTkV6LVdTaVZmT1FBMzdPNkROMnIydndBdXZTdGg5Qk4zMjNzM2NmX1paMW5WRFdyVVc4cHhnbEpHNVBzZjAwQmVTV2gya3R0Y1h5dThGSnl5M3N0a2xvRGh5YzJPUE5HSFkwY1g3ZXhQTlBTcUxvUTZCaHAxUS1BSGNvX0RiNGNyMlFjRlFaRjRDX0ZFcUZSclQ1TWh3aTlzMDFGUDdkckJuR05mLUh3aEZaa2Mzc0VSLXp0cjJ5czByUUplcGxmTElPWVE0NGN6Q1NSZFZ3YmZr?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aawakat",
+   "cat": "mkt",
+   "titolo": "Crisi energetica: 680 miliardi di stangata per i Paesi importatori",
+   "sommario": "Le nazioni che importano petrolio devono far fronte a un conto pesantissimo legato alla crisi energetica globale.",
+   "corpo": [
+    "Il quadro macroeconomico legato all'energia continua a pesare sui bilanci internazionali, con una stangata complessiva stimata a quota 680 miliardi per i Paesi che dipendono dall'importazione di petrolio.",
+    "La cifra evidenzia le difficoltà sistemiche affrontate dalle economie importatrici in un contesto di mercati energetici volatili. Le fonti si limitano al momento a riportare l'impatto economico globale senza ulteriori scomposizioni geografiche."
+   ],
+   "fonti": [
+    {
+     "testata": "Agenzia Dire",
+     "titolo": "Crisi energetica, stangata da 680 miliardi per i paesi importatori di petrolio",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUJfZTlRMDgwc25URUFlZEFJRkpaZURjNENIakpEOEtza0JaUDhURkdTNWhxRU9vekYxRmNkaGpwUTRMVVd2ZjB1bmZUQ2lKWkdKR3owYWVtSjk2RGFlZFhBYmZONDZaZmgybmdZS1VxQ2tHSlVoMnpoX2dQeFU4Y01hcHBxX0thOVd0SW1XYlh5ZWNXR2Nic2p1bWhqVm0xVFlobzFPaW5HX1l3cW90cjNvYk5vTDFR?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ay8zy32",
+   "cat": "mkt",
+   "titolo": "Cina, accelerazione sulle regole per i dati e creazione del mercato nazionale",
+   "sommario": "Pechino punta a velocizzare la regolamentazione in materia di intelligenza artificiale e dati, istituendo un mercato nazionale dedicato.",
+   "corpo": [
+    "Le autorità cinesi hanno deciso di imprimere un'accelerazione alla stesura delle normative sui dati legati all'intelligenza artificiale, un settore ritenuto strategico per il controllo e lo sviluppo tecnologico.",
+    "Nell'ambito di questa strategia, il Paese procederà anche alla costruzione di un mercato nazionale dei dati. Le fonti non aggiungono ulteriori dettagli operativi sulle tempistiche di attuazione delle nuove regole."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "China to speed up AI data rules and build national data market",
+     "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "avvzmu3",
+   "cat": "mkt",
+   "titolo": "Attacco a una base USA in Kuwait rivendicato da milizie filo-iraniane",
+   "sommario": "Una base militare statunitense in Kuwait sarebbe stata colpita, secondo quanto rivendicato da gruppi armati legati all'Iran dall'Iraq.",
+   "corpo": [
+    "La tensione geopolitica in Medio Oriente registra un nuovo episodio con l'attacco a una base militare degli Stati Uniti in Kuwait. L'azione è stata rivendicata da milizie attive in Iraq e sostenute dall'Iran, tra cui Kataib Hezbollah.",
+    "L'episodio si inserisce in un quadro di sicurezza regionale fortemente instabile, mentre le autorità militari non hanno ancora diffuso bollettini ufficiali dettagliati sui danni o su eventuali conseguenze per il personale."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
+     "url": "https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "arkxnmp",
+   "cat": "fin",
+   "titolo": "Manovra 2027 in Senato: la corsa contro il tempo e le misure chiave",
+   "sommario": "La legge di bilancio affronta l'ultimo miglio in Senato tra scadenze strette e interventi su fisco, pensioni e lavoro.",
+   "corpo": [
+    "È in corso al Senato l'ultimo miglio per l'approvazione della Manovra economica, caratterizzata da una corsa contro il tempo tra le festività natalizie. Il provvedimento delinea numerose novità che toccano direttamente il fisco, le pensioni, il lavoro e le partite IVA.",
+    "Tra le misure al centro del dibattito parlamentare figurano il taglio dell'Irpef, il rinnovo del bonus mamme, incentivi potenziati e nuove forme di detassazione mirate a sostenere l'occupazione e i salari nel prossimo anno."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Tempo",
+     "titolo": "Manovra, ultimo miglio in Senato. Pensioni, fisco, partite Iva e lavoro: tutte le misure",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGpqSTh4N01BX2xFT3d5S2d5anJtOUxrNFVtUmRYOHpTQXVpNUJHSmNnTHBHNmlETzJ6RTBURVhnWnZGU2xlU2tVWHFnNHk2Vl9zSXJnVzc2RVdJaUZxR2pWeVZ0OFhOeVdBb0RJTFV0WkMzczhFWFJGUks0Y1o0ektIR1pvSWdaUDJpQmJBdkJJQ1pKRGNwbThlS2FrT3JxTl9zeUZmcnJJRmxRQlJpSzhMN3l5bEUwN2pCNFJn?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Manovra 2027: incentivi potenziati, bonus mamme rinnovato e nuove detassazioni per rilanciare occupazione e salari",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTZIVEF4ZlpSOUxTWGFPYk9ib0NySGF5VHhzazhjdDJMTmlUT0FlaFUzS1VrWHJJT0taeGk5b2tYaGcwOWRHSEVSaklxTDhDMHgwM3Vlc0NuajliNTdCdVdkbjdJc1lmdnM3TEZCWEt3d0xEdXIzNEtNdUdhTHZxUVJIeXFueUUwcE9MUjBDd2FsbjZIUW5LQ3JZUkFiVkE?oc=5"
+    },
+    {
+     "testata": "Scuolainforma",
+     "titolo": "Manovra 2027 al Senato tra Natale e Capodanno: le novità attese",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTBsT2Y0S0wtMlFuM0NraGY2Tk9US3R4LTIwTUdtZEVOYjBZMGhoY1BWM2VkdUdhU0Y4d29vclZuR19vaU56MUl0TmxnNHZQbk5aVVVUODB1aE85UV9qbURQTWRTZE1GMUo4ZGkzSVhzdW1USHFhcUduZC1NQWR0aVRhdXhiMzhqRTZSS1RJYkJycGlxQ19lRF93?oc=5"
+    },
+    {
+     "testata": "Italia Informa",
+     "titolo": "Manovra da 26 miliardi, al Senato è corsa contro il tempo",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbDVuaHJxZTRxOHllU3lubVV6Y0dGcjhNOGl0SkFwVkctX0FyT0RsMk8xSE5JakZnZ1ZpYVIyWkVOTWw2VDZKbUc0SWlYeW5pV3YyQy1kVGhuQjBFajZ6U3NlZkZPbTZqTVRqVVh2RkNyVEZQeVhZ?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "aux8n1k",
+   "cat": "fin",
+   "titolo": "Pensioni e rivalutazioni: cosa prevede la Manovra 2027",
+   "sommario": "La legge di bilancio introduce aumenti pensionistici a partire dal 4 gennaio, ma interviene anche tagliando la rivalutazione.",
+   "corpo": [
+    "Le novità sulle pensioni contenute nella Manovra prevedono una serie di incrementi che partiranno ufficialmente dal 4 gennaio dell'anno nuovo.",
+    "Tuttavia, il provvedimento economico interviene contestualmente tagliando la rivalutazione delle pensioni per un valore complessivo di 15 miliardi, una misura che sta sollevando discussioni e analisi nel panorama economico."
+   ],
+   "fonti": [
+    {
+     "testata": "La Nuova Sardegna",
+     "titolo": "Pensioni, gli aumenti dal 4 gennaio – Che cosa prevede la Manovra",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXphdndRWEVHYkNoTlhFMmJvT3RzdUkwVTZBc3VBWVEwRkxtWWdxUHpZVS1oOTdlUlF6T01IRFZRSWNuYkZrMGxVMS1RdlIxM2p6cGtwTEhnd1ZuQVpnWm80eVB3ZzZ6S0hjZE1UZUFKQllvdXhiaXc2eTJEdFVFVnFPZ3pRNnRaVHNkUzNjbGVuS1ZKcTkzWXNsWTVHRTRmbS1CcFFZcmplVTNmMlUxR2ZsQ0VnaHFSNlFFWnRnOTVuQnUzamkzaw?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Pensioni, aumenti dal 4 gennaio. Ma la manovra taglia la rivalutazione per 15 miliardi",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNckJoZWlvZ25MS0Z0VWc5V2hERDRLdENDNV9LcERVc25BU2pCMDZSM3NNVUdhdGdwUG9tamI2YzhJT3JUUno2cXFoZTgzbnRoLTFsUWFaV251Yjl1RTZxTUktNGoxd0sxM01taHhsV0JoVEZyeDNnWmFTY3ZQV1pXYWVEMzd4OV9jOXhUWWJ0a2pRNm1ELUZwM3dUVDdnRTZhMDc3WXZ1eUJVcTU3Unk2dlRNRFBSVXRMeGFHZXJyRFZ5OW9RTVl0NWtkX1BDSkxFUXVhM2drZjluZ3h3d3NwenRwejRJM0hIMThtYXd2YUo2b1hpRk9mT0w5ZE1XUGVXTTBQcmxCODBvbnlzWmx3d19rdHdSa2h1RTRPaw?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "acjgw1d",
+   "cat": "fin",
+   "titolo": "Condono edilizio, 4,2 milioni di pratiche bloccate e nodo uffici",
+   "sommario": "La manovra punta a sbloccare milioni di pratiche ferme, sollevando interrogativi sul carico di lavoro dei dipendenti comunali.",
+   "corpo": [
+    "Un volume di 4,2 milioni di pratiche di condono edilizio attualmente ferme attende di essere smaltito, e la nuova Manovra si pone l'obiettivo di sbloccare questa imponente mole di procedimenti amministrativi.",
+    "L'intervento normativo apre però il dibattito sulla gestione operativa a livello locale, in particolare per quanto riguarda il calcolo del carico di lavoro e la quantità di pratiche che ogni singolo dipendente comunale dovrà effettivamente gestire."
+   ],
+   "fonti": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Condono, quante pratiche ogni dipendente comunale dovrà smaltire",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0EzTEdfRTN3R194QUZLeTVQNGxjd1M3YnhsWHRTUEltakoyMFNRdmVRVnpLb3RwOVFNbXNBSmtuNFRQbzhhSTZWN0k5ZGZJazM5WTFDU3VCem9JYnFxdlR6XzFtdWRtRnA2ODdKemt1VmJrMmxjVTMyVXdEVzdSbHQ1UlhHODBDTnNaXzdn?oc=5"
+    },
+    {
+     "testata": "Donne Geometra",
+     "titolo": "CONDONO EDILIZIO, 4,2 MILIONI DI PRATICHE FERME: LA MANOVRA PUNTA A SBLOCCARLE",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFB4WDRwNlAtalFJLTRQQUxnT0VCNmV2cHQ5b1ZkcHFYWnRwYmtWdG1kc1JvWTE2aUkzS0Qza0RuRlphWHB5bVZmWDU4UG5BWWItYmtPS2IxOVE1bXluNENzRUt6VzZES1VpRXBxeW44ZExYYzJLci0tVXRlXzFsMzl2M0o0TDFtZ29IdXFFc3VVOTJBMzNqOEZvSG03ZFRjTVZGZk5YdmtFY3hBZmd6ZWtpWkE?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ac1idtu",
+   "cat": "fin",
+   "titolo": "Manovra e settore automotive: l'opposizione delle associazioni",
+   "sommario": "Le principali sigle del comparto auto esprimono forte contrarietà verso le disposizioni della legge di bilancio.",
+   "corpo": [
+    "Le associazioni di categoria del settore dei trasporti e dell'automobile, nello specifico ANFIA, ANIASA, UNRAE e Motus-E, hanno manifestato una posizione di netta contrarietà nei confronti della Manovra per quanto riguarda le misure previste per il comparto automotive.",
+    "Al momento le fonti si limitano a riferire dell'opposizione congiunta delle suddette organizzazioni, senza fornire ulteriori dettagli analitici sulle specifiche norme contestate all'interno del testo legislativo."
+   ],
+   "fonti": [
+    {
+     "testata": "Sbircia la Notizia Magazine",
+     "titolo": "ANFIA, ANIASA, UNRAE e Motus-E contro la Manovra 2027 sull’auto",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmhzdEtqZGw0R0RJOHM1QThtY0NSSTJDV1hBS2dlQVdudHhublU1aVo2Q2JXWUQwbWlCbmMwTFFTenprdjZHa1VnUTJPSmUyQ3BlYUxlUmpoLVd6eWpmQk5oUE5uaEE0NHBWU3BTdk1GZkZmUjE0by1EbzJlcjFRVzhrbVFqR2xsVTNMMkRTS0JHZFFGNFNvZzhhQU1NUTFzUThXYmNrd0dGa1VPOVUyRQ?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "a9f3xge",
+   "cat": "fin",
+   "titolo": "Sanità nella Manovra: fondi regionali, infermieri e fondi in bilancio",
+   "sommario": "Mentre la Regione approva il bilancio con nuovi fondi per la sanità, al Senato restano fuori il piano assunzioni e le stabilizzazioni.",
+   "corpo": [
+    "Sul fronte territoriale, la Regione ha dato il via libera al Bilancio prevedendo tra le varie voci l'inserimento di nuovi fondi destinati specificamente al comparto della sanità e dei trasporti, oltre a interventi sul fronte Irpef.",
+    "A livello nazionale, invece, la discussione della Manovra al Senato evidenzia luci e ombre per il settore sanitario: se da un lato compaiono voci dedicate agli infermieri, al pronto soccorso, ai precari e ai buoni pasto, dall'altro si registra l'assenza di un vero e proprio piano di assunzioni e l'esclusione dei ricercatori di IRCCS e IZS dalle stabilizzazioni."
+   ],
+   "fonti": [
+    {
+     "testata": "RomaToday",
+     "titolo": "Dal taglio dell'Irpef ai nuovi fondi per sanità e trasporti: dalla Regione via libera al Bilancio 2027",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmhCak9hOW55SVhra241ay1hMlA3VFVBWXkxeW9KcEJrVWVzWXFCM2tMdjNfZnBTTm1nSWxDcjJZaXFXYi1DX2dtR2w1bHYwdnFjZnZScTVfX2JkQUhoWWYtSk5jckZYQXFCMGFLZHZIcjNIZ3E3S0NhTDBmZXB5RGUxWFNOZzA?oc=5"
+    },
+    {
+     "testata": "ViviCastellanaGrotte",
+     "titolo": "Manovra finanziaria - Fuori dalle stabilizzazioni i ricercatori di IRCCS e IZS",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYUw1NFBLcTlBNU5abXJlNGs0OEJKQ3BPQUZWOXI2Nk10cGZZWm53bmRPbkx0dVlIeElFSnpCVUhiNmhtUnVZZlBXc2Vod25UU0V0ZE1ZajJHS3BLODhISHE2d3Yta0ZzblAtZ21xbWUtMHk5VU9iM3hwbXQ4TFJ6WDlMa2NpTWJkRU1PMDVZb1ZPS3M1Y2JfUWlCRU5CZG42RTFlalhNZWVvekZ0dm5hWm9ZWHNUcklaWk5rWkU5M1pwZnFaVHZHRi1ZQXpLeXlaajN1eVQzRWo5eFplWDVjWGU3amVfbkRNaEtnSEpEU0FXdw?oc=5"
+    },
+    {
+     "testata": "Nurse Times",
+     "titolo": "Manovra al Senato, le voci scritte per gli infermieri. Pronto soccorso, precari e buoni pasto ci sono, il piano di assunzioni no",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkhhMVJTb0Y1TDJDRUJGckJTazJhMWtFWlVDaG80cWNfcHdmMjUyOHV1NmxicE1jbVkwZDF1RVJubklVelJYaERPcDRjTFo5V3lCbmh4ZElna3BjNWFsZ3RuejJlTVV0YkhlUzNFczNKX0x3UWY3UjBEZ3FXS29FdWJoQjd2YnJ0bVc3T2xOVnBxT0ZITWtzUWFmb3EzcmFXZE9MVDBWMzhMNGhkTFNTRzgwb2NybUo4eUcwZHhvZFZyMVFXQTg4a0ZVbmZDZXRzdm9rNkNSZDJfazhveVZSYw?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "avwma61",
+   "cat": "gov",
+   "titolo": "Tregua commerciale USA-Cina e impatto sulle borse e sui semiconduttori",
+   "sommario": "Washington e Pechino estendono la tregua sui dazi fino a luglio 2027, spingendo i listini europei e americani verso i massimi, sebbene permangano tensioni geopolitiche e commerciali legate ai chip e all'intelligenza artificiale.",
+   "corpo": [
+    "I listini azionari europei e statunitensi hanno registrato una forte spinta al rialzo, toccando i massimi grazie alla tregua sui dazi commerciali tra Stati Uniti e Cina. Gli indici a Wall Street sono in crescita mentre l'amministrazione statunitense cerca attivamente di disinnescare un'ulteriore escalation tariffaria con Pechino.",
+    "Le fonti indicano che Washington e Cina hanno deciso di prorogare la tregua commerciale fino a luglio del 2027. Questa distensione resiste nonostante le forti tensioni in corso sul fronte dei semiconduttori e dei chip.",
+    "Tuttavia, emergono paradossi interni alla strategia della presidenza Trump: la corsa sfrenata all'intelligenza artificiale rischia concretamente di indebolire e minare la stessa politica tariffaria statunitense. Sulla vicenda amministrativa e politica pesano inoltre le recenti audizioni del Congresso nell'ambito del cosiddetto scandalo Nvidia, che hanno coinvolto figure chiave come Jensen Huang e Howard Lutnick."
+   ],
+   "fonti": [
+    {
+     "testata": "Italia Informa",
+     "titolo": "Borse europee, la tregua sui dazi spinge i listini ai massimi",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pTTZ2clhZOUhhTXFCSFptNE1oZllSZDROR2ZZQlNmR2NkQkJnSlNoX01qUXBTZ0JNZTZ6QkE2NjFDRTNpTUFkbFIyS1dmTHV2OTBqYVo0Y3dvVVRhT3dHOUUzYlp2eG5lNkFTdEN4eGhaQmVieVpMQmN3MTJhQzA?oc=5"
+    },
+    {
+     "testata": "Giornale Radio",
+     "titolo": "Lo scandalo Nvidia travolge l'amministrazione Trump. Dopo Jensen Huang, il Congresso sente Howard Lutnick",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPblFfd2JRMV8tUVkyeEhGeGVxQkFsam53VkxyNG1KRTFUWTVUbXpiNUdUTkFRQUpRTjI1cVY1U3BMQVhJR1Y5OUN4amVtZTl4R0x5YWNIVkpJMWRURWV4ZjJJWXEteUdxdDN4RzZnd2NNQkdsSHJVNnM2UGpYcXpFaWFSNG9pV0V5Mno5QWppTzNTSGIzTDhGU0dEUWE3TExaMGRaQ0JtQmRsY1M3TVVQVTB4a1BmV09pbjEwa3dscXpJT3k2VHFxeWxNN1d2Y01hQ0NNWnZR?oc=5"
+    },
+    {
+     "testata": "Vietnam.vn",
+     "titolo": "Il più grande paradosso della presidenza Trump è che la corsa all'intelligenza artificiale sta minando la politica tariffaria statunitense.",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTBtbG40eDRpRmw5VV9FVjdnWXdOSXBqMk9fYmdwRTMtYWRDUERfVEdzakh3NjNxMmtTQVpCTkwxMlFaU1hwMUVWNEM5T0VvbEo2VHd0OWxTOERGYk44ZEdqb0t1LUx0bjZSdEYxdWRhRjBIYXd4SHg4ZmU0TWdYYmVmNUFSSFBZdEVJOGRIXzFOcmFkcXVyY0RnZncwZFV2eTlERXJIX0hpeHJlZ3FxV3A3RkVRaElkTHRsWFZra2Exd0lIMXh2UDN4LWM?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Gli indici azionari statunitensi salgono mentre l'amministrazione Trump cerca di evitare un'ulteriore escalation dei dazi con la Cina",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNlVoeFg5QWpQU3lCQlpnbUxfX2c0WVVJTGtOcGhCUGNBZkg3WUdvUW1mMGlNQVhGTmJpWWxqTjFvN2dsZGNxZTZyTWlEVm9kSlBPU1QwX05jazdtWHBNTEpsUF9DSnhPUFZTaHFoY0RkQ1l2d0dSaHlRNXByd3VMNVN3R3FVTDhqRlZqVTkzODVxNzBuRW02R25aRy1QYUxoYjF4NnVueGZBaE84eERvQTFQOEY1NXR3WWNNSlk4MzUwS0NSXzNJWkpfY0w3VjNxTkY1c3U3M2VfNTZzRF80dTRRT0FNdEpuMVZj?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027 nonostante le tensioni sui chip",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUV1LU5pWTlmX2d5eko0WVdNeXVOeXJpNkZMdmJ4dEFFWDE4dWphdFczN09VQTdxVlZ1enBOa0p4QnRQbnJnVnRvU1BhREh4blppcXhXNUdpcHZIQUNfbHNBVVJSQ2VkdmYyQnVaQzBLY1lSTDA4aGQ5Y2lrM2NBdmFxcHJwLTBPU1B5UFRiVlhWNldxaUFZeGNQM0t1QjlLVlA5STBBTThlMzQ4TUd4Nk40VHVNM2oweHNCMHlmNG1NRms?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ag48vir",
+   "cat": "gov",
+   "titolo": "Accordo di libero scambio UE-India e contenziosi doganali sui liquori",
+   "sommario": "La Commissione europea ha siglato a Bruxelles un importante accordo di libero scambio con il premier indiano Modi, mentre si registrano novità e dispute sui dazi doganali relativi al settore degli alcolici.",
+   "corpo": [
+    "La Commissione Europea ha ufficializzato la firma di un nuovo accordo di libero scambio con l'India, suggellato durante il vertice UE-India tenutosi a Bruxelles alla presenza del primo ministro Modi.",
+    "Nel frattempo, sul fronte doganale e commerciale specifico per il comparto beverage, l'India ha sbloccato le spedizioni di Scotch whisky sfuso che erano rimaste precedentemente trattenute, sebbene la disputa generale sui dazi rimanga ancora aperta.",
+    "Parallelamente, l'India si è impegnata a ridurre i dazi sui prodotti di whisky di segale canadese, inserendosi nel quadro di una proposta di intesa commerciale più ampia."
+   ],
+   "fonti": [
+    {
+     "testata": "agenzia giornalistica opinione",
+     "titolo": "COMMISSIONE EUROPEA * «VERTICE UE-INDIA A BRUXELLES, FIRMATO L'ACCORDO DI LIBERO SCAMBIO CON MODI",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNGdJV1NuaTJ0dTE2eDdKV0RCWjdZNjg5XzdYR1VYaV9aMW1nWk90Sl81eWNLcjh4Z2t5aDRSeXlOaHBMOEcwSEp6MDhJRzFjUVVrcllNZzBVcHRnc3BJeUwyejJLWjBqMlhTeVpoVENGMlY2RE1sSXpLLW9kZG9uZ1ZfQ3NKbWJ1Q1U5MFZiejFfSnJXSkwxSEg4Q2FQLWp0ZDNzaThSbkpnbHVJcDZXTmg1SW52Y2JBdDB0RDA1N2VQOWlGRkFwSDJkRHYtVWpIWGNkWEFRRUZoQS1rOWg0aDFn?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "India libera le spedizioni di Scotch sfuso trattenute, ma la disputa sui dazi resta aperta",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQm9ZaHU3b245bjEzMlFmUDROMzduaDEweG1fRlktdExlaEpFc3pvdmdQaGpGODYta05wQkRvSW5RWC1MVGtzT202eWZXTDB0NVlUeHUyYVBudXhicVp5amVrV0hlMm1ndXBZOWxPajA4RERsVkQtMmdzTlQtczBQUjZBV1d0dXJVZmhmNFVVQlVwaC01c1hfM1lOSXFhT2dOVzN2XzhnVXpCd1kydnJxME5JOU5jM3Q2SkVZOGk1RjNGdmvSAcgBQVVfeXFMTzdwbWlseGxNS05UR1ZZWlVWczJteXNJdWp3MWVGVk8xdmN4bU1IZ2FjLWNCNldlWXI2Y25PWkRQUi1HQ0g0VVZ2a0lZLTZsOGVEZnh3YmlwSDhNRVNYaXBrdmdrWk82SWozYUdHby1OUklpcHl2QjFhcGRLSE8tN3NGMDh6Mzk5a185QkI4TUpTYnlHSGw4N1hxbHhpTmhpb3dQaTRKNi02eTRCcW9MN1JxUHlOM3o0WTMyY2lOVEJPaDI4a3VzbUQ?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "L’India accetta di ridurre i dazi sul whisky canadese di segale nell’ambito di un accordo commerciale proposto",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVRFRHotWE5XSGhIanp2bDYxSHR1WmRqbnhOOFZfNGJpd1U5Nk5wemVPWTJjWHQ0WEZFV3l2QVFvSmttUkJzT042UFlWanc2ZjZERVFMa2dJRzlUaG9ueFZiYTFhLW1ObU9tS3JzY204ZXRjM0F0V3BxY1I4eVdJT3BuOEhaOGQzNW5GMDdTc24xaFVDcUtWVnUwLWNkWWtjQzRrRElHLUdTd1NCMzB6bVFYXzVHcko0RTNGUXg5RFRYdEtK0gHKAUFVX3lxTE1uZnpjRmlOQUROU3paNlNtaTl5UU0yRTluRk1BMnlfWmo1LXE0X2ZPR3J1TWs4RWZYNG9fMHNoU21RYmVqbjkzRjllaHZWZ1YyZEw5TWMzX2h6Z2N5VEtkaXdPLWhnMzlNRWQzelpxbzB2a2J1UDU1ZjZuZUFZay1aQUlITVpBWGY4T1ZId2xQQTFwc2VZMlJYSndiT2VtLW5RanNQRGMzblRuR2NWYXRjbzhuZWhJYkM3NHREeGtrblA1QTBNMWVmamc?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "axk0z5v",
+   "cat": "gov",
+   "titolo": "Politica interna italiana: Meloni cerca l'unità nella maggioranza e visita Sarajevo",
+   "sommario": "Il governo italiano lavora a un'intesa interna su pensioni e sanità, mentre la presidente del Consiglio Giorgia Meloni si reca in Bosnia per una visita ai militari di EUFOR Althea.",
+   "corpo": [
+    "Nel panorama politico italiano, la maggioranza di governo è attualmente impegnata nella ricerca di un'intesa condivisa su due temi centrali per l'agenda economica e sociale: il sistema delle pensioni e la sanità. In questo contesto, la premier Giorgia Meloni ha richiamato le forze politiche all'unità.",
+    "Nelle stesse ore, la presidente del Consiglio si è recata in Bosnia-Erzegovina per fare visita ai militari italiani impegnati nella missione internazionale EUFOR Althea a Sarajevo.",
+    "Durante la visita istituzionale per le festività natalizie, la leader del governo ha ribadito che la pace si difende anche attraverso la forza e la presenza operativa sul campo."
+   ],
+   "fonti": [
+    {
+     "testata": "Però Torino",
+     "titolo": "Pensioni e sanità, la maggioranza cerca l’intesa: Meloni richiama all’unità",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmlsRnVucnNmOHRmdkhYRFVQU1F5bkxBamF6WDMyUUZoLVpsNGttQmhYUUF4T2EzNEtjaWZ0bjJpNGVQamZ3UmljZFBBWXdhX0JwRFpVVDgwaXYxdHYtdjFaX1I5SFZpRDlMYko0bU9tRXB1REg4Mm9kQkV1R1dkUENHNGk1MjJvSmtjdUFERkxLbGNVMHNSNTd5YTZnNWlPZHR3Yw?oc=5"
+    },
+    {
+     "testata": "Sbircia la Notizia Magazine",
+     "titolo": "Meloni a Sarajevo dai militari italiani di EUFOR Althea",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2doaUtzeW1mTE5zS0JWYkNBcVhMSF8zbFV2LThuZGVyNE11eUEtc1VOZkY1UnJaOS1TSUlJRUM2T1FEUjk2d2FrZ21qRW1xaWVVT0VfZGZoUmJfRHJoRHJ5Z3BvcWJjRnFZWHo3b2hwS2pTb2EwOHpEcDhpZTJ5UUFBQ1RIZmVobHNYVWRZN2g4eU1tb3pTM2JxYUQ1UQ?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Meloni in Bosnia per Natale: \"La pace si difende anche con la forza\"",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXRlbFVzQm9tSHZpMUFvTFY1WktJUE1iZE11aWNpXzVmVUZReGNLN3BTdkVYLXFHYTVsbHNqZ1pNWlY4SzdZemhSdXd2MFd2UWpoUXhMaS1wNkRVTlpvcDU4VVF4Y0ktQ1hOSWM5aU5XREpCcXpFdmZNTm1EbzRuXzhyVFNCb2FwNDNRRGoyN3MzN0U1SFlOX0ROTmdwdUIwRHNHNVgxRF9OY1Z2c2xoZWJxU3dEMVBibFJvWjdET21pdjQ?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ajc3vj3",
+   "cat": "gov",
+   "titolo": "Geopolitica asiatica e vertice Mekong-Lancang: Hanoi dialoga con Pechino",
+   "sommario": "Il Vietnam partecipa attivamente al vertice Mekong-Lancang con varie iniziative, mentre il primo ministro Le Minh Hung si appresta a un cruciale faccia a faccia con il premier cinese.",
+   "corpo": [
+    "Il Vietnam gioca un ruolo di primo piano nella diplomazia regionale asiatica, presentando numerose e specifiche iniziative nel quadro del vertice Mekong-Lancang.",
+    "Inoltre, le fonti diplomatiche confermano che il Primo Ministro vietnamita Le Minh Hung terrà il suo primo incontro diretto ufficiale con il Primo Ministro della Repubblica Popolare Cinese.",
+    "Al momento le fonti non specificano ulteriori dettagli sui contenuti economici o strategici del bilaterale, limitandosi a confermare l'avvio di questo primo confronto istituzionale di alto livello."
+   ],
+   "fonti": [
+    {
+     "testata": "Vietnam.vn",
+     "titolo": "Il Primo Ministro Le Minh Hung terrà il suo primo incontro diretto con il Primo Ministro cinese.",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXNZZmJudHl1VmRmZ0NmZGE4cUxOYnVKZENyaURHNTZKRkpZMWdoZVp5MDYtT2xWSklQNE1kSlBGOWRuVDAwX0stUmZTbGlfXzlPRE5fcnFLcXNxQ012Smo0elo0d21FTlJGMlV2NWQ1V1Bkbmk5alcyQnZiUVhjb3luTG5TS0VJakZRa2hFaERTemxJcGxMekhJT0NXNjZHUVNlTg?oc=5"
+    },
+    {
+     "testata": "Vietnam.vn",
+     "titolo": "Il Vietnam porta numerose iniziative al vertice Mekong-Lancang.",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkRLVHc3V2diMzB1VVhNNF9vZjEwcnBtYU50eUFKc3FZVURtSlQ1YWl0XzE1ZXd4Nkd5NDNXSWVSamxhQmFjX1BZU2FDTWRFYTBGZHRoV0liU2xuS2pYaThWQVRtUk5qQkExcWR0Q2tpRnBhUFB4aHd3S1Q2aHdkNVBUbkYydERhUGExLUc4QUNhdUtKYXJVUFg1OA?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "a5uovez",
+   "cat": "gov",
+   "titolo": "Decisioni commerciali USA e contromosse normative del Regno Unito",
+   "sommario": "Il Tribunale del commercio internazionale degli Stati Uniti ordina rimborsi sui dazi, mentre Londra prende le distanze dalle nuove normative europee in materia di vino e spiriti.",
+   "corpo": [
+    "Negli Stati Uniti, il Tribunale del commercio internazionale ha emesso un ordine formale che impone il rimborso dei dazi doganali ad alcuni specifici importatori.",
+    "Sempre sul fronte normativo e commerciale statunitense, la nuova legge agricola approvata assegna agli Stati Uniti il mandato ufficiale di difendere attivamente i nomi commerciali di prodotti alimentari e vini nell'ambito dei futuri negoziati internazionali.",
+    "Dall'altra parte dell'Atlantico, il Regno Unito ha manifestato la propria intenzione di non recepire né adottare le nuove disposizioni normative stabilite dall'Unione Europea in merito alla produzione e commercializzazione di vino e superalcolici."
+   ],
+   "fonti": [
+    {
+     "testata": "Vinetur",
+     "titolo": "Il Regno Unito non intende adottare le nuove norme Ue su vino e spirits",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1dmWERxVWtfYTl5VTRoREhaUTAzd0RTaGg0Tzl4T0NNak9EdGptb2NHSnlOQTVfaHdlMG1tWXdWSGVJLWlHdVlIUDJqMm01MnJIU0xzc3U4RXkzM3NINDRiWElUUFQ2S1ZvRWxFZjlBaGVrWVl3QjlXeTA4UFBtMEFNVkRqbWYxNDVLa0pDa2NKUWtxYk9pd3VXS0xpRlVlREFJMFA5dWJvaEtZcEVZ0gG0AUFVX3lxTE5pOWt3a3F4T056NnZjZVJWUjdrTHFscS1TZFhvNXhsN2Nha1lMWkFZRnJkMWxvdFB3SjY5ZGpVbFFTeUlyeXgwZzBIRHFXbTN2Q0tHa2FfaDJDT2gwcHJ2dnhYTk5CMmp6cEE5YWtvZEM3QThnd2NHN1VDS2tqZUtYcHhmQWYxYmFZRHBEZ1ZRcXFBM2ZUakFya1lBdDJOekdsSURwdk9qR3NvMjU5TFFIZXQxaw?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "Il Tribunale del commercio internazionale degli Stati Uniti ordina il rimborso dei dazi ad alcuni importatori",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVoxWEY1OXgwdUhhY3l6UHhPNUhRMHJhUEVfSWtQSUtpU05uNU9DclIxUTFJZUoxdDFlR2Y5UndMVHp0NnRqY1F5WUM3aXlsQzdUOWNyM0VyY1N5QkloNUdHbTZ2ZjdRTklmZTlzQVBFMGNoNWFNbmJnaUt3ZUJ5R204QTZuTS1xcklCdld4R2NOWmlfblhCbEdNUW8tUW1Wa3VIQtIBqgFBVV95cUxNTmdaMnhYX25JLTIwWDM3cFhaN1U1T2M0NGhGQWFkTXZJeEVRVzVyY21rU3BWYWxsMC1lXzlaRllJcEhLdjl2TjgzZGc2bjFEQmEtT2lyUkFrX3VSYnBaYjhoZVBlb1ZsTWVyYnA2eUh0bFBQUjF2ZDNQTnBWaThyNE9qLWNRWDB1RTV6cjlMZVJld0VSMS1yMzc3TG4yRXBwbXF5anJEZHprZw?oc=5"
+    },
+    {
+     "testata": "Vinetur",
+     "titolo": "La nuova legge agricola incarica gli Stati Uniti di difendere i nomi di alimenti e vini nei negoziati commerciali",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXF3MDFOQjE0dkRkQlltVE5qek5kMjlZbjNRQklMY3BKZnhjYjlrUjJSTDBTRU40eXh1YlRYV0FvUmIzQjlXUE5nWmthRHFTS0hNR2tya0Y5NDVZY1lGN0gtVWY5TjRUOVZwZlZqeXFZMGtmdTk3SW9ONnlWdGRtS19rZ1F2Z1NPTVpZbGxZTHFtTmJ0bWFsWDhjeTdjazIxY3hZNDhXM2Q4c2gydHNoSUNxWG1aV0FIWE9j0gHAAUFVX3lxTE9TZUtxTjBHWVFVZ0NteDJyM1pXR3Jxa2dWcmwyQTJETEhsQXJheGFhTmF3YXBRanZrdkNxV0hkaE5GRnJnQUdpd016MmJxNnIxY3dzVkV0V0xtQTlQX3RwcUhQV29ld3F0SlVOUGdKcGZwOGxmRE8zTG1NUTZFcmstQ3pTWFJaZmtMb2lVVWhmZUZKQ2V4THVVcDk2LXhVTVRzRzVaRG9BTV9Ka0JKQXFleDRzeF9DMHNNQmo1RVg5cQ?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "ar9ij5a",
+   "cat": "corp",
+   "titolo": "Gucci sotto i riflettori: esposto Antitrust e costi di produzione",
+   "sommario": "Il Codacons presenta un esposto all'Antitrust in seguito a un video dell'amministratore delegato di Gucci riguardante i costi e i prezzi della borsa Marmont.",
+   "corpo": [
+    "La maison di moda Gucci è al centro dell'attenzione mediatica e regolatoria dopo la diffusione di un video in cui l'amministratore delegato interviene sui costi di produzione della celebre borsa Marmont, venduta a circa duemila euro ma realizzata con una spesa stimata in materia di pelle pari a quaranta euro.",
+    "Le dichiarazioni e il filmato hanno spinto il Codacons a presentare un esposto formale all'Autorità Garante della Concorrenza e del Mercato affinché vengano avviate le necessarie verifiche sulla vicenda."
+   ],
+   "fonti": [
+    {
+     "testata": "RaiNews",
+     "titolo": "Gucci, il caso della borsa Marmont che costa 2000 euro fatta con 40 di pelle, finisce all’Antitrust",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSF9hVzZ6cGoxWHJKMEpFYndOVkZ2WENsb3RrdlNxZWFGMjJzODJiX2lSYkRxOVR2WDJuNkhfMXpGVlU3cThtV2FZbE90U01vY1JaWGF6eG16WmNwMFJ5TC0wY2F1eXByWktNa080V2ZkbENfWkM3UW9BWGVhTkVHdEVDZnoxVjYzV1lpSFFFUnJ4M1B0VV9ZTUt6Y1p3U0FueDc2Z2h1OVktNVNKZVlITElSdlRMWVVQNmNkWWFJc1MtNVR1cXNPUjdTVGdQTlFhMjE5Q01fNl84dFpTS1Rqc2lWa1VvOTNyNUVoUml5VlpfaHNadF82S3praHVyZmYxQ2ZmOHFiSTNiUdIBjwJBVV95cUxQNUlpbjh5Q0ZiMnQ3UHFiT1lFWU1hWm9jaTNmVVdfd1hmemZocklQZzF5MjZPdnlxaUJ2RC1JaTVTUl9fandhVk12NlhwbU9NYktMRlczQkdvMm1ZdjVuRFJhMWNNbDBGakJfT0gwVE00NEJTa0JGMlhvMXFld0h2dXdKc3ZDNTZadnpZUnNYMnF5X1VDQWNPbzdZV09tSHBwdHRaN1V2RGp3eC1tdDBSTzd5dHBEUGhtM2xDNk5EbGZtNk15RFhPalpDeW0wRlNZRUdFZFlxX082U2lObFM2eVMyUzJIQVFZUUh3STY3X3RCWVRXQkdNa0VFMEx1OU9qcXV0MEdBYTJDWjJ5cEdF?oc=5"
+    },
+    {
+     "testata": "LaMiaFinanza",
+     "titolo": "Video di Bellettini su Gucci, Codacons chiede verifiche all’Antitrust – LMF",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUdsS0FQN1p0N2pYenVTa0hzVkp5WGgwcjA0UXF1NXhwbENaZFhXTERWRzdHNXJBZ25QT1V5cEZpZWphdDVZd0VPY1hlZGQ5T0otdEs3d3Y5RTE5N19rZlRFaV9JZXMxSFdkQ3NJMjFnLU1jR3Zfc2dOQl9jY2RiYjFCS1V6YnQ3alV2cDhMMkY5dUt1a3F1RGpwWlpvMlltQnRnM3VOaw?oc=5"
+    },
+    {
+     "testata": "Associated Medias",
+     "titolo": "Esposto del Codacons all’Antitrust dopo il video in cui l'ad di Gucci diceva \"Abbiamo fregato il consumatore\"",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW1ydFlnTm03VTdFSHFYTF9Vdkt6NjM0emN0cm5ZRUNUUXhYdGtBcGFzVzFZV2pZaWMyZkl6V0hJRTFvM1VWTHBpZUx4THpiU1A0RFBoc19CTW5YbDFxdXJFQ1JnYjdKZ2hsLTVPdksxUnZvQ21CVW5sQVFjbzNNajc1TDVHV1RVbzZ1bThTbjE3S1VvaEZySVM4UjM1QVpJSjhsNi0yNWdRV2NVVC1jeDlBbHJlWVE3TDRBZUlVeUx2Tk1oN3VFNEF6YTlJTHlDeUlSYw?oc=5"
+    },
+    {
+     "testata": "Eventi e News",
+     "titolo": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWE3eWRXODYzdldZX1RZLWtQeE5wUHMwQzlEX0x0eGVOQlRIejJkQWpIdlZ5U1RFeHJrM3dSTHNDN2ExTEhwYXdacUtoVFRXall2QTJQSm4zd0FsZk1hSmxJcTU3UDF2YnVPaUJKVDQ4QmZPa0VLdUxFOGFXa3lXQ0gxTjZ0UXM?oc=5"
+    },
+    {
+     "testata": "Notizie.it",
+     "titolo": "Gucci, il video della ceo sulla borsa Marmont e l'esposto del Codacons all'Antitrust",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTNXYXlEVkRmWFdJRnpObTZXN0ttR2RiM2xsVS1FVXYwcVNKWnQyTVhZbjA0VU1PYXExa2MwVFRXVUlLRHJ5Qk9JVVowN0NILUpTU3VlSGdEeGV5anF5NWNxdW5UUFQ1d3hzLUFuUnB3dWpLcXZSSldXRFJhb0ZEb2lyNHBJb0NrMlJic0thN2c2R0Y5VW5UeXUyck9VcFNQMFUtdWlOcUw?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "axv9xz5",
+   "cat": "corp",
+   "titolo": "Maxi causa giudiziaria da 1,2 miliardi contro il colosso McCain",
+   "sommario": "Un erede della famiglia fondatrice dell'azienda di patatine McCain ha avviato un'azione legale miliardaria contro la società.",
+   "corpo": [
+    "La nota azienda alimentare McCain, specializzata nella produzione di patatine surgelate, deve far fronte a una pesante controversia legale avviata da un membro della famiglia erede della proprietà.",
+    "La richiesta di risarcimento avanzata nell'ambito della causa ammonta a 1,2 miliardi di dollari. Al momento le fonti disponibili si limitano a riferire l'avvio del procedimento senza ulteriori dettagli sugli argomenti specifici della contestazione."
+   ],
+   "fonti": [
+    {
+     "testata": "Martin Cid Magazine",
+     "titolo": "L’erede delle patatine McCain fa causa all’azienda di famiglia per 1,2 miliardi di dollari",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWVkUWp0cmxCSHcyV0d0UGNGS1lZTjFfRXpKSU1SQ0Mtbkl2NHlWdWMtcU1FcDBmc3djQ1Q2eERSY292MzN1S1N6QzJWekNuZWc3dzRUQjVyamhkVVl3VXJSNExkVlRlQndmMUJVNjhMQUxKME10Mk9va21aVC1qaWdhUDk4U09DVlBIUkl3Y0RCel9qQy1kX0dKaG8xcjZ4dDFmaW44dlV1X1VqQXo2dW50aHRfQWVRNHNLblNHeHZUUUU?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "amypqhu",
+   "cat": "corp",
+   "titolo": "Frode fiscale nella vigilanza privata: sequestri a Milano",
+   "sommario": "Un'operazione condotta nel settore della vigilanza privata a Milano ha portato a un provvedimento di sequestro per frode fiscale.",
+   "corpo": [
+    "Le autorità competenti hanno eseguito un sequestro nell'ambito di un'inchiesta focalizzata sul settore della vigilanza privata nell'area di Milano.",
+    "Secondo le informazioni raccolte, l'ipotesi al centro dell'accertamento riguarda una frode fiscale. Le fonti non riportano al momento ulteriori dettagli sugli importi complessivi o sui soggetti coinvolti nel provvedimento."
+   ],
+   "fonti": [
+    {
+     "testata": "GrNet.it",
+     "titolo": "Frode fiscale nella vigilanza privata: sequestro a Milano",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GSUtnSWtqUUIwdWRUVEZoc25ZWWF1cjl2YVRrSjA4dVBlM0xjdHZ6dFpNb2c3U1NOZmR2a1JyN2N5dzhnSjMtQ1doY1J3Rk9QZUVBdWYyMmU2TmVIUjBBdDdGZXZjZkw4OTd2MXhNVklxYU5zeHYzUQ?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "adif3op",
+   "cat": "corp",
+   "titolo": "Ippodromo di Palermo: i vecchi soci citano in giudizio i nuovi",
+   "sommario": "La vecchia proprietà della Sipet chiede le vie legali e la restituzione della gestione dell'ippodromo per mancati pagamenti.",
+   "corpo": [
+    "La situazione gestionale dell'ippodromo di Palermo torna a infiammarsi sul fronte societario e legale. I vecchi soci della Sipet hanno deciso di portare in tribunale la nuova proprietà.",
+    "Alla base dell'azione legale c'è la contestazione legata al mancato pagamento degli accordi previsti; i ricorrenti domandano formalmente che l'azienda venga restituita alla precedente compagine sociale."
+   ],
+   "fonti": [
+    {
+     "testata": "PalermoToday",
+     "titolo": "Ippodromo, i vecchi soci della Sipet portano in tribunale i nuovi proprietari: \"Non siamo stati pagati, l'azienda torni a noi\"",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWZydnF0bWhuNGYzMjlIVnVNV1FId3JJUFZveGpBa25ibWRmdTVpbjVVaGoxa1VFR0dxdk1zTTQxRHB0cVNZaFBueW1VdUhyaW9seXA3bEpiVEd0dnZPVk1RbVFNSzFVVF8xcndKdGI1Z2VKbGMyZ3dRVlFJVTM4M01mQ0hSZnJfWlBSVUUxcWRybFAt?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
+  {
+   "id": "asyxrrs",
+   "cat": "corp",
+   "titolo": "Eos Lenolytix completa l'acquisizione di Pulmatrix con fusione",
+   "sommario": "Operazione di finanza straordinaria completata sul Nasdaq tramite una transazione di fusione inversa.",
+   "corpo": [
+    "La società Eos Senolytix ha perfezionato l'acquisizione di Pulmatrix, azienda quotata sul listino Nasdaq, portando a termine un'operazione strategica di finanza aziendale.",
+    "Il passaggio di controllo è avvenuto attraverso una procedura di fusione inversa, che ha visto il coinvolgimento diretto di Rcm Eos Pipe Holdings e di altri azionisti della società target."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Eos SENOLYTIX, Inc. ha completato l'acquisizione di Pulmatrix, Inc. (NasdaqCM:PULM) da RCM Eos PIPE HOLDINGS, LLC e altri azionisti attraverso un'operazione di fusione inversa.",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTkxGdXljcGF1dnlWOTdndkJMZmQtN0VPcXI2QUdEVTA2UExscFR0TWZjTjY4ZmkzWjZjSm85MHk5dEpUSVVzeGU2bVczcXNlZGtXX3dsUWdZaE0yaE0wUzkxcmh3ZkZheWhTVUFDUnRCV2tNOVh4NFdudzJfcW5QNHAwZFlZQzg4WEUxenVMWjdjT19qaXJPTGUwNkhNNUFMWHVYejcwMGxTZ2kwRmNfRDBhZmRoOVUyalVIZXNKZVVNT3FrcXNMckJYdFJRSFBtNHptS2Y1TkhOc2JEM2ZqQV93?oc=5"
+    }
+   ],
+   "data": "2026-12-26T06:09:45.524Z"
+  },
   {
    "id": "av69ldm",
    "cat": "geo",
