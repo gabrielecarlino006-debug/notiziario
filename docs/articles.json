@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29T06:49:41.378Z",
+ "generato": "2026-12-30T06:19:47.294Z",
  "modello": "gemini-3.5-flash-lite",
  "categorie": {
   "geo": "Geopolitica",
@@ -10,6 +10,1022 @@
   "corp": "Aziende: M&A, cause, scandali"
  },
  "articoli": [
+  {
+   "id": "am81v8f",
+   "cat": "geo",
+   "titolo": "Tensioni Usa-Cuba: raid americani, colloqui diplomatici e reazioni internazionali",
+   "sommario": "Dopo i recenti attacchi militari degli Stati Uniti a Cuba, si registrano intense interlocuzioni diplomatiche condotte da Marco Rubio e dure critiche dall'ONU e da diversi alleati.",
+   "corpo": [
+    "Il presidente degli Stati Uniti Donald Trump ha dichiarato che la pazienza verso la dittatura cubana non è illimitata, affermando che sono in corso colloqui frequenti guidati dal segretario di Stato Marco Rubio per dettare i termini di Washington. Dall'altra parte, Cuba ha smentito l'esistenza di tali negoziati e ha respinto le accuse statunitensi relative allo sviluppo di armi offensive, ipotizzando anche un possibile supporto di armamenti iraniani all'Avana.",
+    "L'azione militare americana è stata criticata dal capo delle Nazioni Unite, secondo cui i raid avrebbero violato il diritto internazionale, aprendo una distanza diplomatica tra gli Stati Uniti e i partner europei durante un'apposita riunione d'emergenza dell'ONU. Nel frattempo, il presidente brasiliano Lula ha espresso solidarietà a Cuba criticando l'uso della forza, mentre all'Avana la situazione appare in apparente calma con i negozi aperti, sebbene parte della popolazione stia accumulando carburante."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC World",
+     "titolo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Trump says Rubio holding daily talks with Cuba after US strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Cuba backlash puts distance between US and European allies",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_d7001c9d-316e-4e8a-ad49-311f9daf0cd7.html"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a6em3v5",
+   "cat": "geo",
+   "titolo": "Cina: mercati azionari in calo e maxi-furto di criptovalute in Nord Corea",
+   "sommario": "I listini cinesi si avviano verso il peggior anno dal 2022, mentre i servizi d'intelligence sudcoreani denunciano un record nei furti di criptovalute da parte di Pyongyang.",
+   "corpo": [
+    "I mercati azionari cinesi si dirigono verso la chiusura del peggior anno dal 2022, frenati da fattori macroeconomici nonostante il ruolo di primo piano assunto dal Paese nello sviluppo dell'intelligenza artificiale, un settore che ha comunque sostenuto gli indici tecnologici asiatici in altre piazze.",
+    "Sul fronte della sicurezza finanziaria e digitale, l'intelligence della Corea del Sud ha reso noto che Pyongyang ha sottratto la cifra record di 7 miliardi di dollari in criptovalute nel corso del 2026, includendo nel bilancio anche il colpo ai danni di Binance registrato in autunno, e ha contestualmente lanciato un allarme sui rischi legati ad attacchi futuri guidati dall'intelligenza artificiale."
+   ],
+   "fonti": [
+    {
+     "testata": "Al Jazeera",
+     "titolo": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+     "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+    },
+    {
+     "testata": "CNBC World",
+     "titolo": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "alfjtxn",
+   "cat": "geo",
+   "titolo": "Escalation in Medio Oriente: tensioni nel Mar Rosso e scontro diplomatico con l'Iran",
+   "sommario": "L'Iran intensifica gli attacchi navali nel Golfo e critica le operazioni della Corea del Sud, mentre i ribelli Houthi colpiscono siti energetici sauditi.",
+   "corpo": [
+    "Le tensioni geopolitiche nell'area mediorientale registrano una forte intensificazione, segnata dall'aumento delle rotte commerciali di Teheran verso Mosca e da azioni ostili contro il naviglio commerciale. In questo contesto, l'Iran ha criticato duramente la Corea del Sud per le sue operazioni navali vicino allo Stretto di Hormuz, a seguito del voto del parlamento di Seul per estendere il mandato della propria unità navale a sud di Oman, e ha riferito di due petroliere in fiamme.",
+    "Parallelamente, i ribelli Houthi dello Yemen hanno rivendicato una serie di attacchi contro infrastrutture energetiche in Arabia Saudita e lanciato avvertimenti contro i porti del Mar Rosso. La coalizione a guida saudita ha risposto colpendo workshop di droni e missili balistici all'interno del territorio yemenita."
+   ],
+   "fonti": [
+    {
+     "testata": "Radio Radicale",
+     "titolo": "Rassegna di Geopolitica - L'Iran ha intensificato gli attacchi alle navi e aumentato il commercio con Mosca",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3hUbWZWZmNDX1FXSkRHTzJXdWJYNl9kZ0tjSmpHRlBvbm9RWl84djF0WDlTRlFTVGdnM3A2YjFadHJ5aXp5QXpsRmoxeGwtZXhMNkktTmpzSnd3RG5nRGVBb0FPc3R2ZmxkZmt6cEI1bU5XVGU0MC1xdXozWFVSVjU0Z3E0dkJfdUtiaExneERUbmxNeUIzV0ljemc1RHlYaXZoZFlFU0lYczJoZ1ZwUVdqZzZhWHd3UDg5U3d3cEVRLWJBeGc?oc=5"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "ac5u3qh",
+   "cat": "geo",
+   "titolo": "Crisi in Ucraina e attacchi informatici globali tra intelligenza artificiale e banche",
+   "sommario": "L'Ucraina si prepara a nuove minacce missilistiche russe alla vigilia di una tregua, mentre si moltiplicano gli attacchi cyber contro banche asiatiche e colossi tech.",
+   "corpo": [
+    "Le forze ucraine fronteggiano una situazione critica sul campo, segnalando la presenza di circa 70 missili russi pronti prima di una tregua di Capodanno, mentre Kiev invita i cittadini a fare scorte d'acqua e si registrano raid notturni nella capitale con vittime e feriti.",
+    "Nel settore tecnologico e finanziario, quattro recenti attacchi informatici contro banche asiatiche hanno provocato trasferimenti non autorizzati per circa 20 milioni di dollari, preannunciando per il 2027 attese restrizioni e attese più lunghe per i clienti. Sul fronte della sicurezza informatica, Google ha subito il furto di codice sorgente di intelligenza artificiale all'avanguardia durante le festività natalizie, un episodio che evidenzia la crescente vulnerabilità dei sistemi avanzati."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC World",
+     "titolo": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+    },
+    {
+     "testata": "Il Foglio",
+     "titolo": "L’indispensabile fanteria ucraina che osserva, segnala e sopporta la fame per restare invisibile",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWVZUSENKdDQ1czhVWjllUXNreVowdE41M3UxWGxrQzNEb3FoWTFRSUR4VHJiU1JtT1hVMDZBdWZKeFprcE9rSFZBRGpWWEUxNmc1eG9acXRvc1YyMnc0cTdoMWgza0tfcE9WRm5QWXZRX1BEUXZDVU1FSjZyVGRHdFZaMkc1aEh2d0xEVWwwR0toWmNPMTFlUjZOUDIyUV9FOEJvUndIMXRKUWtLT3NRcHNUQTU1aVRZZGtKaDZRdUlRMVdKb1ZpRkJmbzNGb1Y1QkFVdEluSy11QUJDalU0dnVMSQ?oc=5"
+    },
+    {
+     "testata": "ANSA Mondo",
+     "titolo": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html"
+    },
+    {
+     "testata": "BBC World",
+     "titolo": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "am83in5",
+   "cat": "geo",
+   "titolo": "Sudan, mercati dei beni rifugio e indagini sulla privacy per Anthropic",
+   "sommario": "Il bilancio del conflitto in Sudan evidenzia milioni di sfollati e costi alimentari quadruplicati, mentre i beni di lusso arrancano e la tecnologia affronta nodi di conformità.",
+   "corpo": [
+    "Un bilancio del conflitto in Sudan evidenzia l'impatto devastante della guerra nel 2026, con i droni responsabili del maggior numero di morti civili confermati, costi alimentari quasi quadruplicati e una popolazione stimata in 33,7 milioni di persone bisognosa di aiuti umanitari.",
+    "Nei mercati dei beni alternativi, un'analisi sugli investimenti di lusso – dai diamanti al vino – mostra una fase di ribasso in cui la maggior parte degli indici di prezzo dei beni da collezione ha sottoperformato rispetto ai portafogli finanziari comparabili, un divario parzialmente compensato dai cosiddetti dividendi emotivi legati al possesso. Infine, nel settore tecnologico, la società Anthropic è finita al centro di polemiche sulla privacy a causa di test non dichiarati effettuati tramite Claude Desktop che hanno raccolto dati dai dispositivi degli utenti."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC World",
+     "titolo": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+     "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
+    },
+    {
+     "testata": "Al Jazeera",
+     "titolo": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
+    },
+    {
+     "testata": "CNBC World",
+     "titolo": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "acvmc98",
+   "cat": "eco",
+   "titolo": "Manovra 2027: via libera definitivo del Senato e misure chiave",
+   "sommario": "Il Senato ha approvato in via definitiva la manovra economica, confermando interventi su famiglie, imprese, sanità e scuola tra le polemiche delle opposizioni.",
+   "corpo": [
+    "La manovra 2027 è ufficialmente legge dopo il via libera definitivo arrivato dall'Aula del Senato. Il pacchetto di interventi, definito serio e responsabile dall'esecutivo, concentra le risorse su priorità concrete come il sostegno alle famiglie, alle imprese, alla sanità e alla scuola.",
+    "Tra le misure principali previste dai provvedimenti figurano il taglio dell'Irpef, lo stop al bollo auto e interventi legati a condoni e bonus. Nonostante la soddisfazione della maggioranza, le opposizioni hanno aspramente criticato i provvedimenti, definendo la legge di bilancio l'ultima della legislatura con toni polemici.",
+    "Le fonti riferiscono inoltre che l'iter legislativo proseguirà con ulteriori interventi, tra cui un decreto bollette atteso per il mese di gennaio, mentre restano aperti alcuni nodi economici legati all'equilibrio dei conti pubblici e alle previsioni sul Pil."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Manovra 2027, ok definitivo del Senato: è legge",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUlxbUFyZlF1a0ZFX2trUzgzTzJKLXFfWHd2Z01NOHpkeW40bUlKYTBWd0lSeV8zamlsZ0Z5Nk5jRFhHeDIxbEh2S0o5Wm5KZ3NBOUFPbkxUdXRQSTVyYmxZZEZ1NWQ5VVZ0MWRMaHhyb05uNkZiWTJWRk9yVVhBaFJBOA?oc=5"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html"
+    },
+    {
+     "testata": "ANSA Politica",
+     "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_68bb8fcd-b329-4e50-8b59-4cfd018d22e8.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a5vc24y",
+   "cat": "eco",
+   "titolo": "Tensioni a Cuba e ripercussioni sui mercati energetici",
+   "sommario": "L'attacco statunitense a Cuba solleva timori per i prezzi del gas e del petrolio, mentre la politica italiana si divide sulla crisi.",
+   "corpo": [
+    "Le recenti tensioni geopolitiche seguite all'attacco Usa a Cuba hanno generato preoccupazione sui mercati internazionali, con il rischio di un incremento dei prezzi del gas e dei carburanti, nonostante al momento all'Avana i negozi siano rimasti aperti e i prezzi si mantengano stabili tra la popolazione.",
+    "Sul fronte politico italiano, la reazione all'accaduto ha spaccato il parlamento. Il ministro degli Esteri Antonio Tajani ha evidenziato la comprensione per la posizione americana pur escludendo che l'opzione militare sia la soluzione, mentre le opposizioni hanno criticato la linea del governo definendola remissiva. Anche Matteo Salvini ha sottolineato che l'uso delle armi non rappresenta una risposta risolutiva ai conflitti."
+   ],
+   "fonti": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Attacco Usa a Cuba rischia di far salire prezzo del gas: ecco perché",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWFTdTFEOVpHYUtQOWZOdklxdkpsNFhqVFhZUDBtWnh4djU1MTNBVGNvNXg3bjB6UFJtYjJ4Q2dXcFpRNDJfYjdYUFpLS0VVeDBqVFp0V3JTMXhqbTd1V25kWXplV1dXM09qT1NCU0g3SWVtM2tBZ0hoanRBS3VndVB3?oc=5"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_0189de46-0c10-4368-98b4-729beab2fe95.html"
+    },
+    {
+     "testata": "ANSA Politica",
+     "titolo": "Il governo non strappa con Trump, l'opposizione insorge. Tajani: 'Nessuna criticità per gli italiani a Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html"
+    },
+    {
+     "testata": "ANSA Politica",
+     "titolo": "Cuba, Salvini: 'Le armi non siano la soluzione, l'attacco resti un caso isolato'",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/cuba-salvini-le-armi-non-siano-la-soluzione-lattacco-resti-un-caso-isolato_3094071e-00eb-4e3a-8d28-c65777b036cf.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "anwwzwa",
+   "cat": "eco",
+   "titolo": "Piazza Affari e mercati europei in attesa dei verbali della Fed",
+   "sommario": "Giornata prudente per le borse europee e per Milano, che registrano variazioni contenute in attesa delle indicazioni della Federal Reserve.",
+   "corpo": [
+    "Le principali borse europee, compresa Piazza Affari, hanno chiuso le contrattazioni in modo cauto e pressoché piatto, condizionate dall'attesa per la pubblicazione dei verbali della Federal Reserve statunitense. A Milano il principale indice di Piazza Affari ha registrato un modesto rialzo, allineandosi all'andamento prudente di Francoforte, Londra, Parigi e Madrid.",
+    "Nel settore energetico si è registrata una forte inversione di tendenza per il gas sul mercato di Amsterdam, che ha segnato un deciso calo attorno al 4% scendendo a 64 euro al Megawattora, mentre il greggio ha mostrato debolezza. Lo spread tra i Btp italiani e i Bund tedeschi ha chiuso in marginale crescita attorno ai 107 punti base, con un rendimento del titolo decennale del Tesoro al 4,35%."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Il gas in calo (-4%) a 64 euro al Megawattora",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_7b632ed8-4527-473e-b8a2-978275248074.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: Milano piatta con l'Europa dopo l'avvio di Wall street",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-piatta-con-leuropa-dopo-lavvio-di-wall-street_2456ebcd-781f-465a-bd2d-18e9dba8c479.html"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: l'Europa resiste, future Usa in rosso, Milano +0,05%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-resiste-future-usa-in-rosso-milano-005_5639efb2-b5d1-46a0-916c-52ae68347364.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "af3cswx",
+   "cat": "eco",
+   "titolo": "Polo strategico nazionale digitale: Tim, Leonardo e Poste azionisti",
+   "sommario": "Ridefinito l'assetto societario per l'innovazione digitale della Pubblica Amministrazione con l'ingresso di nuovi soci.",
+   "corpo": [
+    "Si delinea un nuovo assetto azionario per il Polo strategico nazionale dedicato all'innovazione digitale della Pubblica Amministrazione. L'operazione vede la partecipazione congiunta di tre importanti realtà industriali e di servizio del Paese.",
+    "La composizione societaria vede ora Tim detenere la quota di maggioranza relativa pari al 45%, affiancata da Leonardo con il 35% e da Poste Italiane che completa la compagine con il 20%."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a8frnbu",
+   "cat": "eco",
+   "titolo": "Violazione informatica per Google e allarme abusivismo finanziario",
+   "sommario": "Google subisce il furto di codice sorgente di intelligenza artificiale, mentre la Consob intensifica il contrasto ai siti finanziari abusivi.",
+   "corpo": [
+    "Un attacco informatico avvenuto durante il periodo natalizio ha portato al furto di codice informatico avanzato di intelligenza artificiale dai sistemi di Google. L'episodio si inserisce all'interno di una crescente ondata di cyber-attacchi correlati allo sviluppo e alla diffusione dei nuovi sistemi avanzati di IA.",
+    "Sul fronte della sicurezza dei mercati finanziari, la Consob ha registrato nel corso dell'anno un numero record di oscuramenti di siti web dediti all'abusivismo finanziario, un fenomeno raddoppiato nel biennio e che ha richiesto interventi mirati anche nel comparto delle cripto-attività."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC Business",
+     "titolo": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Consob contro l'abusivismo finanziario, nel 2026 record oscuramenti siti",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/consob-contro-labusivismo-finanziario-nel-2026-record-oscuramenti-siti_6684605b-c451-45e4-970e-242bab4eb0f7.html"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aibnbl0",
+   "cat": "mkt",
+   "titolo": "Borse caute in attesa dei verbali Fed, Wall Street segna i primi death cross",
+   "sommario": "I mercati azionari globali registrano un andamento prudente in vista della pubblicazione dei verbali della Federal Reserve, mentre a Wall Street si osservano segnali tecnici negativi.",
+   "corpo": [
+    "Le piazze finanziarie asiatiche si muovono con incertezza, condizionate dai timori legati al settore dei semiconduttori e dell'intelligenza artificiale, sebbene la borsa di Taiwan abbia chiuso in territorio positivo. Anche i listini europei archiviano una seduta all'insegna della cautela e dei volumi sottili, con Milano che si difende grazie al contributo dei titoli petroliferi e bancari.",
+    "Nel frattempo, negli Stati Uniti, i listini del Dow Jones e dell'S&P 500 hanno registrato i loro primi cosiddetti 'death cross' dall'aprile 2025. Gli analisti ricordano che si tratta prevalentemente di indicatori ritardati, ma l'attenzione degli operatori resta alta in attesa delle minute della banca centrale statunitense, che continuano a guidare le mosse del dollaro, vicino ai massimi da 22 mesi."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+     "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Gold edges higher after two-session slide; Fed minutes in focus",
+     "url": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+     "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008"
+    },
+    {
+     "testata": "MarketWatch",
+     "titolo": "Dow and S&P 500 see their first &#x2018;death crosses&#x2019; since April 2025",
+     "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Borse, verso finale d’anno senza scosse. Wall Street ancora debole, Milano (+0,4%) si difende con oil e banche",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3haVjRNNHlOMVRwT180MzJJY2F2bFVLVFRLV0Q1Vm14X0V4eEJJUnRHd1U4Mnh5T3ZYZkVmNFBlYjhHVDhFanZSczF6ZVRWWUVCTTVzOEk1SFNIR2M2YUViTDZteFJ1VFZfTHppR092VjJhaVRJc2xCSnJTWkRpTGtYcU5XbS1hdnJpcTN2clFuVG5fdlhaZU1hdFRKLVhBQVB1VEpKYVNIcHZubE5oMWZaUEl2dXlHajdfX2J6Qjk?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVzRzeFJhVWRrWnU5bERGcUxBM0dMekNxcjNVNWxkRnNieUxCUGZ5YVZDdlNZSXh4UVc3c3JDYVotUGxwSHFqdTkzSVczTW1mcEgxeGliN2l3bjNLZGV4QXcwaUQyZXBQSXZKek8xdkNZMURMaVpYalFFaG9maFRVdGZaZmlqblFMVmczT0ZmOE4zTWQxTExDQnlfcXZHQ0pCWnJxcGJvbDdxZmEyQy1UMHVKR1MtbUhKSThBV1Z4UUt3d2R1ejRzdWJ1dXBjUTJldzVsbkF5QjJsTWo3SkRPeW5QVHVuazdsdmdJeWpR0gHzAUFVX3lxTE8yb0RPSDM1ZkFMM1RQaFZiNDVTVWhxT24xSzBXYnNCY183WGxmaFJaVWh5Ym1ESmhjMTMwR1lkMDdyLTVZanVWSElZYncxcElwN1pDWC10anloM2dLQkVfN1MteXNwcmhfb2VMV1NwTzhGSS1ka1JVVDhjX0R6bmdUTXZybEYtdGVhTGUwYnEwclRSb0RMSGhmZFViSVU5aVhOU2tVWjJDTXJHeTBsbTJkeVVoelprWTVFQ0dxZE5mdGdXLUxLa3dlVmF3Nm5ocU1jWmpycEZCWEo3cjB2dWJWVTJTTWZWY21ua3NtTS01TmJ0bw?oc=5"
+    },
+    {
+     "testata": "Borsa Italiana",
+     "titolo": "Piazza Affari chiude in rialzo in un'Europa cauta e con volumi sottili",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVGFmZjdPd1dyUnhiMmhXaUV3X2Vyc1l6NXd3b2I0RkZVYXVPV1hoVnR2a3dwRDFCSXNBdVpKZTVrU09IZW9hblBHTlprdWptNGhVbFc1UFpuV284RzN6VUFueWZ6LVQ4VVhaX2phZEtpb3VZazMtNUxSeVE1MGd6b0ZmMnNlaEZLTEhYdmp2V3VpaldvTXkxSGlPODlYQWNqZGNiTTRLMEZFaC16ZGJrOU9Sb3U4NlpsZ1lGQkN3LXhLR2ZjSXZWUzlNODR4VUxKcUx4TGVaU1M3NTdfMXhfeHFvdFBKSDRibDNsYUVB?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aagnfte",
+   "cat": "mkt",
+   "titolo": "Tensioni geopolitiche e petrolio: incidente in una raffineria e timori su Hormuz",
+   "sommario": "La situazione in Medio Oriente torna a pesare sui mercati energetici dopo un attacco a una petroliera e i timori legati allo Stretto di Hormuz.",
+   "corpo": [
+    "I prezzi del petrolio registrano un rialzo spinti dai timori geopolitici legati allo Stretto di Hormuz. La tensione nell'area è alimentata anche da un episodio segnalato dalla UKMTO, secondo cui una petroliera sarebbe stata colpita nei pressi di una raffineria in seguito al sollevamento di un'allerta da parte dell'Arabia Saudita nella zona di Jazan.",
+    "Sul fronte politico interno della regione, intanto, il gruppo iracheno Kataib Hezbollah ha ribadito il proprio sostegno a un patto per il controllo degli armamenti. Nel frattempo, sul fronte delle materie prime energetiche in Europa, il prezzo del gas naturale segna una marcata flessione, scendendo del 4% a quota 64 euro al Megawattora."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Iraq’s Kataib Hezbollah reaffirms backing for arms control pact",
+     "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+     "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
+    },
+    {
+     "testata": "L'Eurispes",
+     "titolo": "Petrolio in rialzo: Hormuz riaccende i timori",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb21kUnRIVV9zMkZ0NkFhX0s1c0xNR0ozSVREUXN2R0NaSkVXZ2IySG42T2o0d1A1SG52WXBwUG96Z1FmbFZkbGxub1RyVjZOc1VQY1Q1ZWcxOEpTby0yOXd1VWgyS2Y5T2kzRGVUSWtUQW5zU1RvVlN4ckR5Q0h2eW55dWppUHhQTWM1Vk50TWZKYWE5M3c?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Il gas in calo (-4%) a 64 euro al Megawattora",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTlnLWFYYk5oNjA4Y0c5N1RKby05ODBvTUc1OVZhWVJ4Z0h2NzNwMmJZNkJZSWtuT0VWRkxyMkluQkxDOVhmckl1V3EydWlKVDRMS3IzVjBITXVIQThGQVZ3d0VXa2JqWFlyYTVpSjY4aVVlTmpVSW96UWQ0LUhZM3N0V3FHQVpMWEVuSUFnUWtiWkFHWTJEMm5KT1M?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "avbggr0",
+   "cat": "mkt",
+   "titolo": "Antitrust sanziona Irce, mentre Saipem firma intese per l'Africa",
+   "sommario": "L'autorità garante della concorrenza ha comminato una multa milionaria a Irce, la quale ha annunciato ricorso al TAR, mentre Saipem avvia nuove trattative in Africa.",
+   "corpo": [
+    "L'Antitrust italiano ha imposto una sanzione di 23 milioni di euro nei confronti di Irce. La società ha prontamente comunicato la propria intenzione di presentare un ricorso al Tribunale Amministrativo Regionale (TAR) per contestare il provvedimento.",
+    "Nel settore industriale e dell'ingegneria, Saipem ha reso noto di aver firmato lettere di intenti finalizzate allo sviluppo di un nuovo progetto onshore nel continente africano."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "IRCE, sanzione da EUR23 milioni dall'Antitrust; farà ricorso al TAR",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzVfMUVGazRzb3BqdE56U0Jsa3hKbHFFbFRBRkUwdmR3bklkVjdNWUpQOEYwZHlXOGp4Mnh2OUloQjIzYjVIXzFqMVFOX2pVSVl3X1pIRXA3amJYZkVxZ19weGhvemZKaENyVEp0ek1wUktUVjFzaG5DQmU4YUU1ZEI0MjBFQ0I4SlBob0FWMkpEU0VseGsxdUE0TWRsY28ybEEtOUJQaVJWdkRVNm1HZ2tPTjVGVGZWMFFWdQ?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Saipem firma lettere di intenti per un progetto onshore in Africa",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUnZRU3JWZTVPYmFiV0dRZzdCYk9MNHF5cm9uejEtakdQTk9OVGhWX2VjY3Q3Q1lGd3pTMUtiaVNPVXNMRGFQSjJiR2toay1ZNENid2h1eVpWY1FYQ0tlbkJZZEx5cFQyTHJhbUdWaWNNWTB2REhFS2hfbHBNa0NzYXcxdEtrT194SG9MdUlBa1pLT211OXdqWXcwY1R3RnJkQjN2LXpoVl8wNVFCeDUxME5xZmZmbGZmUFRDbQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "ajapxo3",
+   "cat": "mkt",
+   "titolo": "Restrizioni sui chip e rallentamento del settore terziario in Russia",
+   "sommario": "Pechino avverte sui rischi delle restrizioni USA alla filiera dei semiconduttori di Taiwan, mentre i dati PMI evidenziano una frenata dei servizi russi.",
+   "corpo": [
+    "Il governo cinese ha dichiarato che le nuove restrizioni sui chip imposte dagli Stati Uniti rappresentano una minaccia concreta per la catena di approvvigionamento dei semiconduttori a Taiwan.",
+    "Sul fronte macroeconomico internazionale, i dati PMI diffusi in Russia indicano che il settore dei servizi del Paese ha registrato una contrazione ai ritmi più rapidi dal settembre 2025."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Russia’s services sector contracts at fastest pace since September 2025, PMI shows",
+     "url": "https://www.investing.com/news/economic-indicators/russias-services-sector-contracts-at-fastest-pace-since-september-2025-pmi-shows-5107098"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
+     "url": "https://www.investing.com/news/economy-news/china-says-us-chip-curbs-threaten-taiwans-semiconductor-supply-chain-5107089"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a75idkf",
+   "cat": "mkt",
+   "titolo": "Obbligazioni indiane sostenute dal calo del greggio, criptovalute in calo",
+   "sommario": "I bond dell'India beneficiano della discesa dei rendimenti americani e del petrolio, mentre il mercato delle cripto valute registra una flessione con il Bitcoin sotto quota 48.000 dollari.",
+   "corpo": [
+    "Il mercato obbligazionario indiano riceve un supporto favorevole in vista del nuovo anno, sostenuto principalmente dalla flessione dei prezzi del petrolio e dal calo dei rendimenti dei bond statunitensi.",
+    "Nel comparto delle attività digitali, la tendenza è invece negativa: le principali criptovalute arretrano complessivamente e il Bitcoin ha registrato una discesa al di sotto della soglia dei 48.000 dollari."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "OBBLIGAZIONI INDIANE - Il calo del petrolio e dei rendimenti USA sostiene i bond indiani in vista del nuovo anno",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEZlUUhabW5ZaVMwNHlMMWQycFhrRFRVdVNyVXNMQTYwa3Yxdk5qQ1RXTDJhZnB6WEFDU0htQVYzRVhaVHRYVEtadEk3QnlWUHhaUXU0bHFRbXdQZFMwN3lGLVR2ZWZrNlA1SDRkUUIxX1dZN3pPQXJrQnNoSzlHVnlENk5BalUxZnduMURMcXZiSVZfT0drYzZKZUF3bFNFZXdrLXVIdUxESnVpOXZScmtQLVFEbjI4WFJvYktJYl9XMmRWT1U4WTFQenI0LXgtaHZwS0RpQ2p6M0YzZC1pTjdSLVZ0UVlY?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Le principali criptovalute arretrano; Bitcoin scende sotto quota 48.000 USD",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOejhvWVY1cWw3V2Q2UER6bXUyVmpQVEo0d29GSEVIWmRySEtMRlNyNWp0eG5QX2s0Tjc2dEY3eVJNRXdXNm1ZRTlFLXdYTUI1ZkNSUzZzaVNLQjFVXzJmOS00aTA0VFJvOVJmNnpkYjEweXdERUFLVUtHNGdIWU9PVXhCTFI2anJrMlZDeFJlNGNxVHd2akl4ZWhad1ZXaUo4MHQwTVBpbTZuSFlIYmx1Y1l1V1loaUprSmNDQk9Oa3k4V1dlRnJHcQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a4lt2tl",
+   "cat": "fin",
+   "titolo": "Manovra 2027: via libera definitivo del Senato ed entrata in vigore",
+   "sommario": "Il Senato ha approvato in via definitiva la legge di Bilancio 2027, che diventa così legge dello Stato tra le critiche delle opposizioni.",
+   "corpo": [
+    "Il provvedimento economico ha ottenuto il via libera definitivo del Senato, completando l'iter parlamentare e diventando ufficialmente legge.",
+    "Le opposizioni hanno commentato l'approvazione auspicando che questa sia l'ultima manovra del governo attuale, mentre dal Partito Democratico, con le parole di Misiani, la manovra è stata definita un fallimento con misure paragonate alla scadenza di uno yogurt entro il 2027. Altre analisi sottolineano che il testo è provvisorio ma non compromette i conti del prossimo esecutivo."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Foglio",
+     "titolo": "La legge di Bilancio è provvisoria, ma non ipoteca i conti del prossimo governo",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa2VlSjA5TkswOFNQR2xuQkpNaEhicWhwZUxWWnBqRUdSQXV6V2Y4Z3pvU3p1WUd6QTNLcG1BcFd2ckZmS0F4c1ZOMXRxS2UwNEx1QWMzVHNNUDRUWWhaU2ExMXNyWGFLRktCcXcxT1NqZXkxVl92OVFqVHJLS1REQkFhTWR3SHhXTW5lSEl5dmFIOEJRdjdIekVxVW5qbDltemtXM2RNWkNwTHQ4TWhsQUw4czFxVmZHelZoV1UwenVYc2ZQb0Q0cllmVE1LdEdi?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Misiani (Pd): “La manovra un fallimento. Misure come lo yogurt,scadranno nel 2027”",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkJBNW5rU3RVdTVZcThnM1Q2NlU0TDVvdFRPeWxtbDNxbnFJRGpVWmNxMThXYm5MRVk3eE4xZmd1MzhwNENSaUtTdlJsLVE3eWdzb2ItazdwXzVrc21WYjRNRGlFd3ItVGYyaDJNZlNhdnBkb3dtWlpQR3dMdDkyb29EVnJHSURkSVpiZmYxMXRHYUs0eHdKWDF0d1JwalU0MDMycm1udi1JZDNGMF9Z?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Manovra 2027, ok definitivo del Senato: è legge",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUlxbUFyZlF1a0ZFX2trUzgzTzJKLXFfWHd2Z01NOHpkeW40bUlKYTBWd0lSeV8zamlsZ0Z5Nk5jRFhHeDIxbEh2S0o5Wm5KZ3NBOUFPbkxUdXRQSTVyYmxZZEZ1NWQ5VVZ0MWRMaHhyb05uNkZiWTJWRk9yVVhBaFJBOA?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUjdZRkJ0WlpYREFEVUJDNTMwR005VW84NDIwdVNEbWRRYWZweGdmbXRZYUlNa0tVWTVub3dzMHlNTnRiSHFObnhBWUh3MzFMWmFfckY1RWZhdVhna1pJVUNpZUc4Yk9BYWxyNTRzR1MteXY3SGZiWWFic09CSF83OVJIZjI1cGxmSTYtc18xUVlTQjE1UTdyaDR3QTVvc1ZJQS1OZ25KN1dYZ1F2NVlwQWc0R1VRUlNuR296eEhhS2pMR1lMU0tYVjN6RWpUNlktOUZZZUh1WF85Yks4Q3BSVVdKd0Z5QdIB6wFBVV95cUxQSnhrWkN6c0Q0b2lsLVBWXzdZekl2LVZTMVdGelJfeE9HczR6ZFNLU0lqdVJBREtjZjFBb3gtNWpJa3lGTUdSTFRLeDQ0ZDV0UHpVWWVWbUZhZGRKNWQ0N0s4UnBSUGdMQkk5Qk93Wk9fcGpHOFFjd2Q5Q05QWUsyXzlqWjJteFFmYlNGZWktcmZ4N01RQnZPWGlBcFA2Y2JKaFRJME9fczVMZml3MHU5NmUwbk9VcVA0UHgtaGJ4NU5aS2Q4bXlEVzFOTWZwX05qaXRxbzZCR3puOUJiMW5hRmhhMWdGVVdBWG1F?oc=5"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Manovra 2027, via libera definitivo dal Senato. Le misure principali",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1FSQlZ2YnlWLUtxRWx5bEN0QzB1NXhiTkliWjVLT1N6eTFoM0tPWFFYTlFRbXJoS0dWRW5KTU1hcy1FR2tBMEFKdjFIemh0bDJLaFBIN0g2QV9PWC1IS21xeHB0T3d0blBkUk02LTBqV1ZoeXFRa3RybF83eHgxVlQ0dWNtdw?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Il Senato approva la manovra, è legge",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdU1KWHdUc0NGOXB2ZDVFUnlUOWtpS0RudUlwcVhIRjdZZlNyZ0lJVC1SYUVHQUVCSWU5MXNfaGxNNE9manNtMlM2N1BOQXhzUF9ETDNBdUJRS1Q1aWg5bW1QdnF4T1NLUmhQRXMwV1VvbDR3NUE1WFpqaTRIUUR6Nnd4X2R4YkxaNHdUejNHa0c2cEZlZVFpNDJMT0piTlpFSUJwb0VROHljTE1ab0lOZXN1UURqMmdmRmUtQ3JIdzZuZEZTaFhaXzEzS0xfaHZpbW9GTGNlYWJSSjFydDhsekVWNNIB6AFBVV95cUxNRV9nbGM0UEJOVVFzM0RPRmJrVDRMaWRTb3NiZWU5QkJzN3l0OTVHTVZVVkk4cjZZODg2QXFsZFA3N0lIZHNfVGhJYm5UVXM0QUNZeXg2XzJ3U3BqOGdNdjdreXB3TVJMUlFiaHMwVXpLVjdpRENJX2dpRWlwRXNZQ1FjSzNCNWx0TUJZcWlEQzlGRWYyeDIxUlIwektLYmxCbjVvQzNZQkRLbFN0cEpaRldSbVVuVll0cUI1dUljbEVRZ1RwUEVXN2txTzNOdzVRbUNSY2xWcThnTUNEb2tMZGE5SUhKMHIt?oc=5"
+    },
+    {
+     "testata": "NeoPA",
+     "titolo": "Manovra 2027 approvata in via definitiva dal Senato",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaeUIzajdwWlFvZXdSVVc3dzg4REV5Nm5zc1otQkpjdFNZOVpYbkZPSnFIRHE5RTg3ODBfZ1c0a1BFZ3Q3YkNRY2VFRHpPNHk3ZWpsR2tjbkpEV0lpMW9qSXpJOVNUV0xRN3hKR2Z5NVl5NUdERjFFLWs1WG42UQ?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Manovra 2027, via libera definitivo del Senato: tutte le novità",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0U5eWw3ZmRud2ZiWEhUUDNsT3lvNUZuR09fdnlGSHFXLWdjU3R5OVgzN1NJQWR1ODYxVDBscmQ0RnFMcFRFazRJQUlOYURuX1BQRk1QRTEzWTVxME5YbkIwNkRpUnNLYlhqSGJLZFBmNDJNdFJjYUs3bjgtZmtzd3VRckVROHNaOVd2STVwU2ZXNHJCMDh4YmE2UjAyb0RoYTV3Y21xTHh6SWY2YTg0OElWbllDOFpyM1g2YW9VQTFhMG8?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "Manovra 2027, via libera definitivo: ecco tutte le novità della legge approvata in Senato",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2lsdmI0azJrX3Y3ekVsRWp1MnlyQS12WlBlcGRpYWljVDYzaVVPTk5rTlFkYXVOLXZkUzJNVGlEYy1KaGJoT1NTaUQtbWlMQmhzVUFwdHdQTHpHTVpUcGc4cDZGaDU5cXZhV2VmSXVUSHl4R2pSR09Wb1ZadE9KN3lvZnMxWDhtYjJsUXkzOEFYdGthRk14V1JRUHJWX3BjcnFLMkl1T2dmRFMxR3c?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "azeticf",
+   "cat": "fin",
+   "titolo": "Sanità nella Manovra 2027: fondi aggiuntivi e misure per il settore",
+   "sommario": "La legge di Bilancio stanzia risorse aggiuntive per la sanità e definisce le novità per pazienti, famiglie e personale medico.",
+   "corpo": [
+    "La nuova legge di Bilancio prevede un incremento di 2,865 miliardi di euro per il Fondo sanitario nazionale.",
+    "Il provvedimento introduce diverse disposizioni che interessano direttamente il comparto sanitario, i pazienti, le famiglie e i professionisti della medicina, delineando il quadro delle risorse e degli interventi per il settore."
+   ],
+   "fonti": [
+    {
+     "testata": "TrendSanità",
+     "titolo": "Legge di Bilancio 2027: novità e risorse per la sanità",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1Q0SkRPX1NCWmhpSzAyT29DeTJWeUdxaUF4RkZRZXkxQXlPRkYxcHNiQmxoZ05jTmMxTlVPbnNCdHdLTHhXZGtIUF9IRmNVR291ajJoV3RwOUZ4ejRHY3JieC1rMDR3eTdNYW0yWEVNRDZ4SEUtLXU5NWVKTVFqd2FlaGUxMmJocnk2SGs2b01tXzE4bkE?oc=5"
+    },
+    {
+     "testata": "Quotidiano Sanità",
+     "titolo": "Manovra. Via libera anche dal Senato. Il testo ora è legge. Per il Fondo sanitario nazionale 2,865 miliardi in più. Ecco tutte le misure per la sanità",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNZldHTDJIeEd5ekp4ZlV4VEV4Z3hhWlpxV0VSb3lPbnM1UHhYYjg3RjFCTGxLbElXc0VmQVM2c2Fvck91Qjl2RTRoRnN5TUpLYlhZdU50SDdhSjUwSUZVc2lfQnRoWkllSmU0R2xTWGEweFUxcVNRaGwzOUF5QV9ncEVTdjNTNXpQNldRMi1kM3ZfSjViUHc0dlJ2YVF5eE1IckVyV1RzYWp4WHFIcFQ0MHR2Wm9CNTI0R1N2djUyWVdpNDI2RTlzSHd0ZWk4dFNoRENoUGgzd3o3TGd1ZlAtSzZVRXdvNHpOZ1RCX3RaMlZlQkVjSFZveTBmd2dOck4yV0tkWWRFQWVGZ2FUNUt6MUdiUGpmQUZyemc1cWc0U1h3QQ?oc=5"
+    },
+    {
+     "testata": "Sanità Informazione",
+     "titolo": "La Manovra 2027 è legge. Cosa cambia per la sanità, i pazienti e le famiglie",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUmdOblhhTERfZUI3VWZnWGZ5ZW9yOE5iWXNTNGlNb285bk1ldXVER293YWxld0d6aVpDQUppcENzbGNaSzdmdG1YMEhxeE5qWFhkUHZhcWhONjJkTnNsN2NRMWIyVk1EdnhuX0c5a2h4NVhKckRpSFl0aVA3VG81RUg0YmVaY180WlVnZkFkMmVUajUyVGI2VEZHU0ctY0RPdzBfenptdGZPNy1Qc3c?oc=5"
+    },
+    {
+     "testata": "Doctor33",
+     "titolo": "Manovra 2027, è legge. Ecco cosa cambia per medici e sanità",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTZSR1B0aVlRNUNOcU9jc0MwbGtoZGNVd3NDb09WVGJHWXhiRDRQS2hrN2tjZ1FwcDE0VFRpR0NJS0x4NTdsZHl1YXJ4Qy1lcEQweXUzY0V6ZUpuNmJ2b3E3enlVdW9PNGNhSDJpcXN4aUNiNEpvRkxsbEJjVGM1czVNYmZ6bEZCWXlNUldpOWVld2ljWFg1Q1NjdS0?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aln7bw",
+   "cat": "fin",
+   "titolo": "Misure fiscali, lavoro e pensioni nella legge di Bilancio 2027",
+   "sommario": "La manovra introduce novità che spaziano dal taglio dell'Irpef alle pensioni con quota 64, passando per la flat tax e interventi per le imprese.",
+   "corpo": [
+    "Il testo approvato contiene diverse misure in materia economica e previdenziale, tra cui il taglio dell'Irpef, la pensione a 64 anni, interventi sulla flat tax e specifiche novità fiscali dedicate alle imprese.",
+    "Le nuove disposizioni toccano anche il settore del lavoro e della famiglia, sebbene alcuni capitoli come il condono e l'idroelettrico abbiano visto un rinvio della decisione a causa del nodo legato ai costi."
+   ],
+   "fonti": [
+    {
+     "testata": "Fiscomania",
+     "titolo": "Legge di Bilancio 2027: le principali novità fiscali per le imprese",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81YXFPXzhNWGpTTzJPS0Nsb2dtdnlvLXZxczhoTnl5bmx2RExsUlpIQjQwcThscXExR1pJWUNDcldjcUUzWXhmMHoyNWs3SV9lbDVYbjVOdzgycllORGc?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Manovra, partita rinviata per condono e idroelettrico. Il nodo dei costi",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2JpaVYyd3ExbXFmb2NZTDI5dW5rY21ubDllTWFfd3luVV9zbEtTWGtzSnF2aFBmOEdHLWhrbDRudUxpRDI4bk1WdkNMUklBaHJEWW1ZM2hEU1FTUVZSMjlSOVEwSGdJZkFzSG5YWUUxWkNsTHpCOUlTemFLR1BxWXE0bGVQUUE1dFRVWXZ1VGNRV1VMWE5LckpGWk5xc1dlenc?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzJva1V6U09VOHlyME9fWmVoZzN0QUE2cTBlWjZiejJtcVBUdnRWNE5yVU5kb21oaTRjNzZNOVpKY1dhUUFodlJCOXFnaHU5d1V1UHFmazhWdlY0XzgybVVxOVB2RFA4MGYwc3k5X1Eydmp3MHpPMjBPbXd1VFpDRDZzSHBQeXlYNW5Wck03ZDJFeW5EVVdIanJqNkNxMWRfUHI4LUFuX2VuNUdkNWtpZTJIWV9Iek5zOGx1eWh3UDZTYVRUeGluZ1lKODJhSlFwcmI5bnpmdUxfNTDSAeABQVVfeXFMTVZMa1NyOXJhUXJhazFPUUlidUdyelJ0MThyU3E4WElHTFZxUG9JSlFIWkE4dXJhUXpaUWlvclhpTUdLX3RxSFYzTzZzSXVacmQ2b04xMkVlczRJLXd2WXQtQU1razRMMkxuYUF5XzlSZXUtaEVtZVl6a1F3VnppZHV4Mi1Pc1V0SVVYYWl0MjRvdmZiNS1uRy1RVU1rZFc0Z1Zjbi01R1NwZjhRaVliLWZ5MGFuZUVSMDV1MTY5X2NPOTlST2o5R1NiSXhhR3MtMno4c0VMNlR3Sm1GejZtcDM?oc=5"
+    },
+    {
+     "testata": "RaiNews",
+     "titolo": "Tutte le misure della Manovra 2027. Dalla pensione a 64 anni al taglio Irpef",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRVVWYjYzR2loXzJPZmZzNXZ1b1V4Z3VBbnBlSGdkMW5ZWURtZmFFTlU4a3IyLU51U2wxeGRyTks4djM3cHVCbG10V3VkRi1kX0xuV0h4WGtiR0VHbXQ4eFhsa2RDOGR3ZlZJazE3RWZlVDdfbTVzdkUyMFVPZ1FtS2RWdXhSaVJTUTA3aXFWZk9uQVBjS293SWcwLWt2VjAwWFkxcXloT1lwQjVjSWMzREV3VTQtbEtpeHBhMzhpSEJWVE9uWkFjSThBUnZlREpoMldhaVpLU293TWdkQUl6bUVuNzF4V01UakpYYUJB0gHzAUFVX3lxTE5BQlRCQTV3dVVobjQ4QVRrdUVGd3RGeGlYek1vc1FCNkFpbk4ydmlmMUpHZGllYVJ6VUM1MHlKRjN4bG5tRVk0RUQxZVNpd2lhS0dULWhwYVc5b0otNHNjR21NLUo0VVdfTUdvd1RGbFdKMHg4TTMyRFRzazdVeHVSTlhLblVVbm1wMXoxVTdLazdMODRGVGZyVGdBUk1nSVBuMURoUXoyakJkZktBNTZ3VVRFMnhvVkI0RWpMdkxYQ2FOWjB0ZEowd19QcUdVTC1uVThyLVVhM0JidlEwM3BPVXpRejNlZ3RUQm1QUkdWd0kzcw?oc=5"
+    },
+    {
+     "testata": "Idealista",
+     "titolo": "Legge di bilancio 2027 approvata: le novità su lavoro, pensioni, casa e famiglia",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTkxoQkJiNml5RnBPSk9kcjV6bm1pa3RGcVQyTC1rV0ljY08yZnlHdW56aUJhUFVWNnBBYXVBQWlJemdORW1EN0NkOVlsTUR5clFsb0FFMmp2VDg4RVlxaDZDUFZ0bHA4TFQ2WTU2WlJJMXhpS2xZeFlUWW9HRmFvelEya3NGN3FOUXNyQTFHT3YxNGp6NXZGT3hkSXBnRGcxQ2JaeTVSWmhJaGVQMlFncVNmZDJ1REVCUUthcjU5UExkOTZIQWlCRllYdmpURGR0NW9lS2lVNWFxd9IB3wFBVV95cUxNcHRyYUlHejJuYzdnbG1sejI2SC01MGlNaWZldXdnYnpZXzd3S3V3dUExdzFLYkcxS1hIWFFRRjBMNFlpeFpNTEU3NVpPNTlHcXZFLW9BSENwdVZnaThjS2RBb0RFcjFvTzJiZExpNzA3ZmtET042X3JyLW03Z0U0ckRrc0xTZHEwelBBcGVVUm54WlJacXY5RlBWYWw2ZjVad3l6dC1NT0d1NHl2LUVZT0NwaHJyS05haDA2cy1ZSC1QSHoyV082Q1hlN1BvQzZqV25zNjF2cTJVbEZCRFhJ?oc=5"
+    },
+    {
+     "testata": "Forbes Italia",
+     "titolo": "Quota 64, bollo e detassazione per i giovani: che cosa prevede la manovra 2027",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10RVRiWldLdy03UGFVOW41U3lkcUpBQUlGOGkyMDNMUzZFeUVHOV84NU02Rmx4UWhCQmxqdm9abENRSktFdlNONXJZRkVHRjB5ZVZjTUZhWkxhN1paclJIMHY0ZC1hbFMzWWVDMjlRSlJtWW9CaHNFTG5B?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Manovra 2027, dalle pensioni al taglio dell'Irpef, dal bollo auto alla flat tax: tutte le misure della legge di Bilancio approvata oggi",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUGQ2aFdrTE9TeHpCV092bzB3dG1YU3FxMGw1RFBlSEdnNG53Y1JEUzRxbUZJYVNDUVRwU2pueWFDaWc4WVlUQnNfVnczMkdpMGpyeFRQZHVBSGs1bUJGeHVtTElVUU9CM3dobVhzV0J5ejlIZWJvVlN6TFBVNzFfR1lWU2lGdWh4aDM2SGYxTVFZQ2FDekJmeVJjOUhfSEhhMjRBNXNLWWEySXZ4SlJmVk8talhRLXZxNUVPZFJRTmtUMnBpaFE5SWEyWnZ0ZlBTN2xkeG04OXF6eVhqUHVtQVphRThkM05UbThJX2ZzVGlORG1KVG4tQmlaY08tYUt2TktvbGVzVkVLU05NSlN1YmU1VkdOaWVoZVhQU2dvRUQ1UVh2VG82LThqblBEVFQ4amFSdmFjbnNuZ9IBvwJBVV95cUxQTUcyTEFvMW9IdVBOTThsa1JtbVdsMDFPOEN3UFNjNmc4dXVrMnlHUDYzTlRRSWM3MGRlM0dvZ19mYWhFMXBjZUl0SFh4SjhQVkN3azM1cXRRU2tKTy1mU3BSSUZZenJiaE9zQ2FsWUVxZS1hWEJUaXZyaGJXOWFDekR5M2V0T2lCbDJYVUhyTWROcXBkNURpcDhrdFlkMFBtc3Y0b0xTQnVPaVVkRjRrMWNMQk1OMkZaRjFVdU8tVDFqMW1fcTJtWVNZQklzdGlWOEhxRnlJUFJKRFZzMFhKSS0tX2lORjIxR2NMTGV2bUxRUXBvS1VlZjcwQ1JuT1NkMXdkTjBPa2czOXRPWEFISm02UW5YaXV0WGdaUjdja2JuWHYyUGlUR2RZNlRka3ZTN25jX194TW5nRkxla1Rr?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Manovra 2027, dagli stipendi alle pensioni: cosa cambierà",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOWJQMmFlellrYVd1WS04LTVvV3N4YjBoRWZ6RVpaa21rd05lZm1hX19BekxkUXBrejhESHNOZjlJYndoNW90WUFvQkNOZjZkenVmWTZ3ZFFXWWNxUVIyMldhcFA2MHZTbFJZSnd2MF9zUTk5cTVQd1daRVlmMUFYQjBlWnJMQXhTbXdFRUpoQjlVNWswUURnT2huQnNrZTZndHNmSUNMT21CUlVxUjRwOVp4bmZtd1V5ak82bkYyMk9UZzhLRmtVZDJuZkhHY05KbGVUdTI2dDl4VElNQUg0T1BSSGJGb1BCbGNFeHhBTQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "albqyuj",
+   "cat": "fin",
+   "titolo": "Casa, edilizia e mobilità: le novità della manovra per beni e bollo",
+   "sommario": "Tra le disposizioni della manovra 2027 figurano interventi sui bonus edilizi, sul settore delle costruzioni e l'esenzione dal bollo auto.",
+   "corpo": [
+    "La legge di Bilancio interviene sul settore delle costruzioni definendo nuove disposizioni e novità riguardo ai bonus edilizi, sebbene alcune misure come il condono abbiano registrato un rinvio.",
+    "Sul fronte della mobilità, la manovra prevede l'addio al bollo auto per i veicoli fino a 80 kW, mentre le flotte aziendali rimangono escluse da questa disposizione."
+   ],
+   "fonti": [
+    {
+     "testata": "Donne Geometra",
+     "titolo": "LEGGE DI BILANCIO:BONUS EDILIZI, CONDONO E NUOVE DISPOSIZIONI PER IL SETTORE COSTRUZIONI",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMVlMNjBZTFBIOTYya093aDhuNDl0WVJoZ2dPbFlRU3p6VU84WGI5SXpiT3BKRlZKQlpsbW5PcS1WTE1NNmNjUHBQMmxHUGxtS1hjaERSdTFMWEUweWZkN0NKMlpMa25qN3MtMmgyVHBjdW5sVDJfSjg4cWpSaU1oZmYtZXNITXlKZW5GR0J3ODVIdGRKb2oyaVlFZWc5Q0hzZFBWSTMwcGxIY1hNdWFLOXN6MWRDdU5rcVJiQjM1eXdYejJCV2xFc2p0dTVrNXNRR0tFVEdLUDdOUQ?oc=5"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Manovra, partita rinviata per condono e idroelettrico. Il nodo dei costi",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2JpaVYyd3ExbXFmb2NZTDI5dW5rY21ubDllTWFfd3luVV9zbEtTWGtzSnF2aFBmOEdHLWhrbDRudUxpRDI4bk1WdkNMUklBaHJEWW1ZM2hEU1FTUVZSMjlSOVEwSGdJZkFzSG5YWUUxWkNsTHpCOUlTemFLR1BxWXE0bGVQUUE1dFRVWXZ1VGNRV1VMWE5LckpGWk5xc1dlenc?oc=5"
+    },
+    {
+     "testata": "Motor1.com Italia",
+     "titolo": "Manovra 2027: bollo addio fino a 80 kW, flotte ancora fuori dalla legge",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95eU1QYmFBTGJOMjB1UWliLVFVbmo5WjFJT3BPcXpSTl8yQkp1REFCdU84ZU1Ud002SElHNk0tNUlBN19HSkR2ai1JU0N0ZTNma2pHVlVrSFh4d0ZtYi1YbEhxZzVGNEdiVHFv?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a3qgoop",
+   "cat": "fin",
+   "titolo": "Finanza pubblica e debito: il programma di emissione del MEF e l'esame Ue",
+   "sommario": "Il Tesoro ha pubblicato il programma trimestrale di emissione dei titoli di Stato, mentre l'Italia attende l'esame di aprile sui conti pubblici.",
+   "corpo": [
+    "Il Dipartimento del Tesoro del Ministero dell'Economia e delle Finanze ha reso online il nuovo programma trimestrale di emissione dei titoli di Stato relativo al primo trimestre del 2027.",
+    "Sul fronte macroeconomico, persistono le questioni legate ai conti pubblici e alla mancata uscita dalla procedura di infrazione dell'Unione Europea, con l'Italia che attende l'esame previsto per il mese di aprile."
+   ],
+   "fonti": [
+    {
+     "testata": "Ore12",
+     "titolo": "Conti pubblici: mancata uscita da procedura Ue, Italia all’esame di aprile",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYW9ZeHl6MEkxaEhxUlRPRzlucjhEQ2xBUkVEXzg1eGt4SlptWkY4SHdWelE1dTBQWHFXaE11ckN3bFBIYkxXZFN2NEloS1piYWRkbS1TcHRhR3p6SFRZYzFqLVBnNkVWRlJMWFdfNHZqRU9DRnJ6Z2Z0UjNGTS1OdmtwN1ZCU2dsVUhXX3cxNlNmbVM5Uk5RWmxn?oc=5"
+    },
+    {
+     "testata": "Ministero dell'Economia e delle Finanze",
+     "titolo": "Titoli di Stato: programma trimestrale di emissione - I Trimestre 2027",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWJxMmJCdHc5R1NFSGNobF9VQnJUb0ZURkVRdjgzNjhHQ0Fqd1BnT2lKUVNHNndFNG9PZkF0aXZxSjZUakZQWFdheW9odFRGVWhfYW1GZWhtRFhDaEJDVmRVWmQzeHRIdnhFVTlzM3lOTjM2cmo3SDRNYWJuZWR0OW5XejFtWF9GRlc0NjFxVEdWSHVMUElUWHNjZldpdUUwdEliamZIN2JOZ3VxYzhvdUh6OWxmblRtMm8tT3BlMA?oc=5"
+    },
+    {
+     "testata": "MEF Dipartimento del Tesoro",
+     "titolo": "Debito Pubblico, on line il nuovo programma trimestrale di emissione",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2VKd2M0OFcwT0lna0NHUHdWbnhYa29uc1lrVXRrQ08zV3JKWmR6SmRfVDVnYVNBY2cyaEpZSGx2Vy1CbWhTM2RtTUVaRkxoY2JWbERFRTFvU2lNU1NBNFRvVG5WX3JzbUdWQ29tM2xMR3dEZTZFUHVwNi0wSlNCakJodnpHUnhKdXF6WHNQMjJyc0tp?oc=5"
+    },
+    {
+     "testata": "MEF Dipartimento del Tesoro",
+     "titolo": "Programma Trimestrale di Emissione",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU2pybmhJZmh6enF3Slh4czJYVW8tY2ZQUUtmcnBLSFhwLVZOWU1MYUxrQkw1aWVPR3FsNTRKa2hPbjJfUC1maHBBbV9IaFRnMTdVaFRjdC1YcjVjNDZ2ZlA2alcyYVJQT3hSUkJMN2RCbUNTRGhPaWRTNEdSSnJkUDBqYWo5cUh0ejVLV0hpazF0ZHBCeGhvQTlGOUwwWWhNdS14QS1TaEVwcWc5LU81QVFkUk5CMTdBdXo4b2lNQjM4YkUwN05CTVUwWnhxd0cwa0tTUTR2LW5Oc2M4X20xd3Q5NVJGRUpQR2JVRVZKZTBDNk9lUzNMRQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aiz8ipc",
+   "cat": "gov",
+   "titolo": "Umberto Sirico al vertice della Guardia di Finanza",
+   "sommario": "Il governo ha scelto Umberto Sirico come nuovo comandante generale della Guardia di Finanza in sostituzione di Andrea De Gennaro.",
+   "corpo": [
+    "Il Consiglio dei ministri ha individuato in Umberto Sirico il nuovo comandante generale delle Fiamme Gialle, subentrando così ad Andrea De Gennaro.",
+    "La nomina arriva al termine di una carriera caratterizzata da incarichi di rilievo tra le attività di contrasto all'evasione fiscale e le indagini antimafia."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Guardia di finanza, Sirico al vertice dopo una carriera tra fisco e antimafia",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkwyY3pZS01yQWdLWkdkTnJCb0NfSDFlYTlhbTZDdWxDa2hMQm1aRHhvd290SHVxNmZrRHFMck9WaGtyR2R0bzdPME1ZeWpQZlpCVVhZallDdVpUaUVKaTdXcEdlZm1WazNENXRCZFdUNmlTdWlLN21qdGpURlV3TnFmc0xuRmlrZWJ2Z3BrVlRPdjZMalQxbkhSZm5HYkk0Z2VnYg?oc=5"
+    },
+    {
+     "testata": "Business People",
+     "titolo": "Guardia di Finanza, Umberto Sirico nuovo comandante generale",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSGxUZ2ZBYmNEbXEyWGRfRVRtbkpwV2hhZUg4TzhUZjZyNU1rSmhLSGJZc2pNdVllQVlGTTJlTUctdzgzRnctVEpseXpCY3JwNFIxWWtuMngwcWlaaVJpNWNvRGpZQ3ZyeWpIcXJTUGd4d1Yzc0llTVEzcGxqREFZNjF2XzlRNGhjcElXVVBRZU1iMlFuRndha0xOaHlrYW1HLW9MeWFaNjdfaFdHY0c2dg?oc=5"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "La scelta del governo: Umberto Sirico nuovo comandante della Guardia di Finanza al posto di Andrea De Gennaro",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUFFVYzQ5YkoyUTg4S2JfOG9tOTFWX3hmVE5kbS15VndQLWxBRzJlbTFWbDloTms2Z0xKeGlGWjdUQWZmNDIyLUNRQXY5d09GMWVHaGF2ZGNyQ0Ytc1h1M2FVVF9wQjVybTB1WmlxLUhmdk5OWnMwQzVVa3Qza0xROXphbVdKM0t5MkVXZ043SGlaWVhIbmdVUWZB?oc=5"
+    },
+    {
+     "testata": "Open",
+     "titolo": "Guardia di Finanza, Umberto Sirico nominato comandante generale: chi è il successore di Andrea De Gennaro",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTRTa1ptLXFHMWR5M2RwREpwdXEwb29UdjltUTNEcTF0MkNHOFNOei1KZXRCNEFfeExicE5nOXlWNlBERng4b0VGSTBUWGFCUjdyU0NDR1dqcmlNZUZHZERtVk55T2xPbGVCY1pObkg5RTdramlMZFV0SmVma2tMSkVXWTZlZUw0cUloajBKLW1pRTNNa1NRLUV1VF83cDNuTUE?oc=5"
+    },
+    {
+     "testata": "Euroborsa",
+     "titolo": "Umberto Sirico alla guida della Guardia di Finanza, dalle investigazioni antimafia al vertice delle Fiamme Gialle",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ0M2T3Nra0tjR0dyNmJuUTl0aDRuOXNfSTczRGpvMDNuYjRhWGhuV2VNWEpZWUlhc0ZzdTdWdlpnZnNnOFJoU2d2Sm1NRmFpZHUyNEhqZEZSSGhhSmlrMF9PN29nb3c?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aqyjab8",
+   "cat": "gov",
+   "titolo": "Tensioni geopolitiche su Cuba: la posizione degli Stati Uniti e le divisioni nell'Unione Europea",
+   "sommario": "Le iniziative di Washington nei confronti di Cuba provocano reazioni politiche internazionali e spaccature diplomatiche in Europa.",
+   "corpo": [
+    "Le mosse e i raid attribuiti all'amministrazione statunitense guidata da Donald Trump nei confronti di Cuba continuano a suscitare reazioni a livello internazionale, con l'obiettivo di esercitare pressioni sul regime e inviare messaggi anche a Pechino.",
+    "La situazione ha creato divisioni all'interno dell'Unione Europea: una dichiarazione congiunta è stata sottoscritta da 26 Paesi dopo che la Slovacchia ha bloccato il testo comune, mentre nel frattempo si registrano prese di posizione contrarie da parte di forze politiche e proteste."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Ecco perché Trump vuole piegare Cuba, il messaggio al regime (e a Pechino)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0E5WUdNOEtoM2NfNkgxMU54dVg3WHFKNjd2V2labEdqME5hTzNrWGVFMDQ2TnhmaXpxYm8wdWJpTkV0Ni1xY05iLW5GTmFiSEF5ZUk0UllWYl9fMUFIYldMQ2hXUkZuSWlEcmxYbzk2cnFJb2RCVGY0Y0M5YjFZMUV0YjXSAYoBQVVfeXFMTVNhRHUzMTcydXpLRVk2dE1fOUFXZnM0Ulo0ZjRuYi1lQW5STGt3dHFHYzFhVW82d01PQlg3RHBmSVVCVnQ1cXZLNDZscnVoNDNjS1hab3VMZ2ZTU293OHY0a3owZmV2TE83aTN2RmFCXzl5bVVCUks4My04MVlfZlBtUU9qUy04SF93?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Cuba, UE chiede moderazione: Slovacchia dice no, dichiarazione a 26",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0VxRWJMLVVxY0F1b2ltaGc2Q2hfR0lHWGtXdDBSODBEWlRJa0xrcnFFQzBMazdXMzFTbmQ1ZWNuWGFRYV9fRlpSbTBxNnpheDlqQkstdTdPZnBrT213aExBYjFmNUtBTTJTV042M2VIUHlXRFpYVVY3bGdPTjhFWFdwTnhnS0UyUC1HQjUxMXNTNkYtR002Wk1LM3lNQ2plR3k2NmJB?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Europa in piazza contro i raid USA su L'Avana e in difesa di Cuba",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkFEWlh5RjJldUlCVlBPWG5vUWRMNTJKWlQ5UkttZ3E3VzVNTHB3YVZadElLckMwYmFndV9raG9rUHVhVS1nRERKNjFsRnN2VFZjUDJOakxmYVgteWhWMDd0c3drN1RIS1lQbk01MVhQZ29od0ZMWTdXaHBtUVBvOEFTc3RRMHgwZDFEVFNXRGVWUGdreEtxeTdydF9ReTFy?oc=5"
+    },
+    {
+     "testata": "Vietnam.vn",
+     "titolo": "Il Partito Democratico si sta preparando ad agire per impedire agli Stati Uniti di continuare gli attacchi contro Cuba.",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWg5RmJGT1ZSa3RIVmJkek5HZUQ5cGpFV1hZYXQtalRuTXpwQlRhZXFnSWpDZzQ1QWJDUnlEamQtbWYtRnByVW9xb1BWcHFWMjJPRG9DR0wxbDdxUTA2NUpsMGpFOTQycUQ5cU84Tnlsb1hHVzFJQ3ZnM2tJR3dGTmNwUGJsQWt3NWtTODJGQUdmZw?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Cuba: Dem promettono battaglia a Trump in Congresso, l'UE si divide",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMjBXZ3BJMk9EU2VFNFNCZVdVN2RVX0t3RGFtTkdWODZQR25hbEd1VDFmLWVBMWdoU002el84Vm93TnAtR3ZaaGtFdktVMmJTMHlXXzZXMGxuOGRic3N1SmFsbFVKVVN5bHhIaTNTRHMyUFB1VnEtLVhYWHhldmlEcUtSUVNlQkR5dUREX2lTOG03cGhJNFA5ZDdqWHNlX3VDUl9zY3ZLZW9BV2pEbVdVU3hhTWdoZTByTG9qRW5wNnhQUzg?oc=5"
+    },
+    {
+     "testata": "Notizie Geopolitiche",
+     "titolo": "Il premier slovacco Fico blocca l’Ue sul raid Usa all’Avana: la dichiarazione firmata da 26 Paesi su 27",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOEJfRm5nRTBjbnlQMnhSbzVrRTZIWjJlcmJLZXhWY2FXaHhTWktoZ3RicVhQdTgxYmJLOXNOSFpsYzdHRmV0TlRja1Y4WnVxMzc5azgyOEJTMEh6a2ZvOGthb3dJLTBCa0N6RmEtN21qa0ppR2RNMEptM0g2SjByRjRuZVlpYWNQT3VwSkhBeUZCOVpJODRleHI4UmkyM1lma0hKYk41TnpGazB5OHNaaUtQUmdiazROaDVIOXg1WW1IM3JLVjNQb25NM0NDWlFJTV9B?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "ax167dy",
+   "cat": "gov",
+   "titolo": "Ucraina: intesa di governo in Italia sugli aiuti a Kiev fino al 2027",
+   "sommario": "Raggiunto l'accordo all'interno della maggioranza di governo in merito alla durata del sostegno economico e militare all'Ucraina.",
+   "corpo": [
+    "Sul fronte della politica estera e degli impegni internazionali dell'Italia, è stata trovata un'intesa politica tra i leader della maggioranza di governo, in particolare tra la presidente del Consiglio Giorgia Meloni e il vicepremier Matteo Salvini.",
+    "L'accordo prevede il via libera definitivo al prolungamento degli aiuti finanziari e materiali destinati a Kiev per l'intero arco del 2027."
+   ],
+   "fonti": [
+    {
+     "testata": "il Giornale",
+     "titolo": "Via libera agli aiuti per Kiev per tutto il 2027. L’intesa Meloni-Salvini sui tempi",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEVrQmc2MFNlS0UxdXNjY0llWFk5eU55TWdpNFpTeWd4MUdUbXFZVFBJcnZ1VkQ1Q0lsbHIzSW1qbFc2a3FSUy1QQXlhcVRvQzFKNzN1QkFwOTJodXlnMWlTcm5YVHRiNDR1WTV4TkhTZi1MWC11VHZGREhqNjRHVFJRQi13aGpDQ2xkTWNJbTA1RFFCQnBKck95SzNKSjdDU3duQ0FJUkZyRkZZbEdpdnk2N0tfTWJNOHZNSkVR?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "agvykgi",
+   "cat": "gov",
+   "titolo": "Manovra 2027 e salari reali: via libera del Senato e dati critici per l'Italia",
+   "sommario": "Il Senato ha approvato definitivamente la legge di bilancio, mentre emergono dati negativi sul potere d'acquisto dei lavoratori italiani.",
+   "corpo": [
+    "Il Senato ha votato il via libera definitivo alla manovra economica per il 2027, che è stata al centro del dibattito politico e di una stretta interlocuzione parlamentare caratterizzata anche dalle richieste delle opposizioni.",
+    "Mentre si definiscono i dettagli contabili, un'analisi legata ai salari reali in Europa per il 2027 colloca l'Italia all'ultimo posto della classifica, evidenziando una tendenza alla decrescita delle retribuzioni rispetto al resto del continente."
+   ],
+   "fonti": [
+    {
+     "testata": "Euronews.com",
+     "titolo": "Manovra 2027, via libera definitivo del Senato: tutte le novità",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0U5eWw3ZmRud2ZiWEhUUDNsT3lvNUZuR09fdnlGSHFXLWdjU3R5OVgzN1NJQWR1ODYxVDBscmQ0RnFMcFRFazRJQUlOYURuX1BQRk1QRTEzWTVxME5YbkIwNkRpUnNLYlhqSGJLZFBmNDJNdFJjYUs3bjgtZmtzd3VRckVROHNaOVd2STVwU2ZXNHJCMDh4YmE2UjAyb0RoYTV3Y21xTHh6SWY2YTg0OElWbllDOFpyM1g2YW9VQTFhMG8?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Salari reali in Europa nel 2027: l'Italia è ultima, in decrescita",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDZGcUxuNGNVaHV1aUZtSGdHMTNQaHhRZjZ2TGU0Vk1ET1lXRk5KTkE4TWZ3MFBBekVaUGQxMzhhQkRJbEJ4eE4yZzZlR3JvWUlTZEZWNXJJU01UZnJmWm0xZFBCVUNSNGlyNnktUG9TQkFIR2xlRGlaY2ZmRVBtdEhYQktPNm1nbS1MTlMxV3FhbzJNVG5qQjFOZ0lFbWZBMWdSQVFVQlBsVl8wT3pV?oc=5"
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "Le opposizioni unite per 18 emendamenti: «Nessuna fiducia sulla manovra»",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHhJeGtFTHpQQlh5ZEtRajlMMkVhNDgxWHc5RllaWG9sUnhzZGNhTUxoWHI1MjdEek5sV3JCVG1XX1N2V21KVS15NGpEbWtaU3A5LU9qVUE5ZmhVYVBCS1VXLTNGQnk5QlpzQmdfU2pTU1pXUFdEQXBOdmwzM0ExbWstQmlNTFIzQnJaZlNMM29jcnJQTWNV?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "ayvx95",
+   "cat": "gov",
+   "titolo": "Politiche commerciali e dazi: rimborsi per l'automotive e contenziosi internazionali",
+   "sommario": "Le controversie doganali registrano sviluppi tra Stati Uniti, Canada e Asia, con impatti sui mercati e rimborsi miliardari per il settore auto.",
+   "corpo": [
+    "Il settore industriale e automobilistico registra importanti novità finanziarie, con i colossi Ford e GM che hanno incassato un maxi-rimborso pari a 1,8 miliardi di dollari relativo ai dazi imposti in precedenza dall'amministrazione Trump.",
+    "Sul fronte commerciale internazionale, intanto, si valutano possibili cambi di rotta normativi da parte degli Stati Uniti riguardo alle auto di provenienza cinese, mentre continuano le dispute globali e i controlli doganali, come quelli avviati dall'India su partite di concentrato di Scotch whisky."
+   ],
+   "fonti": [
+    {
+     "testata": "Vinetur",
+     "titolo": "L’India dichiara di aver esaminato 93 partite di concentrato di Scotch whisky nella disputa sui dazi",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JvVHFQSEdZUkFSdU1CTjIzSHV0a3F1MGU1TmtWOFBVYUV0UWMwZERnbkFPVERBbTktM3lzVlduQnU1V3JCeGFCa0FqSDVNaTFvaEhaUHpVY3BlRFFHcmxPYTRNRTlPdmlhUTFrMHVRVjJ2UURWa1hkcXUwaUpwcGExU2xQcEwyTnh3ZWVJa0FLeVNERGhUS2VFRzlDUGRyMnZHSTFuTTBUTjFNdTVhTTBMLVJIT2hEbGU3S2Fac2dXVk9XZlNCZNIBzgFBVV95cUxPRlB6MUVuWjc1YTNZZGE5LV9ZMnhWRHBKbEMyb2hQT2R3ZURvdHZ5ZUUtREJ4UHdva19yR3hBQ2phbURYSFR6eUw3a1VOTVBzd182clhPbVVSVUlTeDdMdzd6TXc5S3lJNUlqYU1GWjVaSWZWLWstTVpydFVOLWRxdHhiNlhmMXYyOW1wRS16aEdEY3hYc3lKTTFLZVdtVWVYdGdESElQNDAxMWxsTkRfSXlOWHpZUEpEd01Ib3RIZi1LWTlDYWJOZGoxU0JEUQ?oc=5"
+    },
+    {
+     "testata": "Motor1.com Italia",
+     "titolo": "Auto cinesi negli USA? Trump potrebbe fare dietrofront",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PNDlsbVBMYWsxQ3RPSDBub2xKakNQbVM2ZG51dmctOVlxbC1XNV84RFJSOU1VSzczYnVPNTBUUjliYXM5YVM3RktQZ2hZaENQdTE2YnRWZU9xNTlVRC1lc25oTDA4Q3dYT1VwSFBQOV8?oc=5"
+    },
+    {
+     "testata": "Automoto.it",
+     "titolo": "Ford e GM incassano 1,8 miliardi di dollari: maxi-rimborso sui dazi imposti da Trump",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWZvRUhuaWg1SkV6Ylh1Uzl0Y3dGSER6Y014WFc3QXloTmhXeDhkU202YnE5NHNfblV6c3hZSll3c2RzcFpGM0s3S244TG5EcmNPOFFBTXZ3VU9ubFROdzB1d1hDS1BjRDNEc19uSzZxT2tMbm9EdTRPQTZibnVkRFlOQTJkSzRBc0NtUmNlS09jcE0zMlh6XzdZVHlSaGFEUkNLOHNZMlBKal8zREpyeDAtZERqQjJD?oc=5"
+    },
+    {
+     "testata": "Howl.Link",
+     "titolo": "Auto, USA e Canada alla prova dei dazi: in gioco il futuro dell’industria nordamericana",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BcUh6NVc5Rk04TjM5S052UHJ1R2JVMDdEY0xjdGItZzlYR2ptMndEeVFDRVRWTmIyLS0w?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aynlvo4",
+   "cat": "corp",
+   "titolo": "Antitrust: maxi-multa da 218 milioni per il cartello dei cavi in rame",
+   "sommario": "L'Autorità ha sanzionato diversi produttori per un'intesa restrittiva della concorrenza durata venticinque anni, mentre Prysmian ottiene l'immunità.",
+   "corpo": [
+    "L'Antitrust ha irrogato sanzioni per complessivi 218 milioni di euro nei confronti di vari produttori di cavi in rame e dell'associazione Anie-Aice, a conclusione di un'istruttoria che ha accertato l'esistenza di un cartello segreto e di un'intesa anticoncorrenziale protrattasi per un quarto di secolo.",
+    "Tra le aziende coinvolte, Prysmian ha beneficiato dell'immunità evitando la sanzione pecuniaria. Di contro, altri operatori del settore subiscono pesanti contraccolpi: IRCE, colpita da una sanzione di 22,7 milioni di euro, ha già annunciato un ricorso al TAR dichiarandosi estranea alle condotte contestate, registrando contestualmente forti vendite negative in Borsa."
+   ],
+   "fonti": [
+    {
+     "testata": "ItalyPost",
+     "titolo": "Cavi, 25 anni senza concorrenza. Dall’Antitrust multe per 218 milioni",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3kxZUhCY28tMDZ3OXRibWFGOV80M29IamVRVzRsOGpMZElWaG5yNndFM1JyU3VzdV9LWEFSMmxKQ09HTUN5Wm51UjB3Wkg4ZTlLQkcwZjJUdTVmLWx6d1ZDS0txNWU2cGJuWEpCU1pfeWhUNDU3OHV2YXJxQWMtSUJMRmxTb3daQ1ZLeklfTFJua3hnSlE2YUI5ZTlQSDlJZ0RSeWpVWVhyUVhXbzhRc0tUaVF6dDA?oc=5"
+    },
+    {
+     "testata": "TradingView",
+     "titolo": "Multa Antitrust da 218 mln a produttori cavi rame per cartello, immunità per Prysmian",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fOExURzh0RWF1UXAyWGd0bDBIRkltQk9lamFGZk1DQy1DdWlIelVBZVBfQWlQcl9DX0d6b0hVSlByTVFVS1lqcTZRWlpLb1lpZHNici1qN2dsWEtqeWk1QzMwYzZEblhSdXpHQXc0Q0hwSWM2OG1v?oc=5"
+    },
+    {
+     "testata": "Staffetta Quotidiana",
+     "titolo": "Antitrust, multe per 218 mln ai big dei cavi in rame",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93cG9FWFZFUjRBMk1LSWpYeHNZMHdjZzlVVDhmTXhTNW45a2Z2dXlPQy12WFdHQjNLaTBpbi0zNnlFS0xEUF9HWlRKek1RNFc3SU84dlhZUW9KTjl2cTlCeFNVNzZQZw?oc=5"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "IRCE annuncia ricorso al TAR contro la multa Antitrust da 22,7 milioni: estranei alle condotte",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNk9ZSlhfWW9sTlh0bTNUTHU5RGRNY2I2c183RVFHN093QW5NUUhZQWRLM2hvUnNiOEJONzQ1LTFLMV8wdGNsOW1jOHJteENHckdXLUpNbHdGbnpHWXBrTU52WV9nNmV1dEZJZktzNGxqc2tDNnhrYmRmZy1XdTlJa1pHcTBQQkd4bVlSM2l3SlNoREE1RmxCZzRramtMWFRCaUNiQmNrMmtZMFBkZDhJQm81QWNQd2NIam9ZdE1FcnJvT2xSdUdscGY2dXNVVU9hMWVwTA?oc=5"
+    },
+    {
+     "testata": "Traderlink",
+     "titolo": "IRCE crolla in Borsa dopo la multa Antitrust per il cartello dei cavi in rame",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1ZZRWRwcXZRSjJzX05TRlJ4bmVNUTA0angyZVVNTEJIWkpHMmo5VFhrNmJIVW5yX2w2bWs0bThRSXVzVGZ6RXljdGNkazRILVdfTTRMVGRZMDY0TWM1bmFNVU5EeURvMVR5Q19VeHpRQmJOOTJhb0JYaTAwd01rZ3Jmc0ZBQnl4UW5PXzAyM180OFhQQ3NGcnRhMkhPdnkzMkFQNnMzanlTMnc?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Prysmian evita una sanzione in un caso di intesa anticoncorrenziale in Italia",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZTAzV3J4QzhpZk5ydzRianBKeVNRWFp5dnNDVGF4UlpOWkN2YU5kdF90LXpjZ2FYV2JiZE5pVVJ1RzlpLUFOOUhoVHV5TTlaMXY5VEdVVTZLTlhTVjJiMUlxek11WFFPdWdBZHROcC1UZW16M21KOENtbTdlbktnV1hFY1p2X1ptNTVZcEtKVlVCWkpRTk9KYVU0X2toOHM4WFM0cVBOTF9ieHlvQ0t4UTk0M3V5Z21jbXVBUEFvT2ZoR2pTa2IzdEJLR2Q?oc=5"
+    },
+    {
+     "testata": "Messaggero Marittimo",
+     "titolo": "Antitrust, 218 milioni di sanzioni per il cartello dei cavi elettrici. Immunità per Prysmian",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa25oelUxWk5CVUlac0FNb0JWRjZKUVNNQWxObUxDZ2lGQ2hLZjl2VGZiZGFCOTlkaHMxYWRsR1NLRlU2UlFqSVZQcE1IREctVWxlZjJLRG43emdBOUtILTZiY29icC1yYjdFUFJneFhLR1dVYUt1X19Xa1lVR2NZNEtTWWxSM3ZtUlJZaUw3Wi1mV1dmcTc5WmZvUThvNEVDSWhMY2tDeUFSOGF3UFFCeEI0eElYY1Y4MDJXenlSZjJDR19r?oc=5"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Multa Antitrust da 218 million a produttori cavi rame per cartello, immunità per Prysmian Da Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdG0zWnR1aTdZT2YxU0NqaXc0YmI2Q1N6WlVJa1pOdzBTTGtIY3B4d0FQN3F0VTl2bDZPUk5XZ3U5X0Y2V2gzQkR0aWttdERxc0NQY3phaWZ3dVRvWHFFMnJZU2otSG5RMFlVTGx1R1BWSVdBU1dHUl9KbHNsWVRZeEdKT2I0R0NCRnJrT1FDVWljeE5TRUMwZVdfWFlHZ2Q1eVBJdDhlQTVEYmhqUkJQUXEzYmtPLV9oOU1UWkx2MnlteGRNRlFWNWlGbV9fY3Y4ak9RcVYwa0NlOUNX?oc=5"
+    },
+    {
+     "testata": "Startmag",
+     "titolo": "Il cartello dei cavi in rame: Prysmian parla e si salva, gli altri pagano 218 milioni",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnpzSlJvelJkUXhzYTFmRXRIXzB6OUJHbFRNdzFGQnBDblh3UFdMcl9jaV9iQS1jMXBqMHQzTklrak9OM2M3VFNNcDVfVUVET3JKeUFxR0k5SDZvdTZGSVZETTJPaTAyU3FrVXg0V3Bjb3FELWQ5V0JSNVNqQmRiRzdhaC1BVkJObU44OW5lS0hBZU1lbUc1cEJBWHFSTVdKbXJBRmFrMGxnZE5HLURCV3hQcGdWZllY?oc=5"
+    },
+    {
+     "testata": "Milano Finanza",
+     "titolo": "Antitrust, maxi-multa da 218 milioni ai produttori di cavi: scoperto un cartello sui prezzi",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWlBaN29LTDJvek9oUXNFSkw1U2NmcUdIMjQyRFhQSmxMWVc4Q09pUktsbmx4bWtLa21PaWFrbmtlQnlfalEzSXVaTVpESGV5QXlGRmVmR2VXMHBKUnhLOVVlVkpra0I3MWZScEY0amtXeE0zQVZyTVRhdmJweUx3WGZ6dW9ENG5GNHhmNzJBbzBlX0pIRndTVnNEWkE4dXdXcms0UVdQUEoxd005WFJ0OXJqMHFoeWZUaU5PaGpOaE1SNmN6eFFHUHBoRHo1Rm9kTG5VUg?oc=5"
+    },
+    {
+     "testata": "StartupItalia",
+     "titolo": "L'Antitrust multa per quasi 218 milioni di euro i produttori di cavi in rame. «L’Autorità ha accertato un’intesa segreta",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LYWVDVmNneEczSEEtY0dQOFZYX19BWWxpZTRfS3VyMHpSNi0ybmZvcDI5QllhbmdRM2FqVThBVldEbHZZaTJLVHU2Ui1PVDN4Z1djWU0yc0doOF92dFZ5WHpVM25sVkZScngwRGtic0Y5WHlBMGRNeVp3?oc=5"
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Antitrust accerta intesa restrittiva della concorrenza e sanziona produttori cavi in rame",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkNqcHhOY1prWWJlQWhxaGkzWThCM0VtQ194ZmtVMFNxcHJIemJzQ2VtbEpDaVFjNm0wSXJLc0J0SWZlbU1LNUsyT2hNODNpQ1ZDX2VGa2dOUXRuVU1oUEVCVFVYTTk1VVZGTWJiMng3NnI3NjJIME9GNTZybUJoSElTcHQ3NElYdkJEVVhLLVpFQXdJOE9aMkM2elV0M1JON2ZtZDZJVVZkaVpMVkp4NXlnVnBTbEZsbm5qWHlXcUVadC1UNGt0NG1PdnBpcWNTLWZBUA?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Antitrust: multa da 218 milioni a produttori di cavi in rame e Anie-Aice per cartello",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEIxWE1OeUVqcVFjMjV2QW1ScUdScU9KVjR3SGQydnE1UWR6T1luNUxVMVNpWHFVVlNRQUcwaUNGU3BOQkU1TlVtRndQam55QW9hZ1FqRXJfTmIxbnlMUHdnaV82b0FlNFQzZTdlZXJkUi1zNndOT2dadHZSUFZ5Y0ZGejdfYnZBaFBEcm9hbkh3STJsekZKNXh4djdYYnNSOHV2OHlzN3F0QQ?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Competition authorities: 218 million fine imposed on copper cable manufacturers and Anie-Aice for cartel activity",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVJ5SGltRFRVVUpwNkxXeFRSeWZ2cGxaQ0NOS2ZCQlFma015QXJDT3RxWjhrakd2dTIwdmdzMEVZRU5CX1I2Y3BuNGZ4SnR1SVJEUUtmSnlEMklXTFY1M3VUb2JrbGIyVzNiQnU0VVgwcUZHTUNMWml2OEdLSGpLUG40SFJfVFNDV1prYmJpbDVNSVk5TmpvOEhSYlNvRGxSSEdrUWNHTm96eGtncjNZRFlMZ2NncU1zME41R09aSTJnZGVUd01sU180LXJ1NThHSnpN?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "aweunop",
+   "cat": "corp",
+   "titolo": "Officina Stellare acquisisce ICS Technologies per 37 milioni",
+   "sommario": "L'azienda espande il proprio posizionamento strategico nella difesa marittima rilevando il 100% della società.",
+   "corpo": [
+    "Operazione di finanza straordinaria per Officina Stellare, che ha finalizzato l'acquisizione dell'intero capitale di ICS Technologies.",
+    "Il valore complessivo della transazione economica si attesta sui 37 milioni di euro, un investimento mirato a rafforzare la presenza dell'acquirente nel settore della difesa marittima."
+   ],
+   "fonti": [
+    {
+     "testata": "Vivere San Benedetto",
+     "titolo": "Officina Stellare acquisisce ICS Technologies: operazione da 37 milioni di euro",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGlFQmw0STdkdDBlN2JLQndfbVlSalJ3ZlBJeV9qVGpTS0N6dnNMbTU5ejVXVy1oMzJXY0VPZC1lYVNDYzBBWE11MF9LS25CTU1wd1Jucml1VVc1Zl94ck5iTG1NRDdqS3NhU1BDTzl3T1pjV0cxSVBoTWYyLU14MU0xaV82QjM4QkVTSEJDcXhiS25GMmdnV1RwazRSVW9ZYzEzUEdWaFgtSWtJZU9WNXZ3VVVWQ0FGQUdENUNkc0ttYWpQOFVWNTRYcw?oc=5"
+    },
+    {
+     "testata": "Shipmag",
+     "titolo": "Officina Stellare cresce nella difesa marittima e acquisisce il 100% di Ics Technologies",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWlIR2UwNXZTa3FTbEtLODUzZWYwc0FDeUVYNFlyNXNrQXhRNDA3OTRiQUw5NWlUVlVjREJOZUY0b2RqWWtDNU92RDk4V0ZpMk9nZFRwd0t6SC1OdlNoLWhPeWxNWTNoaEJBZi1lZEN2ZzlXNjJGcTNXUzRXaGg1TEhQQTRGMlNjbml3Z3pXaWFMVGxnZXBFc3Q1amlwdGRqWmljbW9aaW10MERBVHViMQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "ambk5zc",
+   "cat": "corp",
+   "titolo": "Trasparenza cripto: Bankitalia e Consob informano il Fisco",
+   "sommario": "Al via la comunicazione istituzionale degli operatori del settore autorizzati direttamente alle autorità fiscali.",
+   "corpo": [
+    "Sul fronte della regolamentazione delle cripto-attività, si registrano importanti novità in materia di controlli e trasparenza finanziaria.",
+    "Banca d'Italia e la Consob hanno infatti avviato le comunicazioni ufficiali destinate all'amministrazione fiscale, trasmettendo l'elenco aggiornato degli operatori autorizzati a operare nel settore."
+   ],
+   "fonti": [
+    {
+     "testata": "QuotidianoPiù",
+     "titolo": "Cripto-attività: Bankitalia e CONSOB comunicano al Fisco gli operatori autorizzati",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdndxendlalBmMkhGS21JdlRtMGdHaWQySnQwYVRqVDF4aGZBOUh6c0lMakVKSm1taEh3bk1CbXpESzZWQzFlSjBRRXYyRk9ZQzRmdnp2RUFjS2M2WkhZSWk0N1o5Wjd2UzktcnMxVzRxZ3ZjUmZpM0hKLVlWMXBxcWpUcldWemthbnV3SjdQM2x1SkwyMDFNTk12cEdDcVk0R0J1MWZpanVMT0gyYmEwenkwSVk4MF90RmdlNURoNVFvODAzNVQtSw?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "awa2oxa",
+   "cat": "corp",
+   "titolo": "Antitrust Corea del Sud blocca l'operazione Naver-Dunamu",
+   "sommario": "L'autorità garante della concorrenza asiatica ha fermato ufficialmente il progetto di acquisizione.",
+   "corpo": [
+    "Si registrano stop istituzionali nei mercati internazionali per quanto riguarda le operazioni di aggregazione nel settore tecnologico e digitale.",
+    "Le fonti riferiscono che l'autorità antitrust della Corea del Sud ha deciso di bloccare formalmente l'acquisizione di Dunamu da parte di Naver."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "L'autorità antitrust della Corea del Sud blocca l'acquisizione di Dunamu da parte di Naver",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjF0TTdKUVpyN3lXekRMRUh3Tjl4Q283Tmt2d2s3eXppS1dRWG05TC01X2J3TzJpczJPQm5oLXE3SXlDNFQ0XzNYaE44bk9UMnhzV0N1Uk1RbEUyWE1jV0pVak10dXFjS3hTNVFzZ2ZRUDl2N3NfZlQyWENwcWg3Q2FGczZRaTBaR0FjeVd0TW5ESjVSRkg4eko3b1JBalJMTlBNdGpLVUhZbnJqaWRNQ0kwZU8yNk5BVFRpbzNPcmQ4OVBUdkZ5eFJYZjRXSm9DbXQ5NHFhajczcm1VX0E?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
+  {
+   "id": "a8nq5lo",
+   "cat": "corp",
+   "titolo": "Proofpoint finalizza l'acquisizione di Varonis da 6,3 miliardi",
+   "sommario": "Completata la maxi-operazione di M&A nel settore tecnologico assistita da advisor legali.",
+   "corpo": [
+    "Nel panorama delle grandi operazioni di finanza straordinaria internazionale, si registra la chiusura della transazione tra Proofpoint e Varonis.",
+    "L'operazione, che vede coinvolti i vertici societari e la consulenza di advisor come Sterlington per il CEO di Varonis, si basa su un valore complessivo pari a 6,3 miliardi di dollari."
+   ],
+   "fonti": [
+    {
+     "testata": "01net",
+     "titolo": "Sterlington Advises Varonis CEO on $6.3 Billion Acquisition by Proofpoint",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZExZRVZBS1ZBTndsTXdRLTM5dDNadzZjZG9XcjFDMVBNQUV5SWFSRVp5eTF6c0NKc3l1U0JzUVF6WHhiejZkR2hlcG50VXNnZVZ5S2d3UzVKcmNXejVTQnRGQzFvdmYtUS1HZmNzTXVJUUlfVnZtbUY4bmttZ2RWV3ZBbVF5YnNoUk1XM0ZRTTFVYTlLcnlKV2d3?oc=5"
+    },
+    {
+     "testata": "ChannelCity",
+     "titolo": "Proofpoint completa l’acquisizione di Varonis",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSW1obkY4SFN0eDFKaHNjRXRwOFdZeVd4NTIyMGhfQ2xhbEhYd1c5ZlNLYzN2MmU2WEZXN2pCNm4zV3FTazNpYjhaV3NDZkg2T196cjRtN09nVkJTLVM0RmNOc0c1cXQxZFRWbXZGV3N0NGJrS1gwT0drZTM4NC1RT29mV3FMNFNydWZPRGdNSmVGQQ?oc=5"
+    }
+   ],
+   "data": "2026-12-30T06:19:47.294Z"
+  },
   {
    "id": "a2o4tvi",
    "cat": "geo",
@@ -1764,761 +2780,6 @@
     }
    ],
    "data": "2026-12-28T06:25:59.230Z"
-  },
-  {
-   "id": "a7sa8o5",
-   "cat": "geo",
-   "titolo": "Medio Oriente: raid israeliano uccide il capo di stato maggiore di Hezbollah",
-   "sommario": "Un attacco aereo israeliano vicino a Beirut ha eliminato il capo di stato maggiore di Hezbollah, Bilal Abu Issa, minacciando la fragile tregua in Libano.",
-   "corpo": [
-    "Le forze armate israeliane hanno confermato di aver compiuto un raid mirato nei pressi di Beirut che ha provocato la morte di Bilal Abu Issa, descritto come il capo di stato maggiore di Hezbollah. Secondo la versione di Israele, l'operazione si è resa necessaria per neutralizzare una minaccia imminente.",
-    "L'azione militare rischia di compromettere ulteriormente il già fragile accordo di cessate il fuoco in territorio libanese. Nel frattempo, i sostenitori di Hezbollah hanno avviato proteste e sit-in di forte impatto, culminati nella sospensione di decine di voli presso l'aeroporto della capitale a causa del blocco delle strade di accesso."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
-    },
-    {
-     "testata": "BBC World",
-     "titolo": "Hezbollah's top military commander killed in Israeli air strike",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
-     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "al49n7x",
-   "cat": "geo",
-   "titolo": "Tensioni crescenti in Ucraina: nuovi raid russi e violazioni dello spazio aereo Nato",
-   "sommario": "Allo scadere della tregua natalizia, Mosca intensifica i bombardamenti e l'Onu denuncia l'impatto sui civili, mentre Polonia e Finlandia segnalano sconfinamenti di droni e missili.",
-   "corpo": [
-    "Nonostante la tregua osservata durante le festività natalizie, il conflitto in Ucraina registra una nuova e intensa ondata di bombardamenti da parte russa. Il presidente ucraino Volodymyr Zelensky ha avvertito che Mosca starebbe preparando un attacco massiccio in vista di fine anno, confermando le stime dell'Onu secondo cui le azioni del Cremlino continuano a colpire duramente la popolazione civile.",
-    "La situazione sul campo continua a preoccupare i Paesi occidentali e l'Alleanza Atlantica. Le autorità di Polonia e Finlandia hanno infatti denunciato recenti violazioni dei rispettivi spazi aerei causate dal passaggio di droni e missili russi, alimentando i timori di una possibile estensione del conflitto al di fuori dei confini ucraini."
-   ],
-   "fonti": [
-    {
-     "testata": "La Stampa",
-     "titolo": "La tregua usata per logorare. Mosca non cerca la de-escalation e misura la tolleranza della Nato",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTkg1T2g1V0xmaHRudnVkUnd3RS1oVnBURGhIcnNaejNqTW05YzJXaU1CLWY4Qkw5SFl1VldrXzdpQm1POWd2aVBNVHM0YzVmMkNoS2VkUkY4OWtBYVJybzFwMElVY3VGUExrNkxzUm1JTVJrZlphVmZFb2VmTEZrV1h4dTNvY1hGQjNKc3pNeGlnSUZVcHhmMmxCSXQ1aEs5TVAzc1F1N2Q2dkp6RzMzYlp3ZzQtcnQ1eWN1cTF0RjhFSWRqVmd6VFV1bl9NYzdweVgxaFdTR1VENUNGWWs0clpXNVphc2c?oc=5"
-    },
-    {
-     "testata": "RaiNews",
-     "titolo": "Allarme raid in Ucraina prima di Capodanno. Sconfina un drone russo in Polonia",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaGQwTUcyWngyT1NqUWlhRHp4ZlpGbGpxa2UwSkh5RnpkN2xDb2JwX29iZDZTSENzWGhhQkt3ZlpjQU5pZUhTRndwbWN6cC0zM3ZsLWpZaS1Nd09lbEN4MnpKQzF0Vjh2LXpFVjlpQ056QVlrNGxRRVJVNnR6cUJYUHQ1MUk1S2dtVERoT05MYktWMG5nOFdac0cxTS1vOVFBalBIN0pjN3hYZGtHZTRJZ2xMTHFjd3pweGd6MnhId3IzZFQzcV9NYXd3Q1RZUTNOejZjTkVWSTE3b0h6Nm1pcWMtZ2FNWlcyYWR6UtIB8gFBVV95cUxPdkp0ZVFna3UzMXVhV083dHgtd1p5c3JfUnNad3lrOW5MRlNJYmNlWHJlX0thTzM0dGpOVVd4blpubTY4bDRoMDRuZUxDT2tTOUpKSWhoVGhkZEstWEFmYWprU3Z1REZvVWwyaExqTmJLTWQ3aDBDYThxUHNDNnRiLS1UQUhyaTBPT0xXMnJWaHZsYVM2RF9qaUNCcTltZ1BaMWN6WmNkVEdTZzRKUVQtdHVtR1owcVRtY1B6cGdKb0pUajVXa20xMUJndDRQbk1NaGhvVG1yLThIcDQ0ak1hRkpUNlEySi1YQmlvR293Snppdw?oc=5"
-    },
-    {
-     "testata": "La Stampa",
-     "titolo": "Ancora missili russi dopo la tregua Natale. Zelensky: “Mosca prepara un attacco massiccio”",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc05CZzdiY2U0eTVVZU5MOVpvQnRfeDJ1QXJleDFickFMRUk0azZvcGQzbGcyLXhBMHp1YmRuQ3RmYVpfX1V6TENLWkM5QU11UFhyOFVxWlIySGRncFZwd1B1b0JlR1ZYc1FNNjJXRnptYXJ2bUJKQk9VbW01YnhXd2ZqT2hLRThZVV9TSVBpUm9zMEpRZFE?oc=5"
-    },
-    {
-     "testata": "la Repubblica",
-     "titolo": "Le bombe russe sull’Ucraina allo scadere della tregua, la Finlandia abbatte un missile",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHlVQVJ4ZWpGcEVETlJIQVFVLXRjUmhadVhzWHM1TldKLWNfM3Vrclg4TjBMLUhSbkFOSmtONnNiZUJnZ1oyUk5udm56UURsQWpfd3BKeEZyMG9pU21EM2JSM1JxSkp6QVBkenZjU1lLNUxIWlVmbVc2MHBXQTlsQUlRa2JTSWhtaC1JaVl5NkFGTDBDanJ2TjVDRGhqaU9FNkNmZ1FhR3VSOVd2ak01ajVyRWlpb0pyMVQ5UA?oc=5"
-    },
-    {
-     "testata": "la Repubblica",
-     "titolo": "Ucraina, l’Onu certifica: “Il Cremlino colpisce i civili per piegarli. Nel 2026 record di vittime”",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDNreFh0dldQR2l5T2IzZFgwVk1ET3VaOGVMaGVTcWczLWdWQ01MeHF3NmtONy1JQmNvS3lCR2ZKdEFxdzJiSHc5cEFjZEp1TmYtUXFGM3VvQnNmWF9UbllVT19iQjZ4TFMwSXJFZVZDSkJaOFRMRDg1SzB4OTFtTWhDNEY4X3A4TVVaNWpTYzNtT1JaandxejVybi14TDVfeXVzTUJQYnpJNHlJQXhDVUtR?oc=5"
-    },
-    {
-     "testata": "RSI",
-     "titolo": "Ucraina, nuovi bombardamenti dopo la tregua natalizia",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUV9qZExNdTJDaVMzaU4taXA5MzlCU2FFclB3NUllM2NVR3g0dGlMRFpBRUdZdjBXbFJTdDlkUkZGdmE2RXF5UERxRmdhcHRrSEQ2alJmT05McURlbEtweEhRTGJuc1FWY2NlUGo4NlNTZUJCNzNpeEw2NHNHZ3JBQUdxRGR5bHpibnJYZGtsRnB2WHlvNnRnVGxqLXpmMHhVMFRCWjFnd3RpYlR1cjFnd1BIWjFmT3FqcG9wZHV5cjdhUQ?oc=5"
-    },
-    {
-     "testata": "Adnkronos",
-     "titolo": "Ucraina, Zelensky: \"Russia prepara un massiccio attacco\". Drone sospetto nello spazio aereo polacco",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1FGdWsyaTVVeWpZZWgxTHBXOUFPU0FwWmdkSGxIcS1kblZqTVZ6Q2R5NnNFeG1hTTJFU0lrMzBYX0IwNFhPeWZJajRtSF9lOXdoYlNzcnloZnZNS0NacXFGZU1mS3UwdVFIck5tZDluYUVNVWVqeEhsdGZwSXFJaUppcGdQVFlEX0c4ZzR6akRud1FzZ2FyMUllcTZTUTJoZDJOMnZWZ3d5OG8?oc=5"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Poland and Finland report new Russian military airspace violations",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ajfzoub",
-   "cat": "geo",
-   "titolo": "Israele, proteste di massa a Tel Aviv: scontri e decine di arresti",
-   "sommario": "Migliaia di manifestanti anti-governo sono scesi in piazza a Tel Aviv, dando luogo a scontri con le forze dell'ordine che hanno provocato decine di feriti e arresti.",
-   "corpo": [
-    "Una vasta mobilitazione di protesta contro il governo si è tenuta a Tel Aviv, con migliaia di cittadini scesi in strada per contestare l'esecutivo. La situazione è rapidamente degenerata quando i dimostranti hanno forzato le barricate bloccando una delle principali autostrade della città.",
-    "La risposta della polizia antisommossa, che ha fatto ricorso a granate stordenti per disperdere la folla, ha generato scontri violenti. I bilanci ufficiali e dei media riferiscono di decine di manifestanti arrestati e di un numero consistente di agenti delle forze dell'ordine rimasti feriti durante i disordini."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Clashes erupt at anti-government protests in Israel",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
-    },
-    {
-     "testata": "BBC World",
-     "titolo": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
-    },
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html"
-    },
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html"
-    },
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ab2znbe",
-   "cat": "geo",
-   "titolo": "Cuba nel mirino degli Stati Uniti: crescenti pressioni diplomatiche e isolamento",
-   "sommario": "L'ambasciatore Usa all'Onu definisce Cuba il Paese più isolato di sempre, mentre si registrano sequestri di carburante e reazioni da parte dell'Avana.",
-   "corpo": [
-    "Il livello di isolamento diplomatico di Cuba ha raggiunto un punto senza precedenti, secondo quanto dichiarato dall'ambasciatore degli Stati Uniti presso le Nazioni Unite, Mike Waltz. Le tensioni internazionali attorno all'isola caraibica trovano conferma anche nelle recenti mosse logistiche ed economiche.",
-    "Le autorità della Repubblica Dominicana hanno infatti sequestrato un carico di diesel destinato a Cuba a bordo di una nave battente bandiera delle Comore, con il supporto di agenzie governative statunitensi. Dal canto suo, il governo cubano ha ribadito la propria linea di resistenza, con il leader Diaz-Canel che ha dichiarato la massima prontezza del Paese di fronte a quella che definisce un'aggressione esterna."
-   ],
-   "fonti": [
-    {
-     "testata": "Al Jazeera",
-     "titolo": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
-    },
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
-     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html"
-    },
-    {
-     "testata": "ANSA Mondo",
-     "titolo": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
-    },
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Dominican Republic seizes Cuba-bound fuel shipment",
-     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "apysoxy",
-   "cat": "geo",
-   "titolo": "Serbia verso le elezioni presidenziali all'ombra di gravi incidenti industriali",
-   "sommario": "La campagna elettorale in Serbia subisce pesanti ripercussioni a seguito di esplosioni in una fabbrica, mentre il candidato sostenuto dagli studenti guida i sondaggi.",
-   "corpo": [
-    "La campagna elettorale in vista delle elezioni presidenziali in Serbia si sta svolgono in un clima di forte tensione e incertezza, segnata profondamente da recenti esplosioni avvenute all'interno di un impianto industriale che hanno provocato vittime e turbato il dibattito pubblico.",
-    "Nonostante il contesto drammatico e le interruzioni subite dagli eventi politici, le dinamiche della competizione vedono in testa nei sondaggi il candidato appoggiato dal movimento studentesco, mentre il Paese cerca di gestire le conseguenze della crisi sul fronte della sicurezza interna."
-   ],
-   "fonti": [
-    {
-     "testata": "Al Jazeera",
-     "titolo": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "afxhtsc",
-   "cat": "eco",
-   "titolo": "Manovra in Senato e nuove regole per le banche extra UE",
-   "sommario": "Arriva in Senato la manovra blindata che incide su lavoro, fisco e previdenza, mentre si profilano nuove disposizioni per gli istituti finanziari esteri.",
-   "corpo": [
-    "Il provvedimento di bilancio blindato approda a Palazzo Madama, portando con sé le principali novità in materia di fisco, politiche occupazionali e previdenza. Le misure entrano nel vivo dell'iter parlamentare per la definizione definitiva.",
-    "Sul fronte finanziario, a partire da gennaio scatteranno nuove disposizioni di Bankitalia e normative europee che imporranno alle banche extra UE operanti nel Paese l'apertura di una succursale, introducendo una stretta mirata sulla liquidità."
-   ],
-   "fonti": [
-    {
-     "testata": "Quotidiano Nazionale",
-     "titolo": "La manovra blindata arriva in Senato. Lavoro, fisco e pensioni: tutte le novità",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zeEQ2MjI0eTVycjU0QnE5QXBGdm9ZcTVnei1Sc2Qwb3o1bk1wZ3F5RUxndTJWNi1pZmQyWVQ1NENxcVpRVWtmbWFaQWxETFJOaGUybnNpMm1GdElJbHhrMFhKRXpvYXFydjRYZDN5YkNuVGdiSXNremJmcw?oc=5"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ar88knp",
-   "cat": "eco",
-   "titolo": "Ansaldo Energia tratta la Franco Tosi e Nexi chiarisce sul disservizio",
-   "sommario": "Confermate le trattative industriali per l'acquisizione della storica azienda, mentre laペイtech fa chiarezza sull'incidente informatico.",
-   "corpo": [
-    "Ansaldo Energia ha confermato l'esistenza di un negoziato in corso per l'acquisizione di Franco Tosi, un'operazione definita strategica per il comparto della meccanica industriale italiana.",
-    "Nel frattempo, sul fronte dei servizi di pagamento, Nexi ha diffuso una nota ufficiale in merito al recente incidente informatico, specificando che il problema ha riguardato un perimetro limitato a 42 mila transazioni e confermando di aver già avvisato la clientela interessata."
-   ],
-   "fonti": [
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "akhalgk",
-   "cat": "eco",
-   "titolo": "Mercato immobiliare globale in calo e italiani sempre più proprietari",
-   "sommario": "I prezzi delle case nel mondo registrano la flessione più lunga dal 2008, mentre in Italia cresce la quota di chi possiede la propria abitazione.",
-   "corpo": [
-    "A livello internazionale, il settore residenziale attraversa il periodo di contrazione dei prezzi più prolungato dalla crisi finanziaria del 2008.",
-    "In controtendenza rispetto al quadro globale, i dati nazionali indicano che gli italiani proprietari della casa in cui vivono hanno raggiunto i massimi storici dal 2004, toccando il 77% della popolazione. Da gennaio, intanto, entreranno in vigore le nuove norme sulla telelettura del riscaldamento nei condomini."
-   ],
-   "fonti": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Prezzi delle case, nel mondo il periodo di calo più lungo dal 2008",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aMDVKV25rOEZUeFBBem5YS3ZycC13N0pROFQzUzVFZTRXQWJhZnVLVkdMa0ZSQ1lWc1pyVU1pTmFKX2RydEFOdVZGQ2xWODAwS0tjOUJQNnU4bEU0OTlneQ?oc=5"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Italiani sempre più proprietari di casa, ai massimi dal 2004",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "agd3euq",
-   "cat": "eco",
-   "titolo": "Crescita dell'economia globale tra rischi geopolitici e intelligenza artificiale",
-   "sommario": "L'economia mondiale si è mostrata resiliente nel 2026 grazie all'intelligenza artificiale, ma permangono forti criticità e diffidenza pubblica.",
-   "corpo": [
-    "Il quadro macroeconomico globale ha retto alle turbolenze dello scorso anno, sostenuto in gran parte dal boom degli investimenti legati all'intelligenza artificiale. Tuttavia, permangono diverse minacce per l'anno in corso.",
-    "Sul fronte tecnologico, indagini recenti evidenziano un marcato divario tra le potenzialità degli strumenti di intelligenza artificiale e la diffidenza dell'opinione pubblica transatlantica, la quale richiede una regolamentazione più severa e un rallentamento dello sviluppo."
-   ],
-   "fonti": [
-    {
-     "testata": "The Guardian Business",
-     "titolo": "Western public opinion towards AI defined by distrust, survey finds",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
-    },
-    {
-     "testata": "The Guardian Business",
-     "titolo": "From AI crash to El Niño: five threats to the global economy in 2027",
-     "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "aj6lbk3",
-   "cat": "eco",
-   "titolo": "Dinamiche dell'inflazione e rincari nella filiera agroalimentare",
-   "sommario": "Le associazioni di categoria segnalano anomalie nei prezzi dei prodotti agricoli, mentre l'inflazione continua a pesare sul potere d'acquisto.",
-   "corpo": [
-    "Le organizzazioni agricole segnalano forti criticità nella filiera degli agrumi, dove i prezzi al consumo risultano notevolmente superiori rispetto alle quotazioni riconosciute agli agricoltori sul campo.",
-    "Il contesto economico resta condizionato dalla pressione inflazionistica, che continua a preoccupare i consumatori in relazione alle spese primarie e al costo della vita, orientando i comportamenti d'acquisto verso forme di risparmio e riutilizzo."
-   ],
-   "fonti": [
-    {
-     "testata": "Domani",
-     "titolo": "Inflazione, sanità e tasse: il carrello della spesa preoccupa più del crimine",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnRFZEJmUXVZZFczZVNsTy1kdlRPY09ZMVkzU1VMWERySGVyM3Exb0x2Y0laZUtBY2o3NV9SRng4WnNZSVVNemkyNXR6c1AybC1mS3NRajZtTS1RdGtnTVJpZzZsdHpDLVZmTnJDdG1oMWJLNkNsaURfczNYQ20tWjFhYmtDdi1RaTA3Nld6Vm80cGZKQWFvSjZFSHFjYUlkbmNfU3Jkc3FSc3B3OFpOUUlMUkJJR1lETnNwdHdVYw?oc=5"
-    },
-    {
-     "testata": "ANSA Economia",
-     "titolo": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
-     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "arrjfst",
-   "cat": "mkt",
-   "titolo": "Cina, attacchi informatici basati sull'IA colpiscono decine di società di pagamento",
-   "sommario": "Oltre cinquanta aziende di pagamento cinesi sono finite nel mirino di attacchi cibernetici assistiti dall'intelligenza artificiale.",
-   "corpo": [
-    "Un report diffuso da Caixin evidenzia che più di cinquanta imprese di pagamento in Cina hanno subito attacchi informatici condotti con il supporto dell'intelligenza artificiale.",
-    "Le fonti al momento si limitano a riferire l'accaduto e il coinvolgimento dei conti di pagamento cinesi, senza fornire ulteriori dettagli tecnici sugli esiti delle violazioni."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-     "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
-    },
-    {
-     "testata": "Investing.com",
-     "titolo": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
-     "url": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ain19gb",
-   "cat": "mkt",
-   "titolo": "Rapporto Consob: i profitti di Piazza Affari raggiungono quota 37,5 miliardi",
-   "sommario": "I dati resi noti da Consob evidenziano i profitti conseguiti a Piazza Affari.",
-   "corpo": [
-    "Il quadro delineato dal rapporto Consob fotografa la situazione economica di Piazza Affari, registrando profitti complessivi pari a 37,5 miliardi.",
-    "Al momento le fonti disponibili si limitano a riportare questa cifra complessiva, senza aggiungere ulteriori analisi o scomposizioni per settore."
-   ],
-   "fonti": [
-    {
-     "testata": "Sbircia la Notizia Magazine",
-     "titolo": "Piazza Affari porta i profitti a 37,5 miliardi nel rapporto Consob",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEVSRWpTbEQyZkhoajBhU0FDSl9RdW50WWItR2ZwZWNnNWNEQ3RQdERlOUh4d1ZXQm5FckJmSnFvQlQ4ejUxbWYyRUN2VHlYZVU3bDJDemJ1X1R1NEFwdkNDOHpRVEhNYmJqb1d6d3Fma2RzS2JMX1N3VjduTnVGWXlBeVYtX0k0bUw0RDBKRlpZbko4NXBlVWpmSXNsU29pOXc?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "aox2vjv",
-   "cat": "mkt",
-   "titolo": "SK Hynix avvia la produzione dei chip di nuova generazione HBM4E",
-   "sommario": "La rivalità nel settore dei semiconduttori si accende con l'avvio della produzione dei chip HBM4E da parte di SK Hynix.",
-   "corpo": [
-    "L'azienda SK Hynix ha dato il via alla produzione e alla produzione di massa dei suoi chip di nuova generazione HBM4E.",
-    "L'iniziativa si inserisce in un contesto di rivalità sempre più intensa con Samsung all'interno del mercato dei semiconduttori avanzati."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
-    },
-    {
-     "testata": "Investing.com",
-     "titolo": "SK Hynix begins mass production of next-generation HBM4E chips",
-     "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "a94cqcs",
-   "cat": "mkt",
-   "titolo": "Crescita dei profitti industriali in Cina ai minimi da tre mesi a novembre",
-   "sommario": "La frenata della domanda frena l'espansione dei profitti industriali cinesi nell'ultimo mese rilevato.",
-   "corpo": [
-    "Nel mese di novembre, la crescita dei profitti industriali in Cina ha registrato un rallentamento, toccando i livelli minimi degli ultimi tre mesi.",
-    "Il rallentamento viene ricondotto alla persistente debolezza della domanda registrata nel periodo di riferimento."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
-     "url": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "aod3ysw",
-   "cat": "mkt",
-   "titolo": "Bitcoin stabile vicino ai 49.000 dollari tra incertezze sui tassi e liquidità",
-   "sommario": "Le quotazioni della criptovaluta si mantengono attorno a quota 49.000 dollari in un contesto di mercato prudente.",
-   "corpo": [
-    "Il Bitcoin si attesta nei pressi della soglia dei 49.000 dollari, frenato dalle prospettive legate ai tassi d'interesse e da timori connessi alla liquidità complessiva.",
-    "Le fonti rilevano come questi fattori continuino a pesare sull'andamento della criptovaluta, che resta sotto osservazione per le dinamiche di mercato."
-   ],
-   "fonti": [
-    {
-     "testata": "Investing.com",
-     "titolo": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-     "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "aifntqu",
-   "cat": "fin",
-   "titolo": "La manovra 2027 approda in Senato: le novità su fisco, lavoro e pensioni",
-   "sommario": "Il testo blindato della legge di bilancio affronta l'ultimo passaggio a Palazzo Madama tra le rivendicazioni dei partiti.",
-   "corpo": [
-    "La manovra economica arriva in Senato per l'ultimo passaggio parlamentare, blindata e accompagnata dalle rivendicazioni di bandiera da parte delle diverse forze politiche.",
-    "Il provvedimento tocca diversi nodi cruciali per l'economia e i cittadini, introducendo novità che riguardano il mercato del lavoro, il sistema fiscale e le pensioni, delineando sconti temporanei e misure strutturali."
-   ],
-   "fonti": [
-    {
-     "testata": "Quotidiano Nazionale",
-     "titolo": "La manovra blindata arriva in Senato. Lavoro, fisco e pensioni: tutte le novità",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zeEQ2MjI0eTVycjU0QnE5QXBGdm9ZcTVnei1Sc2Qwb3o1bk1wZ3F5RUxndTJWNi1pZmQyWVQ1NENxcVpRVWtmbWFaQWxETFJOaGUybnNpMm1GdElJbHhrMFhKRXpvYXFydjRYZDN5YkNuVGdiSXNremJmcw?oc=5"
-    },
-    {
-     "testata": "Sardegna Notizie 24",
-     "titolo": "Legge di bilancio, da domani l'ultimo passaggio al Senato: ogni partito rivendica la sua bandiera",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1dHVXlKSHB1UzR6bDhzbUVpNnk0eFpKTGpfQmJtaGg1MUV1LVJmbUtsTjNUUC1TbHcwSEdaUWJhQmdSbnFtQWwxR25aa3ltMlZRaEUtdDdCT0traHJ0cV9KSDFOZDdzMmNRV01rTUF1MmdBWnpvTjZqUnlaLXpTMkRCU2VJeEhFaTR3dmNoVWR1VVpkSUpHYnMtcWhqbnRZT1ZFbEpJQ29ONThqMW5EczFJei1QT2ZXMkNpdmZsZnRDUQ?oc=5"
-    },
-    {
-     "testata": "Quotidiano Nazionale",
-     "titolo": "Manovra, cosa cambia su pensioni, Irpef, giovani, Ires, condoni e idroelettrico: gli sconti a tempo e il conto per chi verrà",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkpqWU5aT3pMQTRfTUgyVmlQQjhKMzNhd3g3RnRVYl9IUTJLZXJYZTV1VFYyTDFNNi1ZSG9rSnFaX2duRFFOV2t4VGI2N0FQVm5LV2JJR1UwQzVYbUU3cnM2dU1LUmN4b0RuRklJMzJycXpjNEV3RFREZ0NpbkUxSTJJNDk3SW52Y2hrd0FVdVNIcHo4UUROdEh3eHJkWUd3Q1ZET1FYeHpzQWdhQS1Hd0h0Z18?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ajoasx2",
-   "cat": "fin",
-   "titolo": "Legge di bilancio: arrivano il fondo per i nuovi nati e il bonus mamme",
-   "sommario": "Tra le misure per le famiglie figurano un contributo annuo per i neonati e il rinnovo del bonus mamme.",
-   "corpo": [
-    "Il testo della manovra riserva attenzione alle famiglie introducendo un fondo specifico che garantisce cento euro all'anno per ciascun nuovo nato fino al compimento del diciottesimo anno di età. Tale misura risulta accessibile anche per i bambini nati all'estero o adottati.",
-    "Le novità a sostegno della genitorialità e dell'occupazione si completano con il rinnovo del bonus mamme e l'introduzione di incentivi e detassazioni mirate a stimolare l'incremento dei salari."
-   ],
-   "fonti": [
-    {
-     "testata": "RaiNews",
-     "titolo": "Manovra, 100 euro all'anno per ogni nuovo nato fino ai 18 anni: come funziona il fondo",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWEhheU9mV1BRV0xuQjJEMGEyS1ZUVWpjN3pIenAzTnVHS0ZCR3MxMzZIMmxZOTlWMVdnWXEteWd5Y0pQMkU0ZGJQWGZkOVJ4S1RNSXBueGZPbnZBZ2FuNlVBZ2t3TWJMb1U3X0hkenVhUTBVZkI2UVhIR2tlMXFVR1I4ZkRQdUd2RHh5cy13SUU1NmMyMFFxR1YwUUhjSTdIQzdLUGlXNElpeVJIVkIwVEtTS1hSOXR1dkZ4Wmh0TGJPY09VOW9hMlVmYXk0R05uaTRMUVpjcjhod0NKT09pTlByZHF4bVQ5UzFFRXNnRTEwMEtm0gH6AUFVX3lxTE92Z3htU3pUeUdwQW44MjJmTl9INlhJdkRMT3Q3SHJ1YjZfY04tNEtZNUtUekZXZG0yLTNzNHFXT2wtOThLY0hlWXpqNGFFTnZJNW91ZE4wZ1UxV1FwbDQ1UnctMko4Vk9xRUNKbDhkX2pQdnMyTDQ3cF9Cci1PZ2h6TFR6WTFwU2wwRWVxdTkyUm9aYkNDTzN4NEhiVUN5UFRGRGhrX1p4X3owS0tYSnZQcEZ0Z05DTHpjbjZ5VFdQT3JKdm94WUJJbGhpbnJUdHExYTZ5c2VfWUVOeFpvTC1vSTNBOXRVaEZzendjN0lxNTdCMnlYb2dtZFE?oc=5"
-    },
-    {
-     "testata": "SPES Academy",
-     "titolo": "Manovra, fondo nuovi nati anche per i bambini nati all’estero o adottati",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1poclZvNm8tZGpKWHR1ZTVWVHpRdGYxS3hMWmp1SGhCd3ktNF9GZkZYRzBoSGxER29hR1NSMVh1MzVwa0w4SEVPeE1CUVJ0ZTA0Rk9EQWMxV3o2bktZVXRqWXFLVFNacTZnXzJqdGNXeUZlaGNqVUJwVF9OSmhJTktJejhvVmc3VGZaVGZLRkRNYWxsekptVWNybjdRdUkzaWl4RkxJcHlkSnM?oc=5"
-    },
-    {
-     "testata": "Il Sole 24 ORE",
-     "titolo": "Manovra 2027: incentivi potenziati, bonus mamme rinnovato e nuove detassazioni per rilanciare occupazione e salari",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTZIVEF4ZlpSOUxTWGFPYk9ib0NySGF5VHhzazhjdDJMTmlUT0FlaFUzS1VrWHJJT0taeGk5b2tYaGcwOWRHSEVSaklxTDhDMHgwM3Vlc0NuajliNTdCdVdkbjdJc1lmdnM3TEZCWEt3d0xEdXIzNEtNdUdhTHZxUVJIeXFueUUwcE9MUjBDd2FsbjZIUW5LQ3JZUkFiVkE?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "amj9o1r",
-   "cat": "fin",
-   "titolo": "Manovra e settore automotive: le proteste delle associazioni di categoria",
-   "sommario": "Le sigle del comparto auto denunciano l'assenza di misure adeguate nella legge di bilancio per la filiera.",
-   "corpo": [
-    "Le associazioni di settore hanno formalizzato la propria insoddisfazione attraverso una lettera aperta, puntando il dito contro la legge di bilancio.",
-    "Secondo le organizzazioni di categoria, il provvedimento si sarebbe completamente dimenticato della filiera dell'auto, mancando di fornire risposte concrete e rilanci industriali per il comparto."
-   ],
-   "fonti": [
-    {
-     "testata": "Auto Tecnica",
-     "titolo": "La manovra dimentica la filiera, lettera delle Associazioni di settore",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGS2hnb3NHSTJTQ2loR29sdkVYajUzTm9VT0NWTElRT2dBNzVHMDhpc29iNGFRdEZzX0tIV25aRFJtS28ycUhCV1NFUzJjUE9xbnRfWndnMlY4ZmlyeU1lVkdabWhOOVY1dHlYSWVxelFTdllFQl9zSVV0YzBzZw?oc=5"
-    },
-    {
-     "testata": "Motor1.com Italia",
-     "titolo": "Così la legge di bilancio si è dimenticata dell'auto",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXhTR0libmQxUHg0eFRJRHFWX2p3Z3Voc001Qjl4ZHJlQkVhekxISV9XZjlrbThfay1MR3VTQzZtbGF2UlRoSTJtdUUyZ0w4c2N0V211RmVranoyY3pJd2wyczBLSTc4b1pscC0zQzZTTEtkTFZ4MzRqbWZ1WDltQXZNRUxCNEJSclFxU01XSQ?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "a50u4wm",
-   "cat": "fin",
-   "titolo": "Ecobonus e detrazioni nella manovra: le modifiche per infissi e climatizzatori",
-   "sommario": "La legge di bilancio ridisegna il sistema degli incentivi introducendo un tetto unico per le detrazioni.",
-   "corpo": [
-    "Il quadro degli incentivi per l'efficientamento energetico subisce variazioni con la nuova legge di bilancio, che interviene direttamente sulle agevolazioni edilizie.",
-    "In particolare, le disposizioni della manovra ridefiniscono l'Ecobonus stabilendo un tetto unico alle detrazioni previste per la sostituzione degli infissi e l'installazione dei climatizzatori."
-   ],
-   "fonti": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Manovra, come cambia l'Ecobonus: tetto unico alle detrazioni per climatizzatori e infissi",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmw4VENEYU04aEVWLXFpS0ZEZnFEX1JKc1ZfUkhmeDQxZnNrdzF3d1REUDVNNGxBZ1VpaGdYa09oMGNNUTFiX0J1cXdnMHctWWtNdGM0endUM0pNR1NQR1htLUh2ck0yTnNPdGlZT2d1NDRzeXdfR3BlejZCTDhCRzQ0dzBBcjNla3h6UUlZZlBuZ9IBkAFBVV95cUxOaXk0VzdOWnNpdHRJajIzR0Y5MVhVSW9FVU9NLUE2WXI4cWVUaW1HR2lzMFdqN0RfeWhkTkx2NWhzS3FVMlNtZ2w2dXRreGNlUWFIMnBkRWFyMXNSc0dnRVl1ckpqWWdsajlpYjUxTjBKX04xUEZWM2x3M2RMUUwwUkhuM2Q5bGYxMGtvNkxwYVg?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ao4n8hy",
-   "cat": "fin",
-   "titolo": "Critiche alla manovra: tagli all'inclusione e proteste sulle rette Alzheimer",
-   "sommario": "Le associazioni bocciano il testo per la riduzione dei fondi sociali, mentre si apre lo scontro sulle rette sociosanitarie.",
-   "corpo": [
-    "La manovra economica registra la bocciatura netta da parte delle associazioni, che denunciano una riduzione di cento milioni di euro destinati all'inclusione, definendola una partita persa nella lotta alla povertà.",
-    "Sul fronte sociosanitario, le famiglie e il governo si scontrano in merito alla gestione e al pagamento delle rette per i malati di Alzheimer, un tema che resta al centro del dibattito sull'equità del welfare."
-   ],
-   "fonti": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Manovra, la bocciatura delle associazioni: «Cento milioni in meno per l'inclusione, partita persa contro la povertà»",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU3VVTU5iSUZoU3JsR2pUSU1KOC1NaEt5SFFLVVZwRzBndnNiM2tocHZIUkU1LWUza2Myc1hPS0xrVWpXeHBvdGFaRkoxVkRUaDNlS0t6RXFTNTVucWpvWC1aY1hxb3V4RU4tTVEyMTNuZTJ1WTJHYVJGeW1CV0dES1RWbWhmX0tONlRKQ0RfREEtaVdodVVIV0VOYk55ZkNKTmlzY3RoanFyT3NVTGtjZ0hFYTdab2JOeFlJLURzUFNRUHpDdlpMOUtocVdpZnVLUVFCaFF6ZVVYTzFWbnBqdWJmaHRKS281NzR3UmhseVltUmc1UmpCV0p2QlJrZXNCTzhXVtIBigJBVV95cUxQa1FuaE12SVo1U3JwbElyNXRWYjFWVHhzNTBYbEVXQXZWSjgxU1l5Rk5PXzlxVmdYY0FvTjQtQ3hFZDdjT215MXpWUVpRaFB0bE1ZYktyNkl4YUdKVEVJQzNROWxKcm1IdzZGcWt3R1l6ZjNZMG00WEtIWl9ERk53Si0wSV9KRWtFY3VRZ1ZDUEdMV2VBeTA1a1d6eTVJU0FfY0Z1VlZqWWVGRk02Xzh2QjYxSzBMbHktaXJpc1p0Q2ZmcTM4NzdZREVRcVZXWnJ0Q05FeEhUMnV6ZDZYRUlVdG5IYm41aVV6UE5HY0JvTlItS3FPY2lfNHpiRFJhNGkzVV92QXMyb1lGUQ?oc=5"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Legge di Bilancio e Alzheimer: chi deve pagare le rette? Scontro tra famiglie e governo",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMFFqX2pQX0N6MzI0cG1aSEozaUhGdVNyRUFUOGVoZFJ1U2JuVnN3eVFrLW05cm5qbFczQUZUU1hibTBqRU1LS3JZZEo0N01fV2xQYlVEWUVVMnJ2dGpSZ0cxR2FlZ296U2pfVlc4SEsxYXA3NUJQZ3B6dGk2MGw3RHR0YnZaRHJZVEQ2VHFHUEVKcmN1Vl9XZ0JPMGs0YjVxVmZPTm5nenhnNEF3N2kyTTNXZUZndmxUUklBeC1fcXN1VlFlN05WV3llTENmWUNFdEdabmNvYW01ejBrMzEwaHFXcTFJOHFvb2YwNUlURUZLS19MYVpCZ1E2YzRDb0gwaWtWWWYxWdIBjAJBVV95cUxNM2JNTE12Y2pCdzZDbXJ4d1NqeTRacXhIR0xPWlZMUUxSeGRERFZvaGtyUF95aUh1U1FmdzFNQnpQSWNtcnFRZFFmN1QyTjExcU5hNFVURm4yOW9va2ZzR0VTZTNGWVo3NnBvQlNMdXpNemlWNlpGUkdXSkd6UXpiLVYwa3F4dElKMEFoNVQwTGFSc1llZzhUcWNoNUdpUThsMExNVFZFX3ZSRWxGUmFLaWI2RFNGSG81U3RXU2IybFAxdGoybmhqQlRwTmVJenRxRk5vNnJDOVUzUV9LM0lkSi0wZmRSTE9sZ18xU1N3RzBmM0FoTTVoanlpWlFtLVFCUjNPanVJbmRja1Rl?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "a1i50ou",
-   "cat": "gov",
-   "titolo": "Ucraina: via libera in Cdm agli aiuti civili, le armi dopo il voto",
-   "sommario": "Il Consiglio dei ministri italiano vara il decreto sugli aiuti all'Ucraina, rinviando la questione delle forniture militari a dopo le elezioni.",
-   "corpo": [
-    "Il governo italiano ha approvato in Consiglio dei ministri il nuovo decreto e il relativo patto che regolano il sostegno all'Ucraina. Il provvedimento prevede il via libera immediato agli aiuti civili.",
-    "La decisione stabilisce tuttavia che l'invio di forniture militari venga posticipato a dopo le urne. Sul tema della gestione del conflitto e della ripresa delle ostilità dopo la tregua natalizia, le fonti registrano critiche nei confronti dell'immobilismo europeo e delle posizioni interne."
-   ],
-   "fonti": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Ucraina, il decreto (e il patto) in Cdm: sì agli aiuti civili, armi dopo le urne",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2c0M3Y1aVRtZ1hWTXphYkVpX2h1Y1V4Vm0yRUhnaHYwaWU4Q2U1VWVfTlVLMjVtOFpObDk2WV9JTE5CNTBoWWhtSk1RTVctNndpRThwR3dUemRpOVlQWXNvcTl3YmdCR1FUUm5Ncm12QUdJQ2VCWW5CaTN1bGQwMFRRSldra05sOENOc1lNTE5HbFNaUFhiM3k5TXFuZmczTS1pMnFrTHg1RXp0WlFB0gG0AUFVX3lxTE9xcWo3bWUwVU9wVUJKLU9TVW1oWFB4UHNSeGJXaWVjczNTTU5WaFRibjB1ZEdoUTctWUFfVFZ2a0NuY3BMWmptZ3ZlYU5oMjd5ODhGQjNxaC1ZOFBfNlQ0QWtFa0swT0dnU1Npemh4YlNtS01OUlROdm43bXFpZkptX1R3NTQzYXlqdF8tdkNlbEd3RkdvTXFpSER0b1diZDR0elhLZUpMUzVIOWN5ZnE2VzJRcg?oc=5"
-    },
-    {
-     "testata": "Il Giornale d'Italia",
-     "titolo": "Ucraina, la ripresa del conflitto dopo la tregua di Natale è solo colpa dell'immobilismo dell'Europa (e in Italia di Meloni e Schlein)",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZkFxVW5peE1wOHY4UV82MU0zbTViaXNycDc2d1lVTG11X1kwQWNjUW85bkM4bzFpeE4tYWlxTm1aRHVUU1dDZl8xb24xT09MVEVwLU9hbVFBcS1sdC01MFhOWS1FVk5mVkw1RW0zcjBOS1hkYWVldFBGXzJjZ1ota29jNUtmV1pWM0ZJa0s5U3lhNVVvaVdyV2Y1R0htc3lyRDRpekczekFwS21pbDhSUzZ2N19fOUEwZnVCVUVLcklIZ1pjQVZXQWwxY2xYU0dTX2prdnZRWXVaZ3VNOWVwVElzU0RqZTJTNnVCTGRmbnVZaXl6cDZ5OXdmVUh6dW8tX1oxM0JMelNBZURTY0FpWnBDRlNpTGdkbUE?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "afdh3fl",
-   "cat": "gov",
-   "titolo": "Vertice Mekong-Lancang: il Primo Ministro Le Minh Hung in Cina",
-   "sommario": "Il capo del governo vietnamita partecipa agli incontri bilaterali e multilaterali in Cina per promuovere una Visione 2.0.",
-   "corpo": [
-    "Il Primo Ministro Le Minh Hung ha preso parte alla missione diplomatica in Cina, culminata nella partecipazione al quinto Vertice di cooperazione Mekong-Lancang.",
-    "Al centro dei colloqui vi è l'apertura di una nuova fase denominata Visione 2.0, orientata a rafforzare la cooperazione economica, la prosperità condivisa e i flussi di amicizia tra i Paesi dell'area."
-   ],
-   "fonti": [
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Durante la visita di lavoro del Primo Ministro Le Minh Hung: Apriamo una \"Visione 2.0\" per la cooperazione tra Mekong e Lancang.",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWDNRREF4LTFUY01vTm01Um4zQjJSblFjN210dlJEdmxKOG1SajkzNzNiZVZwUjZibGVkZzd3ei1SS05wZGxtZC1aeExFcGVuUklrSXNsSzFPTHpNX3ZVNVFoVzVvdVlVM1lJT2VibjZxTWpIRzd2S0hFejlJZ3hMVk45NTBaMmg2QUk5cGQyaExIRG5zWkozOVNjbDNreEt0ZHpFMHhHS2t6UnRuODhReW1feUlsLVVPbU1zT2ZuRXE?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Il Primo Ministro Le Minh Hung parte per partecipare al Vertice Mekong-Lancang.",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGNvdHR4VmdTeUtMQjh5b1Nhc1B2elZSaXBwZXdVbnV4R0x6U3hMbkhSOGRhVVNtakpQYUgzUkROSXBhcEt4VjFCNUl0d3RrOWIxOTFydzAyNHBGU2E0T2w0eXZ0RUlXM2Y5YnBpQXJUV21FVlZUenUwcC1iZ2lKdm5mQklHSVN1SGVyY0hDMlpLRy0yRi1Ma0UwUWdrUQ?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Il Primo Ministro parte per la Cina per partecipare al Vertice Mekong-Lancang.",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVQzaldJOVV3dXg3aFMyNlNfWnhLWXBVRGVOWV9UMWNUaGt4S0VOMnpGREhXVUVnN1VSb19jNC1EbmYtVmNNaG96N3pUVk1YbXZLenNOQ250TDA0QjJoaTBjMDg0V0tzeUVkajlYR21mNEVOTXJrR3VOWUItZW5DRGVTcHVMZmRxS1dCZ3ZRZTlvb1V5ZVJXQnhLOVVqazg?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Il Primo Ministro Le Minh Hung parte per partecipare alla Conferenza del Mekong-Lancang in Cina.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmZ1QXdjOXJxU2JiVXZpdG8tS0kzN2hubWVSS1JBalNNOUhoZ0tuY3daOV92MnRzYlMzbHNzMDB1blRZR0hpX2puX0sybHlFMERqdXdzY0F4UTBhTjhZZWNRUzlCZE5nb0ZoZ2kzeXVFVXFNTlhrdW0wN2J2MEFVV19XejVUS3dvT214R1p6SUVRR3I2TGdyN3FsWXZIR2JlWTFmUExR?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Il Primo Ministro Le Minh Hung ha partecipato al 5° Vertice di cooperazione Mekong-Lancang in Cina.",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSk9BdWFUdjQzUDhQSEQwTVJRWE5OVVJjSzlJWHNoSDlKWHpteDRMRXAtOGFSX1dUQXFLSG5YOXdUdzBSY1F4SUhLNmFUaG9XbndqbmVGVFpwQjZBX1A0TnZ0TV9xNl9RcS1VRkJ6TlBHWTF0Z1BQZXF3ZG51TWtqbkVzaUJMU1Y4SlRISG53a2lpY19CdUdvZHdNUWRQT3BOSkpKNG5TNERQdUFRenFPZENGUUNwWUx1TVUxUUd3MThDUQ?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Un flusso di amicizia, cooperazione e prosperità condivisa.",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSmgtaWdNM1U4eXZKYTNPcGx0YTk3ZzdCYVdlTkNwWHNUUU05bFFQak9lTXhvbVV2S0tPUndDbjNLc3lLV2FiUU5pTHd0TFl4Z3p1dHFKWXJSa1lGazhHREhfM3E1THBtd0xGcktCemlLT1FqRGFxNHVXbnpyTWViNEc2MmlaWHZWMkE?oc=5"
-    },
-    {
-     "testata": "Vietnam.vn",
-     "titolo": "Mekong - Lancang: Continua il flusso di amicizia, cooperazione e prosperità.",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmd5Qm9aTW5SWlExVUNSTmJHTHdOb1Y3Q1dLYWk3NXF4WUJxZ0xUMFo4UWUzMmFxUng2ZVl2V0cteDNFU3FfNVQ1YVdyVzZUaExQOU54cHpaelQwcGluRG1GSzVCeGtvRHdQNXZQRXBHVHNnT3NWMkJlUXhfSUlwSGFxWHR4TEhGMXFQaUVpVm9MRXFmQzRDQ2p3?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ar3y0sf",
-   "cat": "gov",
-   "titolo": "Cuba: Trump valuta opzioni militari mentre i Maga frenano",
-   "sommario": "Negli Stati Uniti l'amministrazione studia un piano d'assalto per Cuba con la mobilitazione di una nave da guerra e dei Marines.",
-   "corpo": [
-    "Il presidente statunitense Donald Trump starebbe valutando un piano d'attacco nei confronti di Cuba. Al largo dell'isola si registrano già movimenti di una nave da guerra con a bordo i Marines.",
-    "Il piano incontra tuttavia la resistenza interna della fazione Maga, contraria all'approvazione di eventuali raid militari."
-   ],
-   "fonti": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Cuba, Trump studia il piano d’assalto: Marines già al largo con una nave da guerra. Ma i Maga sono contrari ai raid",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclMtcGFoOXd1emJuVS1aMl9BajdHbmdWUU1BTmxNUEU4cXdXZ0t2U3ZzaEViUERmT2d2VTBZYXQzU3hoNEdUSkxxbjVBODdrQmpJeEpwR0syYVJEQ282ZzhUNUJCTkc5SllkNVFCeDZ4UGE4Yzhta3ZLOFhaTHBFN1MzZTZRSG1DenBxeFlicUtfX2Y5UkFDQUdtc9IBoAFBVV95cUxNZTRqZkJ0R0pENzNkZjhPS3ZHTXg4eDVLemR0a3g5a0c4TXFCMmJsb25qMVAwbi1zTFlvekhpcS1WdGg5UlEwdmRIMDZxc25VZFBFVDNxREZtQmY1UVVhWGlOYjYtTF9TRVNTcVp6c3FMdEdXVXB5ZVUwUVVKSU9HM3hLSFl2YTRoNGhsNWJfN2V0NEZZd3R3N0M5dkF1RzlB?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "awbi53g",
-   "cat": "gov",
-   "titolo": "Kazakistan: maxi piano per un polo di intelligenza artificiale",
-   "sommario": "Il governo kazako pianifica la creazione di un'enorme Data Center Valley dedicata all'IA da completare entro il 2029.",
-   "corpo": [
-    "Il Kazakistan punta con decisione sullo sviluppo tecnologico e digitale attraverso la realizzazione di un vasto polo infrastrutturale noto come Data Center Valley.",
-    "Il progetto, focalizzato sull'intelligenza artificiale, ha come obiettivo temporale di completamento e pieno funzionamento l'anno 2029."
-   ],
-   "fonti": [
-    {
-     "testata": "Euronews.com",
-     "titolo": "Kazakistan, un'enorme \"Data Center Valley\" per l'IA entro il 2029",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGbEJETTktU2pWSGpaZURUOUJtV1F4T2FhUlJObV9hVEd2dlVvOUhtN19KOGUzdi1GODU2blNQUkxoYWxRc2FwU25EamhJOE1WOU8tR2tOWnZ5Tjl6ZzlJaFhHaEhjYnRiMU96Tk5HZDVXZU5yMlJRVmlUblNuSHV4SDNZdUV0Mk15MEVUTDk0OW5TdnFWZUwzNjNMb3VjYXUwYlptYVVTNDBrOXZScEl0ZlMzNGZZY2c?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "a7i7ory",
-   "cat": "gov",
-   "titolo": "Nexi: attacco informatico e furto di dati su 42mila transazioni",
-   "sommario": "La società di pagamenti digitali Nexi è stata vittima di un cyberattacco che ha portato alla sottrazione di dati relativi a migliaia di operazioni.",
-   "corpo": [
-    "Un attacco hacker ha colpito i sistemi di Nexi, compromettendo la sicurezza informatica della piattaforma di pagamenti.",
-    "Secondo le informazioni disponibili, l'incursione informatica ha permesso ai malintenzionati di sottrarre i dati sensibili relativi a 42mila transazioni."
-   ],
-   "fonti": [
-    {
-     "testata": "Euronews.com",
-     "titolo": "Nexi, attacco hacker: rubati dati di 42mila transazioni",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTNYdkVKcG9MZDMyRXJIaFpjLWQzZ0JHOHZBcTBBUmZlQWxwUE56OFB3VG5HblExb2ZtRU9Yd2ZWMVVVMjVfclJOZlBabzVzZFdFR0FiYzVJMlB4Yll6aFRUUWh3RnFhWDRBckg3WmgwWDNtbjlRckNBeU5hYmFyTFFwWnB4OHVZNndGdHRoSzZEb3QtWTNSekVOeFdZa1JMYWktRUU4RklYcHIwdkNsaTJoWFJTZzFS?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "adlx3cv",
-   "cat": "corp",
-   "titolo": "Ansaldo Energia e Franco Tosi: in corso le trattative per l'acquisizione",
-   "sommario": "Sono aperte le negoziazioni industriali e finanziarie che riguardano l'operazione di acquisizione tra Ansaldo Energia e Franco Tosi.",
-   "corpo": [
-    "Il settore industriale ed energetico italiano guarda con attenzione alle manovre in corso tra due realtà storiche del comparto. Al centro dell'attenzione vi è infatti il negoziato di acquisizione che vede coinvolte Ansaldo Energia e Franco Tosi.",
-    "Le fonti finanziarie non offrono al momento dettagli numerici o scadenze precise sull'esito del confronto. Le informazioni disponibili si limitano a confermare l'esistenza e la natura delle trattative in corso per definire il futuro assetto societario."
-   ],
-   "fonti": [
-    {
-     "testata": "SoldiOnline.it",
-     "titolo": "Ansaldo Energia-Franco Tosi, cosa c’è dietro il negoziato di acquisizione",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODJheE1TSnY4RS1WRy0xVVhHNUZKRU1ocmtXVldWTWNyUm1KZDRrb19IS1VyS0YzVXN3TmVMOS01dzlFU1RmYmpOVV9VTmVZVFpSYUphbmdkTFNwNmZrQ3FYOXQxaTZaQ0swYkRkaWw0cmE3R0FhVXJSNnpabHMzVkFaSFZsdDZCZnp3cF9WMVpQZFNOVGV2NjJOY3BKSElwQzQ2dGFwaThFUWNXek5jTG1VaUphLVlkM0xCVlRRNjhkZw?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ai9ct4o",
-   "cat": "corp",
-   "titolo": "Consob: Piazza Affari chiude con profitti record per 37,5 miliardi",
-   "sommario": "Il rapporto pubblicato dalla Consob evidenzia i risultati economici positivi registrati dalle società quotate a Piazza Affari.",
-   "corpo": [
-    "Il mercato azionario italiano registra un bilancio finanziario particolarmente solido, secondo quanto emerge dall'ultimo rapporto diffuso dalla Consob. I dati elaborati dall'autorità di vigilanza certificano infatti che i profitti complessivi hanno raggiunto quota 37,5 miliardi di euro.",
-    "La pubblicazione fotografa lo stato di salute delle aziende quotate, evidenziando una capacità di generare utili rilevanti nonostante il contesto macroeconomico complesso e le sfide affrontate dai mercati finanziari nel periodo di riferimento."
-   ],
-   "fonti": [
-    {
-     "testata": "Sbircia la Notizia Magazine",
-     "titolo": "Piazza Affari porta i profitti a 37,5 miliardi nel rapporto Consob",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEVSRWpTbEQyZkhoajBhU0FDSl9RdW50WWItR2ZwZWNnNWNEQ3RQdERlOUh4d1ZXQm5FckJmSnFvQlQ4ejUxbWYyRUN2VHlYZVU3bDJDemJ1X1R1NEFwdkNDOHpRVEhNYmJqb1d6d3Fma2RzS2JMX1N3VjduTnVGWXlBeVYtX0k0bUw0RDBKRlpZbko4NXBlVWpmSXNsU29pOXc?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "ar3i78n",
-   "cat": "corp",
-   "titolo": "Antitrust su Gucci per i costi di produzione della borsa Marmont",
-   "sommario": "L'autorità garante della concorrenza e del mercato ha avviato accertamenti sul prezzo di vendita della borsa Marmont di Gucci.",
-   "corpo": [
-    "Un caso che unisce il lusso e le politiche commerciali finisce sotto la lente della giustizia amministrativa ed economica. L'Antitrust ha infatti aperto un'istruttoria incentrata sulla famosa borsa Marmont di Gucci, venduta al pubblico a circa duemila euro a fronte di costi vivi di produzione stimati in quaranta euro per la sola componente in pelle.",
-    "L'intervento dell'autorità mira a fare chiarezza sulla trasparenza delle informazioni fornite ai consumatori e sulle dinamiche di prezzo nel settore della moda di alta gamma. Al momento le fonti riportano l'avvio del procedimento senza ulteriori dettagli sulle sanzioni potenziali."
-   ],
-   "fonti": [
-    {
-     "testata": "RaiNews",
-     "titolo": "Gucci, il caso della borsa Marmont che costa 2000 euro fatta con 40 di pelle, finisce all’Antitrust",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSF9hVzZ6cGoxWHJKMEpFYndOVkZ2WENsb3RrdlNxZWFGMjJzODJiX2lSYkRxOVR2WDJuNkhfMXpGVlU3cThtV2FZbE90U01vY1JaWGF6eG16WmNwMFJ5TC0wY2F1eXByWktNa080V2ZkbENfWkM3UW9BWGVhTkVHdEVDZnoxVjYzV1lpSFFFUnJ4M1B0VV9ZTUt6Y1p3U0FueDc2Z2h1OVktNVNKZVlITElSdlRMWVVQNmNkWWFJc1MtNVR1cXNPUjdTVGdQTlFhMjE5Q01fNl84dFpTS1Rqc2lWa1VvOTNyNUVoUml5VlpfaHNadF82S3praHVyZmYxQ2ZmOHFiSTNiUdIBjwJBVV95cUxQNUlpbjh5Q0ZiMnQ3UHFiT1lFWU1hWm9jaTNmVVdfd1hmemZocklQZzF5MjZPdnlxaUJ2RC1JaTVTUl9fandhVk12NlhwbU9NYktMRlczQkdvMm1ZdjVuRFJhMWNNbDBGakJfT0gwVE00NEJTa0JGMlhvMXFld0h2dXdKc3ZDNTZadnpZUnNYMnF5X1VDQWNPbzdZV09tSHBwdHRaN1V2RGp3eC1tdDBSTzd5dHBEUGhtM2xDNk5EbGZtNk15RFhPalpDeW0wRlNZRUdFZFlxX082U2lObFM2eVMyUzJIQVFZUUh3STY3X3RCWVRXQkdNa0VFMEx1OU9qcXV0MEdBYTJDWjJ5cEdF?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "aulk19p",
-   "cat": "corp",
-   "titolo": "Harley-Davidson fissa un limite al salvataggio della controllata LiveWire",
-   "sommario": "La crisi finanziaria di LiveWire spinge la casa madre Harley-Davidson a imporre restrizioni economiche al piano di salvataggio.",
-   "corpo": [
-    "La divisione di moto elettriche LiveWire si trova in una situazione di bancarotta, costringendo la società madre Harley-Davidson a intervenire sulla gestione della crisi finanziaria. Secondo le notizie diffuse dagli analisti del settore, la casa di Milwaukee ha deciso di imporre un tetto massimo alle risorse economiche destinate al salvataggio.",
-    "La decisione segna una linea di demarcazione netta nel sostegno finanziario alla controllata, evidenziando le difficoltà incontrate nel segmento dei veicoli a due ruote a propulsione elettrica e la necessità per la capogruppo di tutelare i propri conti."
-   ],
-   "fonti": [
-    {
-     "testata": "InsideEVs Italia",
-     "titolo": "LiveWire in bancarotta, Harley-Davidson mette un tetto al salvataggio",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZRFgwX3VKU3M0VDhHdzBPLUowakNya3hfWVV3MjFYZFpIUTI0bzlOb1RUejV1Y3pfcWtGbUs5RWNsTmoyOGFydHZwbS12dERtQ3pFRWdMZ1N4Y2hDdXk4RnkzTnRQcy1aN1BJaWc5emVrR3JuSmc?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
-  },
-  {
-   "id": "apjv2tc",
-   "cat": "corp",
-   "titolo": "Antitrust accende i riflettori su Gemini e Xbox per i limiti d'uso",
-   "sommario": "L'Autorità Garante della Concorrenza e del Mercato ha aperto un'istruttoria nei confronti di Gemini e Xbox.",
-   "corpo": [
-    "Nuovi provvedimenti nel settore tecnologico e dei servizi digitali da parte dell'autorità di regolamentazione. L'Antitrust ha infatti avviato un'istruttoria ufficiale nei confronti di Gemini e della divisione Xbox.",
-    "Al centro delle contestazioni e dei controlli vi sono le politiche relative ai limiti d'uso imposti agli utenti. Le fonti disponibili riferiscono l'apertura formale del procedimento, i cui sviluppi successivi chiariranno la posizione delle aziende coinvolte in merito alle restrizioni applicate."
-   ],
-   "fonti": [
-    {
-     "testata": "Pasquale Pillitteri",
-     "titolo": "Arriva l'istruttoria Antitrust su Gemini e Xbox per i limiti d'uso",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eng2X21rZ2NEdzl1cklJYnVVZTRReXM1NGRzajdONzFsM3g1SEZIWnNNNFdGbEZxR085anZGODRsOU5yaFZ3b25MdExsSUswZmwybmpWOWxlVHNiTmFYSHRJSk94YnUxX2lXejdCSm1sVTJVbExzNQ?oc=5"
-    }
-   ],
-   "data": "2026-12-27T06:10:56.961Z"
   }
  ]
 }
