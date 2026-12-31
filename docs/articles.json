@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T06:19:47.294Z",
+ "generato": "2026-12-31T06:21:38.538Z",
  "modello": "gemini-3.5-flash-lite",
  "categorie": {
   "geo": "Geopolitica",
@@ -10,6 +10,740 @@
   "corp": "Aziende: M&A, cause, scandali"
  },
  "articoli": [
+  {
+   "id": "abcd2mz",
+   "cat": "eco",
+   "titolo": "Federal Reserve: verbali indicano nuovi rialzi dei tassi per frenare l'inflazione",
+   "sommario": "Dai documenti della banca centrale statunitense emerge la necessità di proseguire con la stretta monetaria a causa della persistenza del caro-prezzi.",
+   "corpo": [
+    "Quasi tutti i membri della Federal Reserve, durante la riunione di inizio dicembre, hanno evidenziato la necessità di procedere con ulteriori rialzi dei tassi di interesse nel corso del 2027. L'inflazione rimane infatti su livelli elevati e la politica monetaria non è ancora considerata sufficientemente restrittiva per frenare del andamento della domanda.",
+    "I verbali diffusi dall'istituto mostrano inoltre che le previsioni dello staff sull'inflazione risultano riviste al rialzo rispetto a ottobre, mentre le prospettive di crescita economica appaiono leggermente più solide. Alcuni funzionari si sono detti aperti anche a incrementi superiori al quarto di punto."
+   ],
+   "fonti": [
+    {
+     "testata": "The Guardian Business",
+     "titolo": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+     "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Federal Reserve: dai verbali emerge che le previsioni dello staff sull'inflazione sono più alte rispetto a ottobre e che le prospettive di crescita del PIL per il 2026-2027 sono leggermente più solide",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVktHNHFobm1WbG01UHpHOGtmMjZiMDE1SU1HeVBvVG9ENU55U21ETXZEclRPWWd3ajBkc09udnhkZ1lvZF9TaFBDZVRScm5paDBCSFNIRjhyVUJ3MFozQXVkVktXazgzWXNvNDBjMW5ocXRPM0pYdi1qWGg0Y2RpLTRTLUVPSEt5UFdaR1pqeXVMWHFIVzVBbW1pMzNuMUlJbnd0R2NWNEZsc1B6TVZnZ1BoMlY4QVIzcnczUmhMVVg2Z2w0bWpQa2ctQ0hKYTN3U184Y09HeUlfR3haeS1tN0d2eXlnS1hLd2c?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "a75fmbf",
+   "cat": "eco",
+   "titolo": "Crisi d'immagine per Kering: il ceo Luca de Meo nella bufera per le frasi sui clienti",
+   "sommario": "Il titolo del gruppo del lusso scivola ai minimi da dieci anni dopo la diffusione di un video in cui il manager definisce i top spenders come 'pazzi' da mungere.",
+   "corpo": [
+    "Il gruppo Kering e il marchio Gucci affrontano una pesante bufera mediatica a seguito della pubblicazione di un video trafugato, risalente a un incontro con i dipendenti, in cui il ceo Luca de Meo definisce i clienti ad alto spendere come 'pazzi' da trattare come mucche da mungere.",
+    "Le dichiarazioni hanno scatenato forti polemiche, spingendo il management a precisare che le parole non riflettono lo spirito della discussione e portando lo stesso amministratore delegato a formulare le proprie scuse. Nonostante la fiducia ribadita da Pinault, le azioni della società hanno risentito pesantemente della vicenda, toccando i minimi degli ultimi dieci anni a Parigi."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Il ceo di Kering fa mea culpa, da Pinault fiducia a de Meo",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dopo-le-gaffe-kering-ai-minimi-da-luglio-2016.-de-meo_699d0dde-2c4f-4a56-b163-1a1f80642695.html"
+    },
+    {
+     "testata": "The Guardian Business",
+     "titolo": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+     "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Kering chiude in Borsa a -2%, resta su minimi 10 anni",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_a2533993-18d9-4dfd-b4ad-177b5ffe5628.html"
+    },
+    {
+     "testata": "BBC Business",
+     "titolo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "ali17a8",
+   "cat": "eco",
+   "titolo": "Washington vieta le auto cinesi: stretta Usa su sicurezza nazionale e occupazione",
+   "sommario": "L'amministrazione statunitense approva una misura drastica per bloccare i veicoli provenienti dalla Cina nel mercato interno.",
+   "corpo": [
+    "Gli Stati Uniti hanno formalmente firmato una normativa per bandire le automobili di fabbricazione cinese dal mercato nazionale. Si tratta di una delle azioni più rilevanti compiute da Washington nel settore industriale automobilistico nel corso degli ultimi decenni.",
+    "Il provvedimento è stato motivato da crescenti timori legati alla sicurezza nazionale e alla tutela dei posti di lavoro interni, inserendosi in un contesto di tensioni commerciali e geopolitiche crescenti tra le due superpotenze."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC Business",
+     "titolo": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_72503dab-c46f-478d-9d41-bef25c857a8f.html"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "ann7m76",
+   "cat": "eco",
+   "titolo": "Attacco informatico milionario per Woolworths, mentre Anthropic sventa una violazione",
+   "sommario": "Il gigante australiano della distribuzione stima danni per centinaia di milioni, mentre l'azienda di intelligenza artificiale ferma un'incursione nei propri sistemi.",
+   "corpo": [
+    "Il colosso australiano dei supermercati Woolworths ha rivelato che il recente attacco informatico subito ha comportato un costo di 647 milioni di dollari. La società è stata costretta a chiudere temporaneamente il proprio sito web dopo che gli hacker erano riusciti a penetrare nei suoi sistemi informatici.",
+    "Sul fronte tecnologico, l'azienda Anthropic ha annunciato di essere riuscita a sventare un attacco hacker diretto contro la propria infrastruttura. Il ceo Dario Amodei ha confermato l'episodio, sottolineando l'intenzione di rafforzare ulteriormente i livelli di sicurezza interna a fronte di una crescente ondata di minacce digitali."
+   ],
+   "fonti": [
+    {
+     "testata": "BBC Business",
+     "titolo": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "awvako9",
+   "cat": "eco",
+   "titolo": "Terzo Valico: accordo tra FS e Webuild per la ripresa dei cantieri dal 4 gennaio",
+   "sommario": "Raggiunta l'intesa per sbloccare i lavori dell'infrastruttura ferroviaria, con l'obiettivo di completare gli scavi entro il 2027.",
+   "corpo": [
+    "È stato siglato un accordo ufficiale tra Ferrovie dello Stato e Webold per consentire la ripresa dei lavori del Terzo Valico a partire dal prossimo 4 gennaio.",
+    "L'intesa prevede il rilancio del cantiere con l'obiettivo di ultimare lo scavo di tutte le gallerie nel corso del 2027, ponendo le basi per l'avvio delle fasi di collaudo a partire dal 2029."
+   ],
+   "fonti": [
+    {
+     "testata": "ANSA Economia",
+     "titolo": "Terzo valico, accordo tra Fs e Webuild, ripresa dei lavori dal 4 gennaio",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/terzo-valico-accordo-tra-fs-e-webuild-ripresa-dei-lavori-dal-4-gennaio_e7aab704-2169-42bd-82e1-daf4b43bbd98.html"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "af2n9lx",
+   "cat": "mkt",
+   "titolo": "Tariffe USA sul rame e tensioni geopolitiche con Cuba",
+   "sommario": "L'amministrazione Trump introduce nuovi dazi sulle importazioni di rame raffinato, mentre emergono tensioni diplomatiche e discrepanze di intelligence riguardo a Cuba.",
+   "corpo": [
+    "A partire dal 1° gennaio, gli Stati Uniti imporranno una tariffa del 15% sulle importazioni di rame raffinato. La decisione ha generato reazioni immediate sui mercati e nel settore industriale, in attesa di valutare l'impatto complessivo sulla catena di approvvigionamento globale.",
+    "Parallelamente, le recenti azioni intraprese dagli Stati Uniti nei confronti di Cuba aprono una nuova fase geopolitica i cui sviluppi restano difficili da prevedere. Fonti dell'intelligence statunitense hanno tuttavia precisato di non aver riscontrato prove circa lo sviluppo dei missili citati da Trump nel contesto della crisi."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Analysis-Trump’s Cuba strikes open new chapter with no clear endgame",
+     "url": "https://www.investing.com/news/world-news/analysistrumps-cuba-strikes-open-new-chapter-with-no-clear-endgame-5108466"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Reaction to US imposing import tariffs on refined copper",
+     "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+     "url": "https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "a238s0o",
+   "cat": "mkt",
+   "titolo": "Federal Reserve: verbali confermano la linea dura sui tassi",
+   "sommario": "I verbali della Fed indicano la possibilità di ulteriori aumenti dei tassi d'interesse, lasciando i mercati e i trader divisi sulle mosse future.",
+   "corpo": [
+    "La Federal Reserve ha pubblicato i verbali relativi alla riunione del mese di dicembre, evidenziando come i funzionari considerino probabili ulteriori strette monetarie, con alcuni membri apertamente favorevoli a interventi di maggiore entità.",
+    "Le indicazioni restrittive della banca centrale continuano a pesare sui mercati finanziari globali. Gli operatori dei mercati di previsione appaiono attualmente divisi sulle prospettive per il nuovo anno, prezzando probabilità simili per rialzi di entità variabile."
+   ],
+   "fonti": [
+    {
+     "testata": "CNBC Finance",
+     "titolo": "Prediction market traders are split on rate outlook for 2027",
+     "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+    },
+    {
+     "testata": "CNBC Finance",
+     "titolo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "testata": "Federal Reserve",
+     "titolo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "adx93op",
+   "cat": "mkt",
+   "titolo": "Oro avviato verso la quarta perdita mensile consecutiva",
+   "sommario": "Il metallo prezioso risente delle prospettive aggressive della politica monetaria statunitense e si avvia a chiudere il periodo in calo.",
+   "corpo": [
+    "Il mercato dell'oro registra una fase di debolezza prolungata, avviandosi verso la sua quarta perdita mensile consecutiva. La pressione ribassista è alimentata dalle attese di una politica monetaria statunitense orientata al rigore.",
+    "Oltre alla performance mensile negativa, il metallo giallo si prepara a registrare un bilancio sfavorevole su base annua, penalizzato dal contesto macroeconomico caratterizzato da tassi elevati e timori di strette creditizie."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+     "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "aylyarp",
+   "cat": "mkt",
+   "titolo": "Cibersicurezza e intelligenza artificiale al centro dei rischi 2027",
+   "sommario": "Gli investitori guardano ai temi della sicurezza informatica e dell'intelligenza artificiale tra i principali rischi globali per il prossimo anno.",
+   "corpo": [
+    "Le analisi sui rischi geopolitici e di mercato per il 2027 evidenziano come guerre, attacchi informatici e la corsa all'intelligenza artificiale rappresentino le principali preoccupazioni per gli investitori. Nel comparto della cibersicurezza, i titoli del settore mostrano forti guadagni spinti dall'accelerazione delle minacce digitali.",
+    "Sul fronte della difesa e della tecnologia avanzata, le relazioni commerciali e strategiche continuano a rafforzarsi. Tra gli esempi di rilievo, il sistema di gestione per i campi di battaglia basato su intelligenza artificiale sviluppato da Palantir vede i propri ricavi contrattuali in forte crescita con il Pentagono."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
+     "url": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464"
+    },
+    {
+     "testata": "MarketWatch",
+     "titolo": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the &#x2018;tip of the iceberg&#x2019;",
+     "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+    },
+    {
+     "testata": "MarketWatch",
+     "titolo": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+     "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "a8z0r6v",
+   "cat": "mkt",
+   "titolo": "Wall Street e borse asiatiche caute tra tech deboli e timori Fed",
+   "sommario": "Chiusura prudente per i listini americani e asiatici, condizionati dal calo dei titoli tecnologici e dalle incertezze sulla politica monetaria.",
+   "corpo": [
+    "Le borse asiatiche hanno registrato un andamento perlopiù sottotono, frenate dai timori legati all'impatto dell'intelligenza artificiale e dalle preoccupazioni per le politiche di restrizione monetaria, pur mantenendo complessivamente i guadagni accumulati nell'anno.",
+    "Negli Stati Uniti, i futures e Wall Street hanno mostrato un avvio piatto e una tendenza alla prudenza, penalizzati dalla debolezza del settore dei chip e dei titoli tecnologici in generale, in attesa dei verbali della banca centrale."
+   ],
+   "fonti": [
+    {
+     "testata": "Investing.com",
+     "titolo": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact",
+     "url": "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "U.S. stock futures tick down after Wall Street’s third straight decline",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392"
+    },
+    {
+     "testata": "Investing.com",
+     "titolo": "Borse oggi | Wall Street | Avvio piatto, chip deboli e verbali Fed in arrivo",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM0NoaXBqbmZrM182cFdDOXNiOENYUkhkUkdkc3A1Vl9oYVJ2dWppREp3dHduQ051ZEJ0Qy1zZUx3XzVVUWUwQ1NQN3pEOFFpYUlRT0JXbkV4aUlDcXNxTGdpRWhURTFfQXRIbDRVVWp5Tml6QTgyYWhrT19xYzVOSm5hS2E3eFZveEFRa0ZRRENzZWM1N3RRd2lTZ3NwRDdsOHpmX1B3aURsMFhadHpCZ0lHSkk1bEJoc1FBa21OTWZwXzR5R2dDZw?oc=5"
+    },
+    {
+     "testata": "Borsa Italiana",
+     "titolo": "Borsa New York prudente in vista verbali Fed. Pesa calo titoli tech",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN0VoTl9qeGxpYTc0d1QzMDBVZFJoTEQ3Zm5CVlp5YTBvUjhGVUpUTWQycjB2VWRzTWNVS3oxRjI0WThDZkV4Ql96RzJRQ3VMTzZmTy1tZ0RFYk1ZWlFuNENGM1RBNHo5bG5TWDRRNXRuOFluS0FlV2lTZ0xWRE9oLXdFUGtaZlFydzdvQUlSRUVhT21xd08tUEc1YXdpUzIzZDdPWDZrbUJ5MWNYUndHQS1xa0dhTUI1RTVJQXlseGhuT29TMmRuem9MZmhDY1JkOFlINGhCc0lpdWdGck1pNXcwQW5JR1ZPSkNITHFucTVidw?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "apvhz3",
+   "cat": "fin",
+   "titolo": "Legge di Bilancio 2027: pubblicata la manovra da 26 miliardi",
+   "sommario": "La manovra economica per il 2027 è stata promulgata dal presidente Mattarella e pubblicata in Gazzetta Ufficiale.",
+   "corpo": [
+    "Il provvedimento economico per l'anno 2027 ha completato il proprio iter istituzionale con la promulgazione da parte del Capo dello Stato, Sergio Mattarella, e la successiva pubblicazione nella Gazzetta Ufficiale come Legge 30 dicembre 2026, n. 242.",
+    "Il testo definitivo della manovra mobilita complessivamente risorse per circa 26 miliardi di euro, suddividendosi tra interventi di carattere economico e misure di natura sociale.",
+    "Al centro del provvedimento figurano diverse novità che riguardano il sistema fiscale, il mondo del lavoro, le imprese, gli enti locali e il settore previdenziale."
+   ],
+   "fonti": [
+    {
+     "testata": "Finanza & Fisco",
+     "titolo": "Pubblicata nella Gazzetta Ufficiale la legge di bilancio 2027 (Legge 30 dicembre 2026, n. 242)",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tZTc1eFNPcW5YdFByWVNZVTJHRi0yUVhtQU9OYWNxbk8yVEJfRk1BM2ozbFUtaHNvb19JVHU1Y082SkN5bDVfcjg2MnFpcUtZaWhKblJJM196c2NMdTVFT0xmVnVzNTlZaWtlRHIxdllyaWt3QWdaVlJoWjE?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Il presidente Mattarella promulga la legge di Bilancio per il 2027",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzgzTEZGbWkzZzVYbHRQc0VXOTIydGxvd1hzZFhOZFQzUkJURUkwdjVtaWVKdlphUVUyQ3VLRFhqYU8tYzJZQnpsakhxS1g1dVUwbWdkWU9EYVoxa0xTNGo5S1BDTkRXN0ZUWWEtaXdaMmR6QzRCLUNWTkFnS3lOWm5zRUFvbWhINExjNE8zMkhBTnVMOVBzSUJqMlpHUQ?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "La manovra 2027 diventa legge",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGxXNUdmN3ZYOE1QQW9OSTJkWmVRelMyTFdScThxRHJyMkVuOU44eVVIMkpGTW9WdG1DM1ZqTHJsWHFScWhkdFpIclRZSGFnaXlQM3pnODJwSTJ6ZVVpUGJvVEg2MDRQSThlQVlhOEctSlAzai1NZ2NOVjFLcUdGVVFzQUtEOVZ3bWhoTlNvTQ?oc=5"
+    },
+    {
+     "testata": "SIR - Servizio Informazione Religiosa",
+     "titolo": "Legge di bilancio. 26 miliardi tra misure economiche e interventi sociali",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVRPRXIwVHFlMkZBc243SmVmRmIxdVdMVWpkdjV6Z09lUGYzS2EzblBISEh1U0EwWVFLMDlLcVVEWVpub25nNkR3N24tX3ZpR2c3QmZ5TVBEcG9lVGgyQ09UaWVTN0p2Wm1kMk1ZWDctOWM2eGpUMUtGS0dpZFhwVHFSdm96RjRKYkViWTczMG1FTGh4Z0xITnR2MWxrVGF4U1hvMjFnMDVmbmFvNkJpQ0w2Qjc?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "axye5y5",
+   "cat": "fin",
+   "titolo": "Manovra 2027, le novità tra fisco, IRPEF e pensioni",
+   "sommario": "Tra le misure della legge di bilancio figurano modifiche fiscali e l'introduzione di Quota 64 per le pensioni.",
+   "corpo": [
+    "Il testo definitivo della legge di bilancio introduce interventi rilevanti in materia di imposizione fiscale e previdenza, tra cui i temi legati all'IRPEF, alla flat tax e alla pace fiscale oggetto di specifici emendamenti.",
+    "Sul fronte pensionistico, la manovra prevede l'introduzione di Quota 64. Secondo alcune stime e analisi critiche, questa misura potrebbe comportare un taglio sull'assegno che arriva fino a 500 euro al mese, sollevando perplessità e definizioni di misura non vantaggiosa.",
+    "Le nuove disposizioni toccano inoltre il settore del lavoro e delle autonomie, sebbene al momento le fonti si limitino a delineare il perimetro generale degli interventi senza fornire ulteriori dettagli numerici approfonditi."
+   ],
+   "fonti": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Legge di Bilancio 2027, cosa cambia per partite Iva e autonomi",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGZrNEdROUpoV3pxOFlGbUwxNlRFSndncjg2aE1odWNTQkhNZURZUDRwcXV5YjF0VjNZcUdoM2E4cm5PR1NDQUxac2NNcVBWOXdwN1JJeUhWeF9RLXdtS1dVZFhMV1hheG9XeERreG02MFpZMWp5T2tNU0lzdW5IbC1tRzNaMkZUSEE?oc=5"
+    },
+    {
+     "testata": "PMI.it",
+     "titolo": "Manovra 2027: emendamenti su pace fiscale, pensioni e IRPEF",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1NvZUx3ZnRYVkNaRWd6T3FSanJaM29iaGxkVm1NT3lyam8wT0NlLXdMSU1tbWlaeUlLRTFyMWI1VU1jVzM0dGZMVXltZXVaLVdyVmt3OHBsYlhtNGhMdnlIN2pOcmxEc05iM2Viclh2RDNkd09DR2dlRWM0emxna2VWN28?oc=5"
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "Finanziaria, «È una manovra elettorale e Quota 64 è una trappola»",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhBNndzbFNoZWtpbmhrNXF0NHFVRTZTak0yV1FCTFZaY0RHbmFVMUxzczZZdFdHRGk3VmprRlg1QjRoUl9GZ2h1bk9JYXV1bUI2UGhFeGM2RnJjeW5nbC1hX1U5aEFEZ1hZc3lnQUZOdnZWOURIMG16YmtYM3lfRmV3bW5DYllLYVNXb2JR?oc=5"
+    },
+    {
+     "testata": "Tecnica della Scuola",
+     "titolo": "In pensione a 64 anni grazie alla Manovra 2027, taglio sull’assegno fino a 500 euro al mese: per i docenti prezzo troppo alto da pagare",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX1ZkOUpYQ3NMUW1iUDU4YTBHRU8xaGJKbjkzZlRCLWdmVkxnY0MyM2dHRU1MSk1JVVdKMzdTSFlSSlhuRWdPanBoRUhxdUh2RGtvc1pOejRjNThMUTd0dzNVQkt5UlRmUG03SUFNRjF5Q3dTOWRiSktINV9yMlNGYnU4Z3NlbGhKMXBCUmFhU0ZGLVVXYUkyQ1hseDgzaFVuN1JTNFgxYzRhSUx4M1N2cUc2ellDNnBkWV9kOTdmOHhjckQ3dTBSRnlYT3EyTGJyQ09tcGR2RmFVX0JSVDlTTWZ4WnNTSDEteXpEUFBLQmhRcEhxTHBFeXNnRmZ6TFk?oc=5"
+    },
+    {
+     "testata": "Fisco7",
+     "titolo": "Legge di Bilancio 2027 approvata: le principali novità fiscali del testo definitivo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjVSd3FoYVVQYnA4VHdGOWpLTXFLcEowOTNyZlk3Ujc0Zm05Y2xKUDN1TEJPTzdfejVweTJEZlowT1VnTVgxaHZaVWNhLXBLZ2pDd1dhXzJWNWRNTy1xTkhTWGxKSGt0eW5iOGNqeXRlUldzUGdpWVhGM3RhSzM2NHlDbjJYZGhtaFlUWm9Zb2d6T3ViS2RWdTdST05tNzBXc0VnaEVsWEZlRDFqRlJ1Vy1JRQ?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Le 12 misure principali della Manovra 2027, l'ultima di questo governo Meloni: dalle pensioni all'Irpef, dal bollo alla flat tax, cosa cambia",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTjRsUXpaYy1CVVBMTFgyNTliUWNFSHBhT0xDUkRac3B3ejNHVWVNQU5lbWJZZTBMR2Qyd3hMUWdWSGkyWWZRanBLYVVhRVFBajNwdGR0SUhkOWtrYTVRSk05bV83ZDNNYTdzdF9xWU9POVMtdGhPT0ZyUDBwMzN3NUxDc21BZXhWaURrbFljMVFXRWFUWHFPYXhtUjE5X3pNWkEySUp4d0ZwZWs4cm55NDZEQTlENmw4QldXMTdseEQ3U0h3LVYxUdIBzgFBVV95cUxQQ0lzZTZvVFFGRkRlRHF2RFI1bERnQUV3TU5TWldvX0JSdjMtbjdjOWxnVHRDVjVYUU1mQXFuUlJib1pLRWRIRC0xUjVMQ05LN3dTMUNfLXBPQy1BQ2VWanFwVGdzYXA5S05rakVaamFnbzQyTnA0a2F0OEJ3QVpLSWxBUWFkNklXQXJYRDhvSWRTVFptcHRTVWhpZHRDbWZoclQzRzdua0JYMHdZQTVmQlpnZ0lycWNaYXYyY2M2b3BHY2JMekEtMS1FMlFWQQ?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "antevea",
+   "cat": "fin",
+   "titolo": "Manovra 2027, polemiche politiche e giudizi delle parti sociali",
+   "sommario": "Critiche da opposizioni e sindacati che definiscono la legge di bilancio una manovra elettorale e sfavorevole ai meno abbienti.",
+   "corpo": [
+    "L'approvazione della manovra economica per il 2027 è stata accompagnata da forti polemiche politiche. Diverse analisi e voci critiche hanno etichettato il provvedimento come una legge di bilancio pensata prevalentemente in chiave elettorale.",
+    "Di avviso critico anche le organizzazioni sindacali: il segretario generale della CGIL, Maurizio Landini, ha duramente attaccato il provvedimento definendolo una patrimoniale al contrario in cui a pagare sarebbero i soggetti più poveri.",
+    "Il quadro politico e sociale resta dunque segnato dal dibattito sull'equità delle misure introdotte dall'esecutivo guidato da Giorgia Meloni nell'ultimo anno della legislatura."
+   ],
+   "fonti": [
+    {
+     "testata": "il manifesto",
+     "titolo": "Finanziaria, «È una manovra elettorale e Quota 64 è una trappola»",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhBNndzbFNoZWtpbmhrNXF0NHFVRTZTak0yV1FCTFZaY0RHbmFVMUxzczZZdFdHRGk3VmprRlg1QjRoUl9GZ2h1bk9JYXV1bUI2UGhFeGM2RnJjeW5nbC1hX1U5aEFEZ1hZc3lnQUZOdnZWOURIMG16YmtYM3lfRmV3bW5DYllLYVNXb2JR?oc=5"
+    },
+    {
+     "testata": "CGIL",
+     "titolo": "Manovra, Landini: dal Governo Meloni patrimoniale al contrario, pagano i più poveri",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON1dsbU5fUjdQMG84aHlNNEg1dWU5MnpxbjBQNUNLLUR0c0ZuS1d2Um9SVzZ1Z296RkFIbWVqQUxWMFdPU3ZHZDZTLXVJVldVb19RY05mOGlXMHJPdVlBeGFLYlM2YlBHTWFrLWpxa191TFRRdXdQT09NVkMtU0tiS1FubmtHemQ1X2hXWkFxTXd3ZjhpM0pZY2F6elBHQ0hKSGlqbEF5TW5oejN2WWEtQWJicC1rVmpZa2pMUjJnVDhVaC1SWjFIMnhyTVRQQ0VTWVBLWFF5MGtzaWkwSW9mTVhGN1V5TzA?oc=5"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Una legge di bilancio pensata soprattutto per le elezioni",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkx5clh4enlxMFFXOUNmSFhkYmJSaWt4ZXhybVhyZ2N0OWFRTS1PTDMybVJIdHV5T293VE41MndMeXFpd19ReldLcUFyUWV0cS1vTFFUczE3QUE4Y0ZwdVdMUlQybjNjRWFPLXphdm9rdW0xM2FSQkhUcnhLakJmTGZQRV8wM0p3?oc=5"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Le 12 misure principali della Manovra 2027, l'ultima di questo governo Meloni: dalle pensioni all'Irpef, dal bollo alla flat tax, cosa cambia",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTjRsUXpaYy1CVVBMTFgyNTliUWNFSHBhT0xDUkRac3B3ejNHVWVNQU5lbWJZZTBMR2Qyd3hMUWdWSGkyWWZRanBLYVVhRVFBajNwdGR0SUhkOWtrYTVRSk05bV83ZDNNYTdzdF9xWU9POVMtdGhPT0ZyUDBwMzN3NUxDc21BZXhWaURrbFljMVFXRWFUWHFPYXhtUjE5X3pNWkEySUp4d0ZwZWs4cm55NDZEQTlENmw4QldXMTdseEQ3U0h3LVYxUdIBzgFBVV95cUxQQ0lzZTZvVFFGRkRlRHF2RFI1bERnQUV3TU5TWldvX0JSdjMtbjdjOWxnVHRDVjVYUU1mQXFuUlJib1pLRWRIRC0xUjVMQ05LN3dTMUNfLXBPQy1BQ2VWanFwVGdzYXA5S05rakVaamFnbzQyTnA0a2F0OEJ3QVpLSWxBUWFkNklXQXJYRDhvSWRTVFptcHRTVWhpZHRDbWZoclQzRzdua0JYMHdZQTVmQlpnZ0lycWNaYXYyY2M2b3BHY2JMekEtMS1FMlFWQQ?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "akkzvjy",
+   "cat": "fin",
+   "titolo": "Imprese e autonomi nella Manovra 2027: cosa prevede il testo",
+   "sommario": "Il provvedimento licenziato dal Parlamento delinea interventi mirati per il comparto produttivo, le partite IVA e i lavoratori autonomi.",
+   "corpo": [
+    "La legge di bilancio approvata dal Parlamento dedica ampio spazio al settore produttivo, delineando un quadro di interventi specifici per le imprese e i lavoratori autonomi.",
+    "Le disposizioni mirano a ridefinire il contesto operativo per le partite IVA, sebbene l'applicazione pratica richieda un'attenta analisi dei nuovi Testi Unici e delle norme fiscali varate.",
+    "Per quanto riguarda le realtà d'impresa, le associazioni di categoria e gli osservatori economici stanno esaminando l'impatto concreto delle misure introdotte per il nuovo anno."
+   ],
+   "fonti": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Legge di Bilancio 2027, cosa cambia per partite Iva e autonomi",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGZrNEdROUpoV3pxOFlGbUwxNlRFSndncjg2aE1odWNTQkhNZURZUDRwcXV5YjF0VjNZcUdoM2E4cm5PR1NDQUxac2NNcVBWOXdwN1JJeUhWeF9RLXdtS1dVZFhMV1hheG9XeERreG02MFpZMWp5T2tNU0lzdW5IbC1tRzNaMkZUSEE?oc=5"
+    },
+    {
+     "testata": "informazionefiscale.it",
+     "titolo": "Legge di Bilancio 2027: è caccia al tesoro nei nuovi Testi Unici",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2xmeE1sVWN3UjA1dERScm5JdGd2QW1zSTVGU2owcUhoSWdlUXRXR0RmU1p1bmtvQ1VjVU1YLVFOZlNVOXpKTUotc2I1cXp4YTFzZkYwOUNadEljNDJfUTR3bUNfWmNuenVadEdSbF8tWnVYMlIwUnRHQ2VKdV84YXlEdXdUU2h3VVlSOXZSNWdwS2lnRmlteUlDMFR0VVdNRFl5TE1JdWQ2Zw?oc=5"
+    },
+    {
+     "testata": "MySolution",
+     "titolo": "Legge di bilancio 2027: le principali novità per imprese, lavoratori e città",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2REMkk3N3EyS3Q0dC1ZXzc3eFBuM0xDUHBCQncwd1phbGs5Tnp6NmZ0cHV4dEhoUFhCaEIxWTI2dXoyQ0xlNmFVQlpaVmQ1MGdXd1JSdGRWNF8xWXE1VHBBMHphcnRKSmktbWRGQlpJNzRZWEpTVXViY2laRmxMNTFWZTUweE0xakxvUU11TEpXMWNJdXhCV1VR?oc=5"
+    },
+    {
+     "testata": "CGIA mestre",
+     "titolo": "MANOVRA 2027: APPROVATA LA LEGGE DI BILANCIO, ECCO LE PRINCIPALI MISURE PER LE IMPRESE",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXF6SnhfcjFUMVlwQlcxaVE5THo2a1RJME9uUmVweXRHQ3NKaXpEX1RoY2pyQ1hJRzRDV3dQSTc3RkhBQkhXTWxVZDE3WWl5dUtfRHU5N3dmQWt0QTBmRllERFlQZWhOR05DS2hZaWxYQmtwa19RVmNKdmdwUGROeXNldXBUa3NoZHpkVm1ZekFKY0MzUVkzR3VVQldwMEZJWVFTa2dGX1VjTlVuOHRwQ0h3?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "ayfsr4w",
+   "cat": "fin",
+   "titolo": "Economia italiana e mercati: spread e interrogativi post-Pnrr",
+   "sommario": "Un anno di attenzione per i titoli di Stato e gli spread, mentre si riflette sulla sostenibilità della crescita economica futura.",
+   "corpo": [
+    "Il contesto economico in cui si inserisce la nuova manovra finanziaria è caratterizzato da dinamiche finanziarie complesse, segnato in particolare da un anno di tensione per quanto riguarda l'andamento degli spread.",
+    "Inoltre, sul piano macroeconomico e di politica economica, il dibattito si sposta inevitabilmente sul periodo successivo alla conclusione del Pnrr, ponendo interrogativi cruciali su chi dovrà sostenere il conto della futura crescita del Paese."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Un anno di tensione per gli spread",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjdSWUJpY1ZPalNsZE9ma0xTNjhCUVhJX2M5SDctUnktd0VQZkJhSWtTVW5nX2lPLTJoMnRsdkdiT0VhdHE5ZmhST2RrUmdHWi1ubVZ2UjJfcXVDbEJRS244MGUxb3NqdUNGX3RmSUwzMV9na25BRTlUUkdmWTc2alJ4c2lUNk1NZ3VSNFJxZG1naEpRVzZDdG5EUlN6YjZ3SFNj0gGiAUFVX3lxTE5vMVdZZ29YOURhd19GT2VqX3RwVWJXTkJMdGtvMVNyNXhQd0ZhUGhuSHNJWlRnNkE0QTJHQ1VVN3dQYWV5QlRxMEhVSWdMbGFoVjFYUnFKcTJCc3V4SW1oalRyUmxDY0dmWG1XUkhrZ25oX2x4dV83N1EtUy1CWC1EdzRveUZPYWZSNXBneXNPSHpLampoR2stWW5EN2g1NmtSZw?oc=5"
+    },
+    {
+     "testata": "Italia Informa",
+     "titolo": "L’Italia dopo il Pnrr: chi pagherà il conto della crescita?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWdDFHVm1fckdpZ0dweFAya3hXcnB2MkhpUE1oVlo0ckZwN2pFOW1GS3JPY1liSUFLdDBYOEJ6dWZLVXNQbHRYTGxkbFVNREpVRzlaNnk2bTdnelFtOFd0akZUNUpnU25NRTZBNmRtNWRyTThoOFV5OUx3?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "aqa59j8",
+   "cat": "gov",
+   "titolo": "Allarme cyberattacchi a Palazzo Chigi: incidenti decuplicati e banche nel mirino",
+   "sommario": "Il Governo italiano ha convocato gli 007 e innalzato le misure di sicurezza per contrastare un'impennata di violazioni digitali.",
+   "corpo": [
+    "Palazzo Chigi ha lanciato un forte alert a seguito di un incremento esponenziale degli attacchi informatici, stimato intorno al 938% o a un aumento di dieci volte nell'arco di tre mesi, con oltre 1.400 incidenti registrati.",
+    "Tra i settori strategici messi maggiormente sotto pressione dai pirati informatici figurano il sistema bancario, l'energia e le telecomunicazioni. Di fronte a questo scenario di forte rischio, l'esecutivo ha mobilitato i servizi segreti e rafforzato le difese digitali in vista del periodo festivo, valutando la creazione di un vero e proprio scudo tecnologico nazionale."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "IA, l’alert di Palazzo Chigi: attacchi decuplicati in 3 mesi. Piano per un “muro” digitale",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWhNLVZRdWpLUEhHOWVTSWJxa3RoX0tpZThpakd3b050cnB5RXF2a1JKc0tfQzltX0d0N19ocW1DSXEtTU5UZmdwcGZNc1Qtc1hZeFc1RGFfczUwdlRkaFl2NW5aS3c5N0ZjMHBfV1hoY2FEVHM0YlpjUmhYTHQ1VVlCcWRwSFNMZkljMFRQUk0yWFNvLWdfTW16Z1JBcl96U1p1cEYwZDJRMkHSAbABQVVfeXFMT0diVW1kQ1FwUDFNX015OWtWWW9KblZvc3phN1Rja1drRUJqRXdEUUJ0VldaSE02b2Z6SFlra0pPallkS2xJWWV3dTRhYU5Xa0hTWW1PblhFQ3BtbVJoc28tVGt0RWswQjYwSVBxWXlCR1oxZHBFQ3JSbVlKQXZGb2lSakk5Ti1FX1FBRXFsaDJMYVpobC1JUjhWalQyT3JCVGZCRHpTbmVWRmZLVHhrM2I?oc=5"
+    },
+    {
+     "testata": "HuffPost Italia",
+     "titolo": "Tenete un po' di contanti sotto il materasso. Hacker iperattivi, banche nel mirino: Palazzo Chigi chiama gli 007",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZkxDQTJTbzVSVzRweUhzY3cwZUdJME9McHJLeXlHa1k3a1g3NnZyVjdlRk1qVU1xUi1qNENkTGswWVBQblBnaGZ2S1poOUhLQzRaQnFKcHNIZEQzLXNINU1tN3d4bFhELVhXWTlJSDFvVWVqOFZjME9lLUhhVTBNdk5aWnBTSXNXN252WGNLOWsxcDdCV0RmUDhMRmhPN3lIXzlZU241UGpZMEtDUDJmbnhkQmpzTFdqaExOT0t4Q3pvcWtOYmhqc1RYeUdfZ2JvZXZOQlFURl9UTHN6aHB2QUI0ZnA?oc=5"
+    },
+    {
+     "testata": "RaiNews",
+     "titolo": "Dilagano i cyberattacchi, vertice a Palazzo Chigi. Rafforzate le misure nelle festività",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUlg0NjU0MS1tRTZXRlBzdEdNTzltXzRjMWF4SXVQbHJUZi0xSXk3WVlTQmE2QWpRa2J2WFBoQkpEUXR4azlOdDlrcXRzdjVTZElLN2pBV3RuLVFWZ0EwLWdFemhDNEZsWkUzV05HOThFOU9GZUgyRWo2M0pudDlpbXZYMUFnMTVjRHc1Q25NQlF0TTBvOHVfaDVyNGpXRTBEZDFOVWJValJMQVJHMWY0c3JaWEFEWFJGRUdHWjhfOUk1MFRncjFzWVR2Q2p6REdHa2pyOHQyRDlxd3BrUXpWTTZpWEE5MUVXZXBWcVJIenBNMWZmeWdMVDdka9IBgAJBVV95cUxQc3ZkVkpMVTN0REt0c2pqa2lZUGgybmg1UE5KSHc2RkNRX1NjQ2dwLUVMdXFYOUp1QldiOXNtNTRYRUpObWo1SWQ2cFhIaEo4U2FZRGY4YmhmRFpPQzFnZ3dqSFg5REwtRzduYWFwMl85dG9TYnFoa3l0dGtONjhia0VjSDI2YWN1ZEJtZk53NGNvRy02SlJXXzNLSzhSb2Z3WWZYWE1Mb0FVbzdURkh3bGg4TXVoSmwzcFpOcnJhZlR5R05PdFM5Y0ZIcnl0OWZnSEN2MGllOWpjOFpqbnYweWpCTzZLYlVoc1hWMEFDcEozMDNKTHlUdWxkTFhZX2Y2?oc=5"
+    },
+    {
+     "testata": "Avvenire",
+     "titolo": "Sicurezza informatica, tra allerta e impennata di violazioni",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXhEVDRxQTJWZHdhMWtGMnVET0tQMFNma1E2NEZTSno4ZUJpNnN1Z0NTQ0FKTXJoWUIweU9jZmZfeE5FZUVKSmlocnlUWFdCNjhxVlFheERXdTFrZ3I5b1NCeXZFVUxPd2FFQjRzbXItS0tfdm1fSVJfVGJ0dEc0Rml1OXljS1lBdDFhUWVkMXhVajRRT2hzRnJlTHFFNmJKRnc?oc=5"
+    },
+    {
+     "testata": "CorCom",
+     "titolo": "Cybersecurity in Italia, incidenti decuplicati: l’allarme del Governo",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXQzcG9pMldNT1gydHN0bUdUOXp4cGJ1WWZxUDYtazFKSmxEZ2dyUnJJSVhFZjlTeW1rQlcyYTNMem04N1VvTE1MT1BwQjdHVkdySDQ5TmdkUWdFLWtsaE80TXpiQUY5RmVrMWNIay1YTXpBbmh6dG04cE1xNWtyWE1WX2VSeFhZcU9tSTVxS25tbUdJSmhock85Q1luX004MnNqanNiMWJTU1pLSUVkbVo5S2ZkNlM2QnhjTmZFOA?oc=5"
+    },
+    {
+     "testata": "Gazzetta del Sud",
+     "titolo": "Cyberattacchi, oltre 1.400 incidenti in meno di tre mesi. Vertice a Palazzo Chigi",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZDF4U25zSlhMcnFkMGxMeFhCOVFSZDlQRFJTams3Y0g3My1XVmY0VTl3dkRxTGJaU0RlUUF3NXZqYWRkalhIVWg3azhoRzNtQ0dZdlNldnlyRjVNcVdpaTQ3LWxzU0JzTklNbTV5XzhNbDhCLS1WUVMwXzFvbDhkTlh3RllQeEQtWVU4MHVKMFdWREQwVzVXVVluWlA2dzlremNBMXJ5TEFwMUoyb3o2WjVrcUhCeTNZek9mNmZnUGVPc05TRHR2M2M2NUtselJGa0ZlR1F1VDhQVmZCTTRuNG8tU3VSYUxGajdjc1VmYTI1MTBZRTV1X2lIUlYxdjZt?oc=5"
+    },
+    {
+     "testata": "Euroborsa",
+     "titolo": "Cybersicurezza, incidenti informatici in aumento del 938%. Palazzo Chigi in allerta su banche, energia e tlc",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZTRYUm50Qkl1T25IdlJmY2k0WDRqdDNTc3hhSXlKYzBQYzkta3NwWnhPZk9QdWNOMWtieEZOUU42V3BwYzN5SlVHaE40UWJaYkJ6UnZJeVR0ZldwUHJvclpmWGJ4eW0xX21LNDJEazJZejZxaVZPRXpTNEsxTWpKaTV1RQ?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "a3dxqw2",
+   "cat": "gov",
+   "titolo": "Vertice dello Scudo delle Americhe: Trump stringe su Cuba tra minacce e negoziati",
+   "sommario": "A Mar-a-Lago il presidente statunitense ha firmato una dichiarazione congiunta su Cuba, oscillando tra aperture diplomatiche e avvertimenti di raid.",
+   "corpo": [
+    "Nel corso del vertice dello 'Scudo delle Americhe' a Mar-a-Lago, Donald Trump ha sottoscritto un'intesa multilaterale incentrata su Cuba, caratterizzata da posizioni intransigenti ma accompagnata anche da interlocuzioni diplomatiche e dall'ipotesi di valutare l'esilio per i vertici del regime.",
+    "La linea americana ha registrato reazioni internazionali contrapposte e la mancata adesione di alcuni leader latinoamericani all'evento. Sul piano geopolitico globale, la situazione ha spinto Mosca a esprimere solidarietà all'isola, mentre le Nazioni Unite hanno definito l'iniziativa di Washington una violazione del diritto internazionale."
+   ],
+   "fonti": [
+    {
+     "testata": "Quotidiano Nazionale",
+     "titolo": "Giallo sui negoziati con il regime. Il Messico apre all’esilio dei vertici",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nX0lvb01OeDMtbF80ZGdCaTZ1V0R1M2JBdndVR3FaeWRVNjRpdkxKUXJRcjJkTmJ3bUhJQXdrbDZjUDh1MzhTWnhrajZjN3Vlb29HTWhkamoyeTdJU3puMGhDXzlwcWloakhhSENjZmlrTVlVRFJBR0dR?oc=5"
+    },
+    {
+     "testata": "Corriere Roma",
+     "titolo": "La prudenza di Meloni su Cuba. E Giorgetti è preoccupato «per l'instabilità globale»",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQckNHSi03dlNULUpaZXRvT3JxbnVzbDdTbFVYdnV6Q3NjM1prWC1xMUZLd1ozUm5iQ1FEQkJBYXpkeVh2cFp6cy1KUUJQZzJPeEJyclQ2V1hYekVsRUc4NzZvQi1aRFFDcmJtVGs5a3lDVlY5UV9zVUpRWnpyMGotaXN5UXhMMHVMaER1WWpWbmxMQlp2TUQyT1JWZWNzeHl4TjVkVUlwQVZvLXVvaHAxalh1emxldHd2TlhoZEY2UjJMOXVsNzJFOXM3NWMyeV9RTXVvdGlmMWoxcnNwTlYwSUhwZ3R3YXV5OUViTTF2eFlONlFwbmo3U0xMaDUtM2VabUZfU0UzcU1Hamh5cmfSAZMCQVVfeXFMTU1PcW9FZmZBS1RXSGs3UFdobGpHME12eUY5Z1FlSS1fTlF2dm1obzVWLVJGQUkwQ1lJeDZ2cnVFTlp5NkxQdzZBcmJDNTJxQ2FEeHRkbEVJQXd6OG84djIyR3k5NWZrcExRMDNTeUljWkhhUnlHUGtDZUNnbkEzV2Yzay1VVWxWUGpJenRWV3hNM3ZObXRDRXlEYTRLR0hmTnE1UzctYVA3cldVNkFBU0J5azJ5SmVNc09xNXlhY2p4Y0xRa3QxdG1lSzFNS2hsNnpOX25oc280MXZnZkZUMjFFdzkzSzBGN0dwSWwtVVdkZkVIZGJPRjUxcWZ4YjM1Y1VOT0JINW1xN1ZFYm9CUkFCaU0?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Trump firma con i Paesi del vertice \"Scudo delle Americhe\" una dichiarazione congiunta su Cuba",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmkwaTRYLWFaYWl3bUxudGptRXE1Qy1fSnFXeElIT0JWbDNuTnlSMTBsZlA3c2xTZ3lYeGdGc2R5N3dXT2xORzhaV0RtS0JDTV94NGFJS1ZJY203QXdWRTY5ek9TVWREZ2tON1Bkd3c5Wmt5SDJMYXdZb19ZT01PUmlHMmhNNFk4ZktGNmx5YjlrOGVXZzZxMkJ6RkdjVzV0WDlPQi1RdDFyUi1PWFU0WmdsSmRrc3ZGM2hyV2VBSXZiZkpjT2Z1bnBCc09wS0ZVWkE?oc=5"
+    },
+    {
+     "testata": "L'Espresso",
+     "titolo": "Cuba, come i democratici vogliono bloccare Trump che intanto riunisce lo Scudo delle Americhe (con qualche assenza)",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbFVMQTBRSGFOZUw1dEpaYV93cUZmcHJrejJzTGxOOXJMUzJEeFVuZHM1UkJLcWJTaTA2VXFqVXQ5WnNYV0wtMWJaWjIxcjc3bUJtcWF4UGFXdmN6Nk5WTDZBcjVtVkJXdWVvYndHYVZ1RUpjdVA2a01DdjdmZXVSbWhnRQ?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Trump: \"Colloqui estremamente positivi\" con Cuba, ma non esclude raid",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFFvSFZBMDVyR3JmYVQ2Z3ZwSTFLZTBCVXFRNXFISUFLWk5HV3RkVU9Cd2V5NHpXMXU2bUtXNi1KV0Fhd1pRMmYxeE5lSHRQYWZRRl8tNGhKR3NOWFM5VHpBTnZOaFpiZ2xneEZYcGhsRF9BUjNET2tjSzZwR3M1M2o3cnNYM1ZpSFliVkV1d0FEcmNVTFpoM3N2VHc5SDlmaGgyTlNyTjNyOWVmU19vck56VDQ2WDhBSmdB?oc=5"
+    },
+    {
+     "testata": "Quotidiano Nazionale",
+     "titolo": "Assenti e presenti allo Scudo delle Americhe: Trump e il caso dei presidenti “amici” che hanno rifiutato l’invito a cena",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQThxQjA2ZVpKOE1BY0lSaldzekpIaGdXREUzcURfVHVMWGhvYnFaalEyVzJQUXlfVTd3S1VVR29ZTmVJTG9WM2tIM05pcWIzeFB1dEx3VTdQT3lLTlRlTEhWZlFxaHd1cUdRQlJwRUFHamJwR3pZdGdVWDROQUhlLUJvUG5jbkV3WkFFbl9hTHNUb2J0RUJ4d3ljWVI?oc=5"
+    },
+    {
+     "testata": "Il Giornale d'Italia",
+     "titolo": "Usa, Trump al vertice Shield of the Americas a Mar-a-Lago: \"Colpirò di nuovo Cuba se necessario\", assenti 6 leader latinoamericani",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeHRFbHdCNFhaMHlBSDZJUjM0MVh4eXNuWktIX1pqeUFZX3RFaFBlV243U2ZJb3dwZ08tQnZKSzlpd1VZaXltdE9HeVcyV3J3bXpPTDkyNXBSV241eVpFYkFoN0xPZEg1NnhhT2h6M0RXQmlXN2NaYXRRN1Z6LTItRlFfUFFxSV9wNVR1ZVZYNzJXOVhuNnJZSk1jcVE5N2s5REN4Q0dqUVljQTJYYjNGeEdmUkF2SldUbV9CaGg0cW5tbnVuWHcwX0p5bHhwWlNOQ0FEZTVpZjJCN1ZHeGZZeTF3VnFuTkZrVnZZRGdUdnppanV6cnZuc0FkNHBZbnRmaW5xSTRwUU9FNGZMaHFn?oc=5"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Ecco perché Trump vuole piegare Cuba, il messaggio al regime (e a Pechino)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0E5WUdNOEtoM2NfNkgxMU54dVg3WHFKNjd2V2labEdqME5hTzNrWGVFMDQ2TnhmaXpxYm8wdWJpTkV0Ni1xY05iLW5GTmFiSEF5ZUk0UllWYl9fMUFIYldMQ2hXUkZuSWlEcmxYbzk2cnFJb2RCVGY0Y0M5YjFZMUV0YjXSAYoBQVVfeXFMTVNhRHUzMTcydXpLRVk2dE1fOUFXZnM0Ulo0ZjRuYi1lQW5STGt3dHFHYzFhVW82d01PQlg3RHBmSVVCVnQ1cXZLNDZscnVoNDNjS1hab3VMZ2ZTU293OHY0a3owZmV2TE83aTN2RmFCXzl5bVVCUks4My04MVlfZlBtUU9qUy04SF93?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Perché Cuba e il Venezuela rappresentano scenari diversi per gli Usa",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjA3c2YtbmtNeThXV2RBdWJpRDdXMFluTDhVbEpVVGVIMi1fTU1wNVJYdFpYYl9SeFFJV1dXSXpoN0VKay1JU2d0bHlUVkVTSzFqOWtwc0Q3cUpSVzc1LVlKMEM4NnNSbk8zNzlCNGdqZmxxTUhjQ0VaUUR2UUlfMmhkM041YjN3SWk3anBxSlNGT3lSaUVpS0tjYkdvZjkzWG0yalpnblE1ZmE0NFE?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Putin esprime \"ferma solidarietà\" a Cuba dopo l'attacco degli Usa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY21hWHBqRXZjMWNNaWZpS1ZLaE1ld0Vwank2UnZzakxoT3FjRktRWUtoU1lHcUVOQ0lObGFSRjFlN1pQSnh4UGVHbGlOM0Q4V3JObmIyUHB2Vks3SnZ1UVFaOElNVXdoWVgxd2dVem1OWnotMlZQU2JpMXpVQnRPeXdpN0djZGNpRkdheWZaWFRUbXRkYkdweWJySE10aWZnbXQzY2Noaw?oc=5"
+    },
+    {
+     "testata": "Euronews.com",
+     "titolo": "Cuba, Guterres: \"Dagli Usa una violazione del diritto internazionale\"",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW8xVWJsT1l5cjhrRmg2NWpnMHFNZ1dLT3NhX3I0Q2RkR21TNmFQNFFZb09BbVdzUUtzUTJXZkZHa2l2aEhpeUd0Z1hkREg4Vm0wdFBCaU9yeVFzcFRKRkpnX0VfUVZFYURUNTR3MnBXSlZ3Q1pyX3M3RnM4NUVjdHFHd0E0VEcwbTNVcFZyaTVrNUNjR0xBN0JaeDdoVkJ1SmlNd2piYw?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "amnq2zt",
+   "cat": "gov",
+   "titolo": "Ex Ilva, il Ministero del Lavoro accoglie la richiesta dei sindacati: vertice anticipato",
+   "sommario": "Il confronto istituzionale sulle tutele occupazionali dell'ex Ilva è stato anticipato a metà gennaio.",
+   "corpo": [
+    "Il Ministero del Lavoro ha dato il proprio via libera alla richiesta avanzata dalle sigle sindacali, anticipando il tavolo di confronto sul futuro dell'ex Ilva.",
+    "Il nuovo appuntamento è stato fissato per il 15 gennaio. Al centro della riunione ci saranno le questioni cruciali legate all'occupazione e alle garanzie di tutela per i lavoratori dello stabilimento siderurgico."
+   ],
+   "fonti": [
+    {
+     "testata": "Cronache Tarantine",
+     "titolo": "Ex Ilva, il Ministero del Lavoro dice sì ai sindacati: vertice anticipato a metà gennaio",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR1F0eTR6NEZMRGVWWlBSMklkZ0E4dlFOc19PU2dVQmc3R0g4NEdvWGRmRUZ2U2lGV0R6c3dQejBvTXFqOVEzd1NFVVZ5Tkg5a044ek9uZWJMcjB2RVRaQ0NxRldid1BFN1Y2dUJJWVAzSGM5ZG1jZW0wSzNHclVpY3pEY2pQbktrMEVaZTQxNXdPQUhRN0Ffa0xrM2JKeTBFcG1CQ1JOQUFURktXb0RMOUZTRzIyMl9UdndYNXNZNHVLdkpmTWlrMHpaSHNnMC14N09CT3FpX0RkQXFKbEE?oc=5"
+    },
+    {
+     "testata": "SoldiOnline.it",
+     "titolo": "Ex Ilva, il vertice su lavoro e tutele slitta in anticipo: perché il 15 gennaio conta",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXRrUE9qZlBkRExSVHQtVTZIR1RoaW4yR0UzQk5NS3FxbEFBTTRUcnMwbTllMEY0MHJzVXdWOWVtSUdvak1yRjNMcHNuN1VhdWtTRGFxUkVCdWVRWDJIcHVROXEySHZTQVNiUkdrZDJDMDR5MWhFVUUxTWRzTElsOWpyZWNyc2FhdXNvRDZhUlFIZzZ0V0Jkd0VGeVdPclYxUUo3VUJDWlJfa0o5WmdGSlEwYWtYU0VjOXpHd291ZWxhS3ZpcF9aWk95T3pDQQ?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "av1q3xx",
+   "cat": "gov",
+   "titolo": "Nuovi vertici per la Guardia di Finanza: il governo sceglie Umberto Sirico",
+   "sommario": "L'esecutivo ha ufficializzato la nomina del nuovo comandante generale della Guardia di Finanza.",
+   "corpo": [
+    "Il governo italiano ha sciolto la riserva sui vertici delle forze dell'ordine, affidando la guida della Guardia di Finanza a Umberto Sirico.",
+    "Il neo comandante assume l'incarico forte di una lunga e consolidata esperienza maturata tra il settore fiscale e le attività di contrasto alla criminalità organizzata e all'antimafia."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Guardia di finanza, Sirico al vertice dopo una carriera tra fisco e antimafia",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkwyY3pZS01yQWdLWkdkTnJCb0NfSDFlYTlhbTZDdWxDa2hMQm1aRHhvd290SHVxNmZrRHFMck9WaGtyR2R0bzdPME1ZeWpQZlpCVVhZallDdVpUaUVKaTdXcEdlZm1WazNENXRCZFdUNmlTdWlLN21qdGpURlV3TnFmc0xuRmlrZWJ2Z3BrVlRPdjZMalQxbkhSZm5HYkk0Z2VnYg?oc=5"
+    },
+    {
+     "testata": "La Verità",
+     "titolo": "Guardia di Finanza, Umberto Sirico è il nuovo comandante",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UkZfcG91a1R3eW1pQ01zSWktMmNIQVItbnEwcUVkTlRkU0FEMnBxUlZzcWhLR1RBUHdiamozNC1EQUpTdjVDeV9wazJYN2ktYkk0MkF4aFNYTDNFenN2eGl0MERQZjIwWkQ4Ul9sSGZoc1lpcVE?oc=5"
+    },
+    {
+     "testata": "Linkiesta.it",
+     "titolo": "Nuove stellette | Il governo sceglie Sirico per la Gdf e prepara il post Figliuolo ai servizi",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3lJWTR1ZGFDT3ZJY3VFWk54QlVnenl3UnpyN0xLWnpla08wYmRQTm45dmplb1lmMWxuaGpJTE1HN0pjR05yaWtvUFkxV1dSMHhuWG5ubTN0Mk01WWl4Y092OUxBUHd5WmdVd1lpUE5oaTZlM3V6VWVkeDQxQWdxNUs0TzJ3ZW1TeXdCcmlGM004TnZJRldTYktqVm56VVU4czVCZU5YNmttOENIS0E?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "avpr7vr",
+   "cat": "gov",
+   "titolo": "Proteste a Bruxelles contro la PAC e pressioni statunitensi sui dazi aeronautici",
+   "sommario": "Agricoltori in marcia nella capitale europea contro i tagli ai sussidi, mentre le compagnie USA frenano sui dazi per gli aerei brasiliani.",
+   "corpo": [
+    "Circa 700 agricoltori hanno manifestato a Bruxelles in vista della futura Programmazione Agricola Comune 2028-2034, contestando le ipotesi sul tavolo dell'Unione Europea che prevedono tagli fino al 20% dei fondi.",
+    "Negli Stati Uniti, intanto, le compagnie aeree hanno formalmente chiesto all'amministrazione di evitare l'imposizione di dazi del 10% sui velivoli commerciali importati dal Brasile, una mossa che potrebbe alterare gli equilibri commerciali del settore."
+   ],
+   "fonti": [
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "Le compagnie aeree statunitensi chiedono a Trump di non imporre dazi del 10% sugli aerei importati dal Brasile",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYmN5S0g0UG14WW54Mlk1M0wyU3BrbDRWa1RJYXZYd1htc2J1T01QUHItZjNrREJQeFJhcUFwM1lyT1ExemR6V2oyWmhmYlZjUEFTck5ydGZON3BweVk1R3laUUY5X2QzN29LSG5DLUtQaWRlRUlQZXk2TDBVMzdYRDZOeXF1UVpoMm4yS0N5cUd0WkdPSExRMUpKZHRrNXAyM3N2c0o4MHhRRjlxY0NCb0NwUkhwUFBaRl9FQl9XUUVtUVh2OXhLZlZIVlhsQjdrZUpXQllQaEVrRlYxS3ZLaGVqbDJKZEJmS1E?oc=5"
+    },
+    {
+     "testata": "OmniTrattore.it",
+     "titolo": "PAC 2028-2034, 700 agricoltori in marcia a Bruxelles: fino al 20% di tagli sul tavolo UE",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10ekh4WnF4TVVCdExhdlpMYmM3MURyYjVHZXlwQkxNVmVxZ1FNVWNGLWtqUFpBZElaZG9TclVEU3NKejdvR05kU1R1WE10dG0yeldSc19TYXpwX3EtTzh2cUVDbzhCZEpGMTNkTkJROUtlcFZoZkhVZkppOGdYUQ?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "aeuvk65",
+   "cat": "corp",
+   "titolo": "Meta rinuncia alla causa: la multa da 25 milioni diventa esecutiva",
+   "sommario": "Il gruppo di Mark Zuckerberg ritira il contenzioso legale contro il Garante privacy, rendendo definitiva la sanzione pecuniaria.",
+   "corpo": [
+    "Meta ha deciso di rinunciare alla causa legale avviata contro il Garante per la privacy, ponendo fine al contenzioso. Di conseguenza, la sanzione economica comminata al gruppo tech è ora divenuta esecutiva e sarà riscossa direttamente dallo Stato.",
+    "La vicenda giudiziaria e amministrativa trae origine dalla raccolta di dati personali effettuata dalla piattaforma in relazione alle elezioni politiche del 2022. Al momento le fonti si limitano a confermare l'esito della rinuncia al ricorso e l'esecutività della multa."
+   ],
+   "fonti": [
+    {
+     "testata": "Money.it",
+     "titolo": "Meta rinuncia alla causa con il Garante privacy. La multa da 25 milioni diventa esecutiva",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjhqQm5jUXFFeF9DdXVGSGdNMzRRM0tsNnFJNEZGWXVjNlJPVXZtUndJQWdBVE9NaEZ2T1ZpaEdISW5RaDZ3YnprMXkzXzh0aXVyR3NyZnVXWHktTnZYVDdaZk54eDhaWUlocnR3LVpKd0h1MlNiT1FBUTZLdXRUcjJFbk5RcXpzbFd5Y2FJQnMyTEdqemRhbEFDcw?oc=5"
+    },
+    {
+     "testata": "Il Sole 24 ORE",
+     "titolo": "Meta drops its privacy lawsuit; a fine of 25 million is imposed for data collected prior to the 2022 election",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQXZFck5ma3BTeTZvTUZzdnVlVzhwU1B5anJZVmc0MmtCQ01jdnJDOUlWanRObHRrMUpaaFZBWlJfUkt3ekdVTll5NmJ0TEVlcFdIWFFFNTFHZ3pOYms4UTVnaWJxN0xrUnRKczlqUlBHOFBGZFg3cGVqTDBXUTZSc0xCN0Viak91TGNGTlJydjItdVBOdndJNDUzT05xN2xkVXBUZF9uVzE3LWpQeDByaFloTlpEMDc2M2xNdXdsMFM1WFdxMmpNUkpCUzJaczRicWgwcEJCOEcxaGpCcklsNE0zOVRpQQ?oc=5"
+    },
+    {
+     "testata": "Orizzonte Scuola Notizie",
+     "titolo": "25 milioni di sanzione a Meta, il gruppo rinuncia alla causa contro il Garante privacy: la somma sarà riscossa dallo Stato. Tutto nasce dalle elezioni del 2022",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeVBtS3J2bS1OY28wUFR3V2hmVU9zWmVHaXNxNGgweWVDTE5lTl9UTkI2dS1CM0xUMWZ1cDFMU3NTS0lHSW55aVFUYkZNa21lZW1obTBpOXV2SURWYS1xdDY3QU04NUhoczdGeGZiNnlaRVNtR2xIWEtTbGt4WnBwMnBUTC14T09vNFBpMDM2Z3luQXNEUnRCVzlqRXlIZVI1NzdtbWVjWTlCZm1CZ21mNy1MQ2QwR0lCblo1SkNKSnNHU19HOUIxbDd3TVZhQklwd1d2RHFNSkJCeGFQaHpsazFzenNFbndpRFRqV1JwQVBQdXh5VXhPbjNEeV91d29odjVWdUNNczFiRlh2aUlHcnRYQnpBS0k?oc=5"
+    },
+    {
+     "testata": "Sardegnagol",
+     "titolo": "Privacy, Meta si arrende al Garante: confermata la sanzione da 25 milioni di euro",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYWw1d0NIblpqYllKd1B3eDFxZzdvWXc1QWFVa2h3RWR2V0s1Z05TelNMaG1EeUFlaHktbks1V3AtRzBpczNRTThNX19IeVJoZ0NBZkpfdzR5MHZZaDlzZlRObnFzMDBjWWJFbmxiWHd3cG5VU1RseGVPWjFRZkh0aUl6VEtxcjJ5b19haXhRSVJ5Qmt6OENmSDlSVUhCbURXYi1FblZicG9zdTA?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "a82fnqh",
+   "cat": "corp",
+   "titolo": "Snapchat: accordo da 350 milioni per chiudere la causa sulla dipendenza",
+   "sommario": "La società che gestisce la celebre applicazione di messaggistica ha accettato di pagare una ingente somma per definire le accuse.",
+   "corpo": [
+    "La società proprietaria di Snapchat ha raggiunto un accordo economico per chiudere una complessa controversia legale che la vedeva imputata. L'azienda era accusata di aver progettato la piattaforma in modo da generare dipendenza tra gli utenti più giovani.",
+    "Per archiviare il contenzioso ed evitare ulteriori strascichi giudiziari, la società verserà una cifra non inferiore a 350 milioni di dollari. Le fonti riportano i termini economici dell'intesa raggiunta per chiudere il procedimento."
+   ],
+   "fonti": [
+    {
+     "testata": "Il Post",
+     "titolo": "La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWVtQ25DanlBRVZxeHd1T2Zieko0b3lSc0xzSlp1N2taOURmMzlINkdWZDJXSllGelhmMzVIOEN0Mm80THZsN2liZzAzQy1QSGpkVUxfeEk3cDRoeElCQjZPbVBVY2Z1d3JpRjVrcTcyS0xvQ0VoeFJBZTFnV2I1anRDTTV2dUlQRTBNRg?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "aw5xsg7",
+   "cat": "corp",
+   "titolo": "Antitrust e cartello del rame: arriva la sanzione per l'azienda Pecso",
+   "sommario": "L'autorità garante della concorrenza colpisce le imprese coinvolte nel cartello, tra cui la mantovana Pecso.",
+   "corpo": [
+    "L'Antitrust ha completato gli accertamenti su un presunto cartello commerciale legato al mercato del rame, infliggendo sanzioni alle società ritenute responsabili delle violazioni delle norme sulla concorrenza.",
+    "Tra i soggetti colpiti dai provvedimenti dell'autorità figura anche l'azienda Pecso, con sede nel Mantovano. Al momento non vengono forniti ulteriori dettagli finanziari o tecnici sui singoli importi delle multe comminate alle imprese."
+   ],
+   "fonti": [
+    {
+     "testata": "Gazzetta di Mantova",
+     "titolo": "L’Antitrust e il “cartello del rame”, multata anche la mantovana Pecso",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNenhKcUJ3TWtfU3g1LXRCYkFFR0lLQmlQYTVwZ1BmRjRMN201X3IxWFh1dTFzNGx3UXRsR0t5WWlpdk9FTHVvZTdIZXNRRWh6enB3d3kzd1AxTUxyQ0dBQXIyWlpjNkJVR0JKak5lUVhLM3VOMVdvNGJjN0VJWW1MQkMwR204SVd5UmdaUnFlWXhUSk9VbjdpN25vZE8zU1FiRVhaTWxYUk9hV1JET1hYRk5hV21uNU9lcHJhclpFNG93WFJtY3RyQjYwdF92SG53bzFpTW9PZ2w4U3JfQTdHRU14UdIB6AFBVV95cUxPQjFhQlBNSS1yeWp5TkRFRFNPZ0JCODNTSjlOa0dBZWREZnM4aUtLYzVYdVd4ZXZOY3gyTlJkcmVRZGdOVklpeFF3MHp5eWRuSlZoc29BMVExTzUwV053Y0pJQkxBTDhlaEtnQlAtYlZNdlktZU9kczFheUdhMWlkR1RHMVRaM2FQQ1M2clJrUERpMGx0WnIzYUV2OE9FYy1wbmNxOHpwaERNVzhKRm0tZ202dzFhZ1RkZEI4bHdJRTdSeTh1anA1dmEtb0pIUzRqazVKaU9SeU1mRGlyS3RJWVBZb0U4Tmt0?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "ale4c6x",
+   "cat": "corp",
+   "titolo": "Corea del Sud: bloccata l'acquisizione di Dunamu da parte di Naver",
+   "sommario": "L'autorità antitrust sudcoreana ferma l'operazione da oltre 11 miliardi di dollari sulla piattaforma di criptovalute Upbit.",
+   "corpo": [
+    "L'autorità garante della concorrenza della Corea del Sud ha ufficialmente bloccato la maxi-operazione di acquisizione che mirava a rilevare il controllo della società di gestione dell'exchange di criptovalute Upbit.",
+    "L'accordo, del valore stimato intorno agli 11,3 miliardi di dollari, vedeva come acquirente il colosso tecnologico Naver. Il blocco imposto dall'antitrust congela di fatto l'intera operazione finanziaria."
+   ],
+   "fonti": [
+    {
+     "testata": "CoinDesk",
+     "titolo": "La Corea del Sud blocca l’acquisizione da 11,3 miliardi di dollari della società che controlla l’exchange di criptovalute Upbit da parte di Naver",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjhNbWtSOVpKWG5rZENia1JoRllCQzFMazc1WURkZm0zN05ia1F2bGw5eTd0bG9zWFlhUWdoU0V3ZFdoTktLXzdGMXRiRzgwb2E4SHhmR3BrVUw5bjNWeEtxMlZWcG9SLVhwa1VGQnpodm1mQXlOLW1yY2NYNGhqZWlyZ0dlSWRWc2VHZGZCc0o2MGZSWm1QcDRTNHNBSGhITkhaLXJSdGVQeFhGcDdObEdJX3ZNOVhaNTFjdzRDY0VRQnZVUHNId21OTnFHZw?oc=5"
+    },
+    {
+     "testata": "MarketScreener Italia",
+     "titolo": "L'autorità antitrust della Corea del Sud blocca l'acquisizione di Dunamu da parte di Naver",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjF0TTdKUVpyN3lXekRMRUh3Tjl4Q283Tmt2d2s3eXppS1dRWG05TC01X2J3TzJpczJPQm5oLXE3SXlDNFQ0XzNYaE44bk9UMnhzV0N1Uk1RbEUyWE1jV0pVak10dXFjS3hTNVFzZ2ZRUDl2N3NfZlQyWENwcWg3Q2FGczZRaTBaR0FjeVd0TW5ESjVSRkg4eko3b1JBalJMTlBNdGpLVUhZbnJqaWRNQ0kwZU8yNk5BVFRpbzNPcmQ4OVBUdkZ5eFJYZjRXSm9DbXQ5NHFhajczcm1VX0E?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
+  {
+   "id": "apg9pup",
+   "cat": "corp",
+   "titolo": "Frode nella logistica Conad: la Guardia di Finanza scopre un sistema da 166 milioni",
+   "sommario": "Nel mirino delle autorità sono finite 18 cooperative-serbatoio, responsabili di un imponente schema di fatture false.",
+   "corpo": [
+    "La Guardia di Finanza ha smantellato una complessa frode fiscale e societaria radicata nel settore della logistica legata al marchio Conad. Il giro d'affari illecito ricostruito dagli investigatori ammonta a ben 166 milioni di euro.",
+    "L'indagine ha identificato il fulcro del sistema in 18 cooperative definite 'serbatoio', utilizzate per eludere gli obblighi fiscali e contributivi. Le fonti confermano l'intervento dei corpi inquirenti e l'entità complessiva della frode scoperta."
+   ],
+   "fonti": [
+    {
+     "testata": "Uomini e Trasporti",
+     "titolo": "ipiùletti2026 - Frode da 166 milioni nella logistica Conad: 18 cooperative-serbatoio nel mirino della GdF",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOVlQTXhZWUxhSUFMRlY5TlZlVjM0SWxXZFhiQ0ZmLXBfdEJkVDJIZGRwLTFfOElobTl4eURNWWN1SDVteWlaTXFzWFJ4TXVpcFoyOFBidjRyUC1tM1kwU2dSOXdIXzFpSGZsM28zbC11dmQwYUxEQTdKVjlFNkJ1MGpyeHhzSy02eGFCNGgxTTBrdzVDdW1GUnBpX2t3V1ByUmdCN1lYbnhncjhFbTRrWVRQOXBYMExjeFNZTUhoQVRBU0h2?oc=5"
+    }
+   ],
+   "data": "2026-12-31T06:21:38.538Z"
+  },
   {
    "id": "am81v8f",
    "cat": "geo",
